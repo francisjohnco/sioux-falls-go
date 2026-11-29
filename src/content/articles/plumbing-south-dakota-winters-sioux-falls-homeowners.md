@@ -1,7 +1,6 @@
 ---
 title: "Plumbing and South Dakota Winters: What Every Sioux Falls Homeowner Should Know"
 category: "plumbers"
-heroImage: "/images/scenic/falls-park-2.jpg"
 contentType: "seasonal-guide"
 relatedNeighborhoods: []
 relatedArticles: ["how-much-does-it-cost-to-hire-a-plumber-in-sioux-falls", "how-to-choose-a-plumber-in-sioux-falls"]
@@ -22,6 +21,12 @@ updatedAt: 2024-01-17
 seo:
   title: "Winter Plumbing Guide for Sioux Falls Homeowners"
   description: "Why Sioux Falls pipes freeze, what the 42-inch frost line means for your home, and how to actually prevent a burst pipe this winter."
+heroImage: "https://images.pexels.com/photos/17882785/pexels-photo-17882785.jpeg"
+heroImageAlt: "Water bursting from a frost-covered pipe encrusted with ice and mineral deposits."
+heroImageCredit:
+  photographer: "Orhan Akbaba"
+  profileUrl: "https://www.pexels.com/@orhanveliakbaba"
+  source: "Pexels"
 ---
 
 Sioux Falls winters aren't just cold — they're the kind of cold that turns a minor plumbing oversight into a genuine emergency overnight. The National Weather Service's Sioux Falls office regularly logs January lows in the mid-teens, and a hard freeze that lasts multiple days is what actually causes pipes to fail, not a single cold night.

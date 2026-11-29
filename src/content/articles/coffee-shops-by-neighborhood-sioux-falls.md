@@ -1,7 +1,6 @@
 ---
 title: "Coffee Shops by Neighborhood: Where Sioux Falls Locals Actually Go"
 category: "coffee-shops"
-heroImage: "/images/scenic/falls-park-2.jpg"
 contentType: "local-resource"
 relatedArticles: ["best-coffee-shops-in-sioux-falls", "coffee-shops-for-remote-work-sioux-falls"]
 relatedBusinesses: ["la-luna-cafe"]
@@ -19,6 +18,12 @@ embeddedFaqs:
     answer: "No — downtown has the highest concentration, but established neighborhoods throughout the metro have their own well-regarded local spots worth exploring."
   - question: "Do neighborhood coffee shops differ much from downtown ones in character?"
     answer: "Often yes — neighborhood shops tend to lean more into a true regulars' culture, while downtown shops see more mixed foot traffic from workers, visitors, and residents alike."
+heroImage: "https://images.pexels.com/photos/39576775/pexels-photo-39576775.jpeg"
+heroImageAlt: "A latte with leaf foam art in a ceramic cup on a saucer, lit by warm natural sunlight."
+heroImageCredit:
+  photographer: "Aman Originals"
+  profileUrl: "https://www.pexels.com/@amanoriginals"
+  source: "Pexels"
 ---
 
 While downtown holds the highest concentration of coffee shops, Sioux Falls's established neighborhoods each tend to have their own local favorite that residents return to regularly, often with a different character than the downtown scene.

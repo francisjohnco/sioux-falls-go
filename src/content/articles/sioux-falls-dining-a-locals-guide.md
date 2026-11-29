@@ -1,7 +1,6 @@
 ---
 title: "Sioux Falls Dining: A Local's Guide"
 category: "restaurants-dining"
-heroImage: "/images/stock/restaurant-workers.jpg"
 contentType: "local-resource"
 relatedArticles: ["best-restaurants-in-sioux-falls", "where-to-eat-downtown-sioux-falls-visitors"]
 relatedBusinesses: ["shahi-india-grill"]
@@ -19,6 +18,12 @@ embeddedFaqs:
     answer: "Sioux Falls has a real range on both ends — casual, quick-turnaround spots for weeknights and more considered restaurants worth booking ahead for anniversaries or celebrations."
   - question: "Are there good options for dietary restrictions?"
     answer: "Yes, the growing diversity of the restaurant scene has meaningfully expanded options for vegetarian, vegan, and other dietary needs beyond what was available even a few years ago."
+heroImage: "https://images.pexels.com/photos/15945600/pexels-photo-15945600.jpeg"
+heroImageAlt: "A warmly lit restaurant table set with linen napkins, glassware, and a small floral centerpiece in a cozy dining room."
+heroImageCredit:
+  photographer: "Kathrine Birch"
+  profileUrl: "https://www.pexels.com/@kathrinepnw"
+  source: "Pexels"
 ---
 
 For Sioux Falls residents building a real mental map of where to eat, the scene breaks down into a few practical categories worth knowing.

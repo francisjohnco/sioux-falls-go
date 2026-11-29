@@ -1,7 +1,6 @@
 ---
 title: "Breakthrough Opportunity Incoming- Don\u2019t Miss Out!"
 category: "for-local-businesses"
-heroImage: "/images/scenic/falls-park-1.jpg"
 contentType: "local-resource"
 relatedNeighborhoods: []
 relatedArticles: []
@@ -15,6 +14,12 @@ seo:
   title: "Breakthrough Opportunity Incoming- Don\u2019t Miss Out!"
   description: "Breakthrough Opportunity Incoming- Don\u2019t Miss Out! \u2014 local guidance from Sioux Falls Go."
 sourceUrl: "/guides/breakthrough-opportunity-incoming-dont-miss-out"
+heroImage: "https://images.pexels.com/photos/7792841/pexels-photo-7792841.jpeg"
+heroImageAlt: "Two professionals shake hands in a bright office while smiling colleagues look on approvingly in the background."
+heroImageCredit:
+  photographer: "Yan Krukau"
+  profileUrl: "https://www.pexels.com/@yankrukov"
+  source: "Pexels"
 ---
 
 [Sioux Falls Go](/guides/what-is-sioux-falls-go-and-why-it-matters) is changing how locals discover and choose trusted, locally owned businesses — and the first few to step forward will own the spotlight.

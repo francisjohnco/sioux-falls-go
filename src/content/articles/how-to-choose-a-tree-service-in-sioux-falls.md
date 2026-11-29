@@ -20,6 +20,12 @@ embeddedFaqs:
     answer: "Given the genuine risk of property damage during large tree removal — falling limbs near a house, power lines, a neighbor's fence — verified insurance matters more here than for most home services."
   - question: "Should I get multiple quotes for a large tree removal?"
     answer: "Yes, especially for anything involving trees near structures or power lines, since technique and equipment needs can vary significantly between companies and affect both safety and price."
+heroImage: "https://images.pexels.com/photos/7812847/pexels-photo-7812847.jpeg"
+heroImageAlt: "An arborist in safety gear uses a chainsaw near cut logs while a crane truck stands ready in the background."
+heroImageCredit:
+  photographer: "Helena Jankovičová Kováčová"
+  profileUrl: "https://www.pexels.com/@helen1"
+  source: "Pexels"
 ---
 
 Tree removal, especially of large trees near structures, carries real safety and liability risk — which makes verification more important here than for many other home services.
