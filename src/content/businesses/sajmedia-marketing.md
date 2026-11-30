@@ -39,11 +39,11 @@ reviews:
   - author: "Ryan Jurrens"
     rating: 5
     text: "Francis was very professional, knowledgeable, and wanted what was best for me and my business. He did not pressure me into a product I didn’t want or feel comfortable with."
-    date: "6 months ago"
+    date: "7 months ago"
   - author: "denis kilimnik"
     rating: 5
     text: "Francis was professional and friendly. He thoroughly explained his services and gave me different options. I did not feel pressured, and I would recommend checking them out."
-    date: "7 months ago"
+    date: "8 months ago"
   - author: "Corey Thorson"
     rating: 5
     text: "Francis was very knowledgeable. He took the time to go over everything and explain in detail how everything works.  It was a pleasure working with him."
