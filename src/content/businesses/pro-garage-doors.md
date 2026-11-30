@@ -23,7 +23,7 @@ reviews:
   - author: "M S"
     rating: 5
     text: "Excellent experience! They were quick to respond, showed up on time, and did a great job with our garage door. Professional, knowledgeable, and easy to work with. Everything works perfectly, and the service was top-notch. Highly recommend"
-    date: "2 months ago"
+    date: "3 months ago"
   - author: "J3r3my Gill"
     rating: 5
     text: "Fast friendly and professional. Tony came to fix my outside keypad and I pointed out another concern that wasn't on my original ticket, he fixed both items on the visit. They stand behind their product and I appreciate that. Would definitely recommend them to anyone looking for garage door products!"
