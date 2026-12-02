@@ -58,5 +58,12 @@
       "a": "Only after the cause is fixed and the space stays dry through a wet season. Finishing over a moisture problem traps it behind walls."
     }
   ],
-  "contentUpdatedAt": "2026-11-25"
+  "contentUpdatedAt": "2026-11-25",
+  "heroImage": "https://images.pexels.com/photos/41329784/pexels-photo-41329784.jpeg",
+  "heroImageAlt": "Unfinished residential basement with painted block walls, exposed joists, HVAC ducts, and a water heater.",
+  "heroImageCredit": {
+    "photographer": "William L (PleaseLinkToOurWebsite)",
+    "profileUrl": "https://www.pexels.com/@william-l-pleaselinktoourwebsite-1752285",
+    "source": "Pexels"
+  }
 }
