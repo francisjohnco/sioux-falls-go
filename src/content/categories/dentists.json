@@ -53,5 +53,12 @@
       "a": "Dentists practicing in South Dakota must hold a license through the South Dakota State Board of Dentistry, which you can contact directly to verify a provider's standing. Asking to see credentials is completely reasonable, and any reputable office will not hesitate to answer that question."
     }
   ],
-  "contentUpdatedAt": "2026-11-17"
+  "contentUpdatedAt": "2026-11-17",
+  "heroImage": "https://images.pexels.com/photos/3881296/pexels-photo-3881296.jpeg",
+  "heroImageAlt": "Two female dental professionals in masks and gloves treat a patient reclined in a modern dental chair under a bright exam light.",
+  "heroImageCredit": {
+    "photographer": "Andrea Piacquadio",
+    "profileUrl": "https://www.pexels.com/@olly",
+    "source": "Pexels"
+  }
 }

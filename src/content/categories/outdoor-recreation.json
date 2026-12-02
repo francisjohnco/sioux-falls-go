@@ -53,5 +53,12 @@
       "a": "Many locally owned operators do offer group bookings for things like team outings, family reunions, or youth programs, but availability and format vary a lot between businesses. It is worth asking early, especially for summer dates, since group slots can fill up well before the season starts. Get the cancellation and deposit terms in writing before you commit."
     }
   ],
-  "contentUpdatedAt": "2026-11-18"
+  "contentUpdatedAt": "2026-11-18",
+  "heroImage": "https://images.pexels.com/photos/11863079/pexels-photo-11863079.jpeg",
+  "heroImageAlt": "Three cyclists ride along a paved riverside path with green lawns and a city skyline in the background.",
+  "heroImageCredit": {
+    "photographer": "Talena Reese",
+    "profileUrl": "https://www.pexels.com/@talenareese",
+    "source": "Pexels"
+  }
 }

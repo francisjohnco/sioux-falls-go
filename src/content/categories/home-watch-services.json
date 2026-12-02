@@ -53,5 +53,12 @@
       "a": "Talk to your home watch provider before you leave so they know your departure date, have emergency contacts, and understand any quirks of your home like a sump pump that runs frequently or a gate that sticks. Set your thermostat no lower than the temperature your provider recommends for pipe safety, and leave a key and an alarm code with someone you trust locally."
     }
   ],
-  "contentUpdatedAt": "2026-11-18"
+  "contentUpdatedAt": "2026-11-18",
+  "heroImage": "https://images.pexels.com/photos/15369767/pexels-photo-15369767.jpeg",
+  "heroImageAlt": "Close-up of a home's front entrance with a wreath on the door, stone facade, garage, and an ADT security sign in the landscaping.",
+  "heroImageCredit": {
+    "photographer": "Spencer Lee Eiseman",
+    "profileUrl": "https://www.pexels.com/@spencer-lee-eiseman-1160318",
+    "source": "Pexels"
+  }
 }

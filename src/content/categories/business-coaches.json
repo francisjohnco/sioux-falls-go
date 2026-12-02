@@ -1,7 +1,10 @@
 {
   "name": "Business Coaches",
   "slug": "business-coaches",
-  "aliases": ["Business Coaching", "Executive Coaching"],
+  "aliases": [
+    "Business Coaching",
+    "Executive Coaching"
+  ],
   "playbook": {
     "topics": [
       "hiring",
@@ -19,5 +22,12 @@
     "description": "Find trusted business coaches in Sioux Falls to help grow and scale your business."
   },
   "icon": "trending-up",
-  "parentCategory": "professional-services"
+  "parentCategory": "professional-services",
+  "heroImage": "https://images.pexels.com/photos/8530086/pexels-photo-8530086.jpeg",
+  "heroImageAlt": "An older woman in a yellow blazer reviews chart data with a younger colleague at a bright office desk.",
+  "heroImageCredit": {
+    "photographer": "kaboompics",
+    "profileUrl": "https://www.pexels.com/@karola-g",
+    "source": "Pexels"
+  }
 }

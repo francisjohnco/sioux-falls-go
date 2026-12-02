@@ -52,5 +52,12 @@
       "a": "Yes, new construction can still have issues, and an independent inspection gives you a set of eyes that are working for you rather than the builder. Some buyers also schedule an inspection just before the builder warranty expires so any covered problems can be addressed in time."
     }
   ],
-  "contentUpdatedAt": "2026-11-18"
+  "contentUpdatedAt": "2026-11-18",
+  "heroImage": "https://images.pexels.com/photos/7937665/pexels-photo-7937665.jpeg",
+  "heroImageAlt": "A woman in a hard hat and business suit writes on a clipboard while inspecting an unfinished interior wall.",
+  "heroImageCredit": {
+    "photographer": "Pavel Danilyuk",
+    "profileUrl": "https://www.pexels.com/@pavel-danilyuk",
+    "source": "Pexels"
+  }
 }

@@ -53,5 +53,12 @@
       "a": "Venue staff manage the building, not your event, so they are focused on things like unlocking doors and flipping tables rather than keeping your timeline on track. A coordinator who works for you can handle vendor communication, guest questions, and the small fires that come up on any event day."
     }
   ],
-  "contentUpdatedAt": "2026-11-18"
+  "contentUpdatedAt": "2026-11-18",
+  "heroImage": "https://images.pexels.com/photos/34278804/pexels-photo-34278804.jpeg",
+  "heroImageAlt": "Elegantly set round banquet table with gold candelabra, white floral centerpiece, and champagne bottles in a warmly lit reception hall.",
+  "heroImageCredit": {
+    "photographer": "Justin Agyarko",
+    "profileUrl": "https://www.pexels.com/@justinagyarko",
+    "source": "Pexels"
+  }
 }

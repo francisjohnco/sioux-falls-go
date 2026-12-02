@@ -51,5 +51,12 @@
       "a": "Review features vary as the directory grows, so check the individual listing page to see what options are available. If reviews are not yet active for a specific category, you can still use the contact or share features to pass along a recommendation. Honest local feedback is one of the most useful things a neighborhood directory can offer."
     }
   ],
-  "contentUpdatedAt": "2026-11-18"
+  "contentUpdatedAt": "2026-11-18",
+  "heroImage": "https://images.pexels.com/photos/32767698/pexels-photo-32767698.jpeg",
+  "heroImageAlt": "People stroll and dine at outdoor cafes along a sunny tree-lined downtown shopping street.",
+  "heroImageCredit": {
+    "photographer": "Caleb  Clark",
+    "profileUrl": "https://www.pexels.com/@caleb-clark-6462955",
+    "source": "Pexels"
+  }
 }

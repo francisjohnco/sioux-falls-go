@@ -56,5 +56,12 @@
       "a": "Yes, root intrusion into sewer lines is a common issue, particularly in older neighborhoods with mature trees. A plumber can run a camera through the line to confirm the problem and then recommend clearing, lining, or replacing the affected section depending on how severe the damage is."
     }
   ],
-  "contentUpdatedAt": "2026-11-18"
+  "contentUpdatedAt": "2026-11-18",
+  "heroImage": "https://images.pexels.com/photos/2574664/pexels-photo-2574664.jpeg",
+  "heroImageAlt": "A chrome bathroom faucet with a water droplet hanging from the spout over a white sink.",
+  "heroImageCredit": {
+    "photographer": "Nithin PA",
+    "profileUrl": "https://www.pexels.com/@nithin-pa-789164",
+    "source": "Pexels"
+  }
 }
