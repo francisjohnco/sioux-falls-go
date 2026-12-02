@@ -19,5 +19,12 @@
     "description": "Discover nutritionists in Sioux Falls."
   },
   "icon": "leaf",
-  "parentCategory": "health-wellness"
+  "parentCategory": "health-wellness",
+  "heroImage": "https://images.pexels.com/photos/8844568/pexels-photo-8844568.jpeg",
+  "heroImageAlt": "A nutritionist and client talk across a kitchen counter with fresh vegetables and a nutrition chart between them.",
+  "heroImageCredit": {
+    "photographer": "Yaroslav Shuraev",
+    "profileUrl": "https://www.pexels.com/@yaroslav-shuraev",
+    "source": "Pexels"
+  }
 }

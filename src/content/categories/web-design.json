@@ -19,5 +19,12 @@
     "description": "Discover web design in Sioux Falls."
   },
   "icon": "globe",
-  "parentCategory": "professional-services"
+  "parentCategory": "professional-services",
+  "heroImage": "https://images.pexels.com/photos/5424636/pexels-photo-5424636.jpeg",
+  "heroImageAlt": "Designer's hands holding printed website wireframes in front of an open laptop at a bright workspace.",
+  "heroImageCredit": {
+    "photographer": "Amina Filkins",
+    "profileUrl": "https://www.pexels.com/@amina-filkins",
+    "source": "Pexels"
+  }
 }

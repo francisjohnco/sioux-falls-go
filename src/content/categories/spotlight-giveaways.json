@@ -49,5 +49,12 @@
       "a": "Browse the other categories on Sioux Falls Go to find locally owned businesses across the city. Many businesses offer their own promotions independently, so calling or visiting their websites is a good way to find current deals even outside of this category."
     }
   ],
-  "contentUpdatedAt": "2026-11-18"
+  "contentUpdatedAt": "2026-11-18",
+  "heroImage": "https://images.pexels.com/photos/7984849/pexels-photo-7984849.jpeg",
+  "heroImageAlt": "Overhead view of red and black gift boxes with ribbon bows scattered across a dark surface.",
+  "heroImageCredit": {
+    "photographer": "Tamanna Rumee",
+    "profileUrl": "https://www.pexels.com/@tamanna-rumee-52377920",
+    "source": "Pexels"
+  }
 }
