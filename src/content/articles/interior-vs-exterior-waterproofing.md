@@ -16,6 +16,12 @@ updatedAt: 2026-12-19
 seo:
   title: "Interior vs Exterior Waterproofing in Sioux Falls"
   description: "Sioux Falls clay soil and freeze-thaw cycles shape which method actually works. Learn how each approach works, what disruption to expect, and what to ask."
+heroImage: "https://images.pexels.com/photos/10847198/pexels-photo-10847198.jpeg"
+heroImageAlt: "A finished residential basement with tile flooring, storage shelving, and a staircase leading upstairs."
+heroImageCredit:
+  photographer: "Đỗ Huy Hoàng"
+  profileUrl: "https://www.pexels.com/@d-huy-hoang-163344088"
+  source: "Pexels"
 ---
 
 Water in your basement is never just one problem. The fix that works depends on where the water is coming from, how your foundation was built, and what your yard and soil are doing around it. Before you agree to anything, it helps to understand what interior and exterior waterproofing actually do, because they solve different problems in different ways. Start with [A Dry Basement in Sioux Falls, the Homeowner's Guide](/guides/basement-waterproofing-guide-sioux-falls) if you want the full picture before diving into this comparison.
