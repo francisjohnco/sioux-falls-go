@@ -16,6 +16,12 @@ updatedAt: 2026-11-11
 seo:
   title: "Water Damage in Your Sioux Falls Home What to Do"
   description: "Burst pipe, flooded basement, hidden leak? This Sioux Falls guide walks you through every step, from shutoff to dry-out to rebuild, with local facts."
+heroImage: "https://images.pexels.com/photos/28447776/pexels-photo-28447776.jpeg"
+heroImageAlt: "A flooded suburban street with water surrounding a house and partially submerged garage during heavy rainfall."
+heroImageCredit:
+  photographer: "Helena Jankovičová Kováčová"
+  profileUrl: "https://www.pexels.com/@helen1"
+  source: "Pexels"
 ---
 
 Water damage can go from a small problem to a major repair in a matter of hours. Whether it starts with a burst pipe inside a wall, a flooded basement Sioux Falls homeowners know all too well after a heavy spring thaw, or a slow appliance leak that nobody noticed for weeks, the steps you take in the first hour matter more than almost anything else. This guide walks you through the whole process, from shutting off the water to finishing the rebuild, with links to deeper articles at each stage.
