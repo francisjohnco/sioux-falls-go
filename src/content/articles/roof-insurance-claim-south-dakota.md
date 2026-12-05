@@ -16,6 +16,12 @@ updatedAt: 2026-10-29
 seo:
   title: "Roof Insurance Claim South Dakota, A Step-by-Step Guide"
   description: "Filing a hail claim on your Sioux Falls roof? Learn each step from first call to final check, including what to do if your insurer pays short or denies."
+heroImage: "https://images.pexels.com/photos/6681459/pexels-photo-6681459.jpeg"
+heroImageAlt: "A sparrow perches on weathered asphalt roof shingles with blurred winter trees in the background."
+heroImageCredit:
+  photographer: "Samuel Sweet"
+  profileUrl: "https://www.pexels.com/@samuelsweet"
+  source: "Pexels"
 ---
 
 Filing a roof insurance claim in South Dakota feels straightforward until you are standing in your driveway after a hailstorm wondering what actually happens next. The process has real steps, real deadlines, and real places where things go wrong. Understanding it before you need it means fewer surprises when it matters most.
