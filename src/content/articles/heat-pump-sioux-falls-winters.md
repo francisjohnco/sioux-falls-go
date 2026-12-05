@@ -16,6 +16,12 @@ updatedAt: 2026-10-21
 seo:
   title: "Do Heat Pumps Work in Sioux Falls Winters? What to Know"
   description: "Sioux Falls winters hit hard. Here's what cold-climate heat pumps can actually do, when a dual-fuel setup makes sense, and what to ask before you buy."
+heroImage: "https://images.pexels.com/photos/20046689/pexels-photo-20046689.jpeg"
+heroImageAlt: "A heat pump unit stands between large insulated cylinders in a mechanical room."
+heroImageCredit:
+  photographer: "alpha innotec"
+  profileUrl: "https://www.pexels.com/@alpha-innotec-936418931"
+  source: "Pexels"
 ---
 
 Heat pumps have changed a lot in the last decade, and the question Sioux Falls homeowners ask most often is a fair one: can a heat pump really keep up when January hits minus ten? The short answer is that some can, some cannot, and the difference matters enormously here. For a full picture of your heating and cooling options, start with [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls).

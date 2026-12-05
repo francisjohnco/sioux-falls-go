@@ -16,6 +16,12 @@ updatedAt: 2026-10-31
 seo:
   title: "Is Duct Cleaning Worth It in Sioux Falls? What to Know"
   description: "Sioux Falls homeowners share concerns about paying for duct work that wasn't done. Learn when cleaning makes sense, what a real job looks like, and red flags to avoid."
+heroImage: "https://images.pexels.com/photos/40440075/pexels-photo-40440075.jpeg"
+heroImageAlt: "Empty living room with hardwood floors, floor vents, and gray walls bathed in natural light."
+heroImageCredit:
+  photographer: "Josh (PleaseLinkToOurWebsite)"
+  profileUrl: "https://www.pexels.com/@josh-pleaselinktoourwebsite-2165081770"
+  source: "Pexels"
 ---
 
 If you have ever gotten a quote for duct cleaning and wondered whether you actually need it, you are not alone. Sioux Falls homeowners have raised exactly that concern in reviews of local HVAC companies, describing situations where they paid for duct cleaning and the work did not seem to have been done at all. That is the kind of thing worth understanding before you hire anyone.
