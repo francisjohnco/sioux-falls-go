@@ -35,7 +35,7 @@ reviews:
   - author: "Brandon Smith"
     rating: 5
     text: "SAJMedia did a great job helping me through the process of creating a website! They were very professional and easy to work with. They took my ideas and desires and translated them into reality with precision. Their feedback and good communication through the process was very helpful as well. I am definitely going to be recommending them to everyone I can!"
-    date: "6 months ago"
+    date: "7 months ago"
   - author: "Ryan Jurrens"
     rating: 5
     text: "Francis was very professional, knowledgeable, and wanted what was best for me and my business. He did not pressure me into a product I didn’t want or feel comfortable with."
