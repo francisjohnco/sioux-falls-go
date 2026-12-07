@@ -10,7 +10,7 @@ relatedArticles: []
 relatedBusinesses: []
 embeddedFaqs: [{"question":"What is the most important part of marketing a local business?","answer":"There is no single piece. Visibility gets you found, authority gets you chosen, reputation gets you trusted, and retention brings people back. A business that is strong in all four grows steadily, while one that is weak in any of them leaks customers somewhere."},{"question":"Does a small business in Sioux Falls still need a website?","answer":"Yes, but its job has changed. It proves you are real and established, it tells Google and AI tools what you do, and it turns people who already found you into calls. It is one part of visibility, not the whole thing."},{"question":"How do Google reviews affect a local business?","answer":"Google says more reviews and positive ratings can help a business's local ranking. They also do the selling for you, because many people read reviews before they call a business they have never used."},{"question":"Can I pay Google to rank higher in the map results?","answer":"No. Google says there is no way to request or pay for a better local ranking. Ads appear separately and are labeled as ads. Ranking in the regular map results comes from relevance, distance, and prominence."},{"question":"Where should a local business start if it is behind on marketing?","answer":"Start with your Google Business Profile and your reviews, because they affect both visibility and reputation at once. Then make sure your website clearly explains what you do and where, and set up a simple way to stay in touch with past customers."}]
 evergreen: true
-author: "Sioux Falls Go Editorial"
+author: "SAJMedia"
 aiAssisted: true
 publishedAt: 2026-11-18
 updatedAt: 2026-11-18

@@ -53,12 +53,12 @@ const championBenefits = [
 
   <section class="hero">
     <div class="container hero-inner">
-      <span class="hero-eyebrow"><span class="dot"></span> Free to Apply</span>
-      <h1><span class="accent-line">More Eyes. More Clicks.</span> <span class="accent-line highlight">More Customers.</span></h1>
-      <p class="hero-sub">We're on a mission to share Sioux Falls' local gems — the trusted, community-minded businesses that deserve to be found by the people searching for them.</p>
+      <span class="hero-eyebrow"><span class="dot"></span> Free and invite-only</span>
+      <h1><span class="accent-line">Get your business in front</span> <span class="accent-line highlight">of Sioux Falls, free</span></h1>
+      <p class="hero-sub">The best local businesses aren't always the ones with the biggest ad budgets. Sioux Falls Go is the place to find them. You don't get on by paying the most. You earn the spot by being excellent and standing behind your work.</p>
       <div class="hero-cta-row">
-        <a href="#apply" class="hero-cta">Apply to Be Featured →</a>
-        <span class="hero-free-note">Takes 2 minutes · Completely free</span>
+        <a href="#apply" class="hero-cta">Book Your Free Spotlight</a>
+        <span class="hero-free-note">Takes about 2 minutes. No cost, no contract.</span>
       </div>
     </div>
   </section>
@@ -112,14 +112,16 @@ const championBenefits = [
     <div class="contour-divider"></div>
 
     <section class="apply-section" id="apply">
-      <span class="eyebrow">Tell Us About Your Business</span>
-      <h2>Apply Now</h2>
-      <p class="apply-sub">
-        If it looks like a fit, we'll reach out to set up a quick call and
-        get your spotlight started.
-      </p>
+      <div class="apply-intro">
+        <img src="/images/scenic/francis-founder.jpg" alt="Francis, content director for Sioux Falls Go" width="96" height="96" loading="lazy" />
+        <div>
+          <span class="eyebrow">Book your free spotlight</span>
+          <h2>Tell us about your business</h2>
+          <p class="apply-sub">If it looks like a fit, I'll reach out personally to set up a short call and get your spotlight started. Francis, Content Director</p>
+        </div>
+      </div>
 
-      <form name="get-featured" method="POST" data-netlify="true" data-netlify-honeypot="not_human" class="apply-form">
+      <form name="get-featured" method="POST" data-netlify="true" data-netlify-honeypot="not_human" class="apply-form" id="spotlight-form">
         <input type="hidden" name="form-name" value="get-featured" />
         <p class="honeypot-field">
           <label>Don't fill this out if you're human: <input name="not_human" /></label>
@@ -153,7 +155,12 @@ const championBenefits = [
           Website URL (optional)
           <input type="url" name="website" placeholder="https://" />
         </label>
-        <button type="submit" class="button">Apply Now</button>
+        <label class="fit-check">
+          <input type="checkbox" name="eligible" value="yes" required />
+          <span>I own a full-time, local home service, health and wellness, or professional service business.</span>
+        </label>
+        <button type="submit" class="button" id="spotlight-submit">Book My Free Spotlight</button>
+        <p class="form-status" id="spotlight-status" hidden></p>
       </form>
 
       <p class="privacy-note">
@@ -247,6 +254,37 @@ const championBenefits = [
 </BaseLayout>
 
 <script>
+  // Every application lands in the TownScore leads inbox, and is also kept in Netlify Forms as a backup.
+  const sf = document.getElementById('spotlight-form') as HTMLFormElement | null;
+  sf?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = document.getElementById('spotlight-submit') as HTMLButtonElement;
+    const status = document.getElementById('spotlight-status') as HTMLElement;
+    const fd = new FormData(sf);
+    if (fd.get('not_human')) return;
+    btn.disabled = true; btn.textContent = 'Sending…';
+    const v = (k: string) => String(fd.get(k) || '').trim();
+    const lead = {
+      source: 'spotlight', name: `${v('first_name')} ${v('last_name')}`.trim(), email: v('email'), phone: v('phone'),
+      business: v('business_name'), website: v('website'), summary: 'Sioux Falls Go: free spotlight',
+      message: 'Confirmed: owns a full-time, local home service, health and wellness, or professional service business.', link: location.href,
+    };
+    const toTownScore = fetch('https://mytownscore.com/ops-api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead), keepalive: true })
+      .then((r) => r.ok).catch(() => false);
+    const toNetlify = fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(fd as any).toString() })
+      .then((r) => r.ok).catch(() => false);
+    const [a, b] = await Promise.all([toTownScore, toNetlify]);
+    if (a || b) {
+      sf.reset(); sf.hidden = true;
+      status.textContent = "Thank you. Your spotlight request is in. I'll be in touch soon. Francis";
+      status.className = 'form-status is-success'; status.hidden = false; sf.after(status);
+    } else {
+      status.textContent = "That didn't go through. Please try again in a minute.";
+      status.className = 'form-status is-error'; status.hidden = false;
+      btn.disabled = false; btn.textContent = 'Book My Free Spotlight';
+    }
+  });
+
   document.querySelectorAll('.tab-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('is-active'));
@@ -259,6 +297,19 @@ const championBenefits = [
 </script>
 
 <style>
+  .apply-section { max-width: 44rem; margin-inline: auto; }
+  .apply-intro { display: flex; gap: 1.2rem; align-items: center; margin-bottom: 1.6rem; }
+  .apply-intro img { width: 5.5rem; height: 5.5rem; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 4px #fff, 0 0 0 6px var(--color-gold); }
+  .apply-intro h2 { margin: .3rem 0 .4rem; }
+  .apply-intro .apply-sub { margin: 0; }
+  #spotlight-form { background: #fff; border: 1px solid var(--color-line); border-radius: 1.3rem; padding: 2rem; box-shadow: 0 30px 60px -36px rgba(27,42,74,.45); }
+  .fit-check { display: flex !important; flex-direction: row !important; gap: .75rem; align-items: flex-start; background: var(--color-river-light); border-radius: .9rem; padding: 1rem 1.1rem; font-weight: 600; color: var(--color-navy); line-height: 1.45; cursor: pointer; }
+  .fit-check input { width: 1.25rem; height: 1.25rem; margin-top: .1rem; flex: none; accent-color: var(--color-orange); }
+  #spotlight-submit { width: 100%; font-size: 1.0625rem; padding: 1rem; }
+  .form-status { font-weight: 600; margin: 1rem 0 0; }
+  .form-status.is-success { background: #eaf7ef; color: var(--color-success); border-radius: 1rem; padding: 1.4rem; font-size: 1.0625rem; }
+  .form-status.is-error { color: #C0392B; }
+  @media (max-width: 40rem) { #spotlight-form { padding: 1.3rem; } .apply-intro { flex-direction: column; align-items: flex-start; } }
   .hero {
     position: relative; background: linear-gradient(155deg, var(--color-navy) 0%, #24406b 55%, var(--color-river) 130%);
     padding: 4.5rem 0 5rem; overflow: hidden; text-align: center;

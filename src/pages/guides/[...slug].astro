@@ -99,7 +99,7 @@ const articleSchema = {
   description: article.data.seo.description,
   datePublished: article.data.publishedAt.toISOString(),
   dateModified: article.data.updatedAt.toISOString(),
-  author: { '@type': 'Organization', name: article.data.author, url: site },
+  author: { '@type': 'Organization', name: article.data.author, url: article.data.author === 'SAJMedia' ? 'https://sajmedia.co' : site },
   publisher: { '@type': 'Organization', name: 'Sioux Falls Go', url: site, logo: { '@type': 'ImageObject', url: `${site}/images/sfg-logo.png` } },
   mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
   image: { '@type': 'ImageObject', url: new URL(hero.og, site).toString(), width: 1200, height: 630, caption: hero.alt },
@@ -142,7 +142,7 @@ const schema = [articleSchema, breadcrumbSchema, ...faqSchema];
 
     <span class="eyebrow">{article.data.contentType.replace('-', ' ')}</span>
     <h1>{article.data.title}</h1>
-    <p class="byline">By {article.data.author} · Updated {article.data.updatedAt.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</p>
+    <p class="byline">By {article.data.author === 'SAJMedia' ? <a href="https://sajmedia.co" rel="author">SAJMedia</a> : article.data.author} · Updated {article.data.updatedAt.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</p>
 
     <figure class="article-hero">
       <img src={hero.src} srcset={hero.srcset} sizes={HERO_SIZES} alt={hero.alt} width={hero.width} height={hero.height} fetchpriority="high" decoding="async" class="article-hero-img" />

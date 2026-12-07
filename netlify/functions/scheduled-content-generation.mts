@@ -2,7 +2,13 @@ import { getStore } from '@netlify/blobs';
 import { runDraftGeneration, heroForDraft } from './_shared/draft-generator.mts';
 import { photoSubjectFor, photoQueryFor } from './_shared/hero-photo.mts';
 import { buildArticleFile, commitNewFile, cleanDraft, validateDraft, isNearDuplicate } from './_shared/article-file.mts';
-import { chicagoToday, planNextSlot, planClusterSlot, PUBLISH_WEEKDAYS } from './_shared/schedule.mts';
+import { chicagoToday, planNextSlot, planClusterSlot, nextSlotOn, PUBLISH_WEEKDAYS } from './_shared/schedule.mts';
+
+// Site-wide pace: two articles a week (Tuesday and Friday), taking turns across categories.
+// Each run keeps at most SITE_BUFFER articles scheduled ahead, and the next one goes to the
+// category that has waited longest since its last article.
+const SITE_WEEKDAYS = [2, 5];
+const SITE_BUFFER = 2;
 
 // A Netlify SCHEDULED function. "0 14 * * 1,3" is 2 PM UTC every Monday and
 // Wednesday. Each run writes at most ONE article.
@@ -117,13 +123,17 @@ export default async () => {
       const topic = pillarTopic || (queue.topics || []).find((t: any) => open(t.slug));
       if (!topic) continue;
       unfinished++;
-      const ahead = articleIndex.filter((a) => a.cluster === queue.cluster && a.publishedAt > today).length
-        + pending.filter((p) => p.cluster === queue.cluster).length;
       const backfill = topic.publishDate && topic.publishDate <= today;
-      if (backfill || ahead < (queue.bufferTarget || 3)) due.push({ queue, topic, ahead: backfill ? -1 : ahead });
+      // how long since this category last got an article (published or scheduled): oldest goes next
+      const lastDate = articleIndex.filter((a) => a.cluster === queue.cluster).map((a) => a.publishedAt).filter(Boolean).sort().pop() || '0000-00-00';
+      const waiting = pending.some((p) => p.cluster === queue.cluster);
+      if (backfill || !waiting) due.push({ queue, topic, ahead: backfill ? -1 : 0, lastDate } as any);
     }
-    if (!due.length) break;
-    due.sort((a, b) => a.ahead - b.ahead || (photoMisses[a.topic.slug] || 0) - (photoMisses[b.topic.slug] || 0));
+    const siteAhead = articleIndex.filter((a) => a.publishedAt > today).length + pending.length;
+    const dueNow = due.filter((d: any) => d.ahead < 0 || siteAhead < SITE_BUFFER);
+    if (!dueNow.length) break;
+    due.length = 0; due.push(...dueNow);
+    due.sort((a: any, b: any) => a.ahead - b.ahead || a.lastDate.localeCompare(b.lastDate) || (photoMisses[a.topic.slug] || 0) - (photoMisses[b.topic.slug] || 0));
     const { queue, topic } = due[0];
     const res = await runQueuedTopic(topic, queue, articleIndex, photoMisses[topic.slug] || 0);
     last = res;
@@ -231,7 +241,7 @@ async function runQueuedTopic(next: any, queue: any, articleIndex: any[], misses
     // otherwise it takes the series' next open slot.
     const publishDate = next.publishDate && /^\d{4}-\d{2}-\d{2}$/.test(next.publishDate)
       ? next.publishDate
-      : planClusterSlot(clusterDates, chicagoToday(), queue.publishWeekdays || PUBLISH_WEEKDAYS, queue.firstPublishDate, queue.everyNDays);
+      : (() => { const t = chicagoToday(); const last = articleIndex.map((a) => a.publishedAt).filter((d) => typeof d === 'string' && d > t).sort().pop(); return nextSlotOn(last || t, SITE_WEEKDAYS); })();
     const file = buildArticleFile({ draft: withImage, categorySlug, contentType: next.contentType, relatedBusinesses, publishDate, slug: next.slug, cluster, clusterRole: isPillar ? 'pillar' : 'support' });
     const res = await commitNewFile(file.path, file.content, `Content Engine: schedule "${draft.title}" for ${publishDate}`);
     if (res.ok) {

@@ -8,7 +8,7 @@ clusterRole: "support"
 relatedArticles: ["how-to-choose-a-marketing-agency-in-sioux-falls", "marketing-agencies-faq-sioux-falls"]
 relatedBusinesses: []
 evergreen: true
-author: "Sioux Falls Go Editorial"
+author: "SAJMedia"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2025-05-07

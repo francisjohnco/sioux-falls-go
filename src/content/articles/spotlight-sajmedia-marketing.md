@@ -6,7 +6,7 @@ relatedNeighborhoods: []
 relatedArticles: []
 relatedBusinesses: ["sajmedia-marketing"]
 evergreen: false
-author: "Sioux Falls Go Editorial"
+author: "SAJMedia"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2026-07-15

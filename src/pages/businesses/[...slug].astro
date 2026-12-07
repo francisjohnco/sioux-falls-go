@@ -539,8 +539,8 @@ const schema = {
     {relatedGuides.length > 0 && (
       <section class="guides-section">
         <div class="contour-rule" role="presentation"></div>
-        <span class="eyebrow">From the Knowledge Base</span>
-        <h2>Helpful guides for {category.data.name.toLowerCase()}</h2>
+        <span class="eyebrow">{category.id === 'marketing-agencies' ? 'For local business owners' : 'From the Knowledge Base'}</span>
+        <h2>{category.id === 'marketing-agencies' ? 'Guides to grow your Sioux Falls business' : `Helpful guides for ${category.data.name.toLowerCase()}`}</h2>
         <div class="guides-grid">
           {relatedGuides.slice(0, 3).map((article) => (
             <a class="guide-card" href={`/guides/${article.id}`}>

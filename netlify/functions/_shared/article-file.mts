@@ -118,7 +118,7 @@ export function buildArticleFile(input: BuildInput): { path: string; slug: strin
     embeddedFaqs: draft.embeddedFaqs || [],
     sponsoredBy: sponsoredBy || undefined,
     evergreen: true,
-    author: author || 'Sioux Falls Go Editorial',
+    author: author || (categorySlug === 'marketing-agencies' ? 'SAJMedia' : 'Sioux Falls Go Editorial'),
     aiAssisted: true,
     reviewedBy: undefined, // deliberately left blank, set when a human actually reviews it
     publishedAt: publishDate,

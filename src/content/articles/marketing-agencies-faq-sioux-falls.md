@@ -7,7 +7,7 @@ clusterRole: "support"
 relatedArticles: ["how-much-does-it-cost-to-hire-a-marketing-agency-in-sioux-falls", "how-to-choose-a-marketing-agency-in-sioux-falls", "seasonal-marketing-sioux-falls-businesses"]
 relatedBusinesses: []
 evergreen: true
-author: "Sioux Falls Go Editorial"
+author: "SAJMedia"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2025-05-28

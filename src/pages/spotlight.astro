@@ -1,0 +1,202 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import Icon from '../components/Icon.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Get Your Business in Front of Sioux Falls, Free',
+  description: 'Sioux Falls Go listings are free and invite-only. Book a free spotlight for your local business.',
+};
+
+const gets = [
+  { icon: 'layers', title: 'Your own spotlight page', body: 'A real profile written from a conversation with you, so the people searching for what you do find you and understand why you are different.' },
+  { icon: 'newspaper', title: 'Shown where locals are reading', body: 'Your spotlight is surfaced in the guides and answers on Sioux Falls Go that match your work, and shared across our channels.' },
+  { icon: 'star', title: 'The RankAPro review app', body: 'A simple way to ask happy customers for Google reviews, so your reputation keeps growing after the spotlight goes live.' },
+];
+
+const steps = [
+  { title: 'Book your free spotlight', body: 'Tell us about your business in about two minutes.' },
+  { title: 'A short real conversation', body: 'If it looks like a fit, Francis calls you to hear what you do and what you are proud of. No template to fill in.' },
+  { title: 'Your spotlight goes live', body: 'We write it, publish it and share it. It is a page you can send customers to and link from your own site.' },
+];
+---
+<BaseLayout
+  title="Get Your Business in Front of Sioux Falls, Free"
+  description="Sioux Falls Go listings are free but invite-only. You earn the spot by being excellent and standing behind your work. Book your free spotlight."
+  canonicalPath="/spotlight"
+  schema={schema}
+>
+  <SiteHeader slot="header" />
+
+  <section class="sp-hero">
+    <div class="sp-beam" aria-hidden="true"></div>
+    <div class="container sp-hero-inner">
+      <div class="sp-copy">
+        <span class="sp-eyebrow"><span class="dot"></span> Free and invite-only</span>
+        <h1>Get your business in front of Sioux Falls, <span>free</span></h1>
+        <p class="sp-lede">The best local businesses aren't always the ones with the biggest ad budgets. Sioux Falls Go is the place to find them.</p>
+        <p class="sp-body">Our listings are free, but invite-only. You don't get on by paying the most. You earn the spot by being excellent and standing behind your work.</p>
+        <div class="sp-cta-row">
+          <a class="sp-cta" href="/get-featured#apply">Book Your Free Spotlight</a>
+          <span class="sp-note">Takes about 2 minutes. No cost, no contract.</span>
+        </div>
+      </div>
+      <figure class="sp-founder">
+        <div class="sp-photo">
+          <img src="/images/scenic/francis-founder.jpg" alt="Francis, content director for Sioux Falls Go" width="560" height="700" fetchpriority="high" />
+        </div>
+        <figcaption class="sp-quote">
+          <p>"Great local businesses shouldn't get buried while big companies buy all the attention. A free spotlight puts your work in front of the neighbors who are already looking for it."</p>
+          <span class="sp-who"><strong>Francis</strong> Content Director, Sioux Falls Go</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sp-section">
+    <div class="container">
+      <div class="sp-head">
+        <span class="eyebrow">What your free spotlight includes</span>
+        <h2>Built to bring more locals your way</h2>
+      </div>
+      <div class="sp-gets">
+        {gets.map((g) => (
+          <div class="sp-get">
+            <div class="sp-icon"><Icon name={g.icon} size={22} /></div>
+            <h3>{g.title}</h3>
+            <p>{g.body}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-section sp-steps-band">
+    <div class="container">
+      <div class="sp-head">
+        <span class="eyebrow">How it works</span>
+        <h2>Three steps, and we do the writing</h2>
+      </div>
+      <ol class="sp-steps">
+        {steps.map((s, i) => (
+          <li>
+            <span class="sp-num">{i + 1}</span>
+            <div><h3>{s.title}</h3><p>{s.body}</p></div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="sp-section">
+    <div class="container sp-fit">
+      <div>
+        <span class="eyebrow">Who it's for</span>
+        <h2>Spots are earned, not bought</h2>
+        <p>Sioux Falls Go only features businesses locals can trust. To be considered, your business should be:</p>
+      </div>
+      <ul class="sp-checks">
+        <li><Icon name="check" size={18} /> A full-time, locally owned home service, health and wellness, or professional service business</li>
+        <li><Icon name="check" size={18} /> Serving the Sioux Falls area</li>
+        <li><Icon name="check" size={18} /> Rated 4.8 stars or higher on Google</li>
+        <li><Icon name="check" size={18} /> Open and ready for more customers</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sp-final">
+    <div class="container sp-final-inner">
+      <h2>Your work already speaks for itself. Let's make sure Sioux Falls hears it.</h2>
+      <a class="sp-cta" href="/get-featured#apply">Book Your Free Spotlight</a>
+      <p>Sioux Falls Go is run by SAJMedia, a local marketing agency in Sioux Falls. Your spotlight runs whether you ever hire us or not.</p>
+    </div>
+  </section>
+
+  <SiteFooter slot="footer" />
+</BaseLayout>
+
+<style>
+  .sp-hero {
+    position: relative; overflow: hidden; color: #fff;
+    background: radial-gradient(120% 90% at 85% 10%, #2b4a7a 0%, var(--color-navy) 55%, #121c33 100%);
+    padding: 4.5rem 0 5rem;
+  }
+  .sp-beam {
+    position: absolute; top: -30%; right: 4%; width: 46rem; height: 140%; pointer-events: none;
+    background: conic-gradient(from 200deg at 50% 0%, transparent 0deg, rgba(245,180,41,.28) 18deg, rgba(240,126,35,.12) 34deg, transparent 52deg);
+    filter: blur(18px); transform-origin: 50% 0%; animation: sway 9s ease-in-out infinite alternate;
+  }
+  @keyframes sway { from { transform: rotate(-5deg); } to { transform: rotate(6deg); } }
+  .sp-hero-inner { position: relative; display: grid; grid-template-columns: 1.15fr 1fr; gap: 3.5rem; align-items: center; }
+  .sp-eyebrow {
+    display: inline-flex; align-items: center; gap: .5rem; background: rgba(255,255,255,.12); border-radius: var(--radius-pill);
+    padding: .45rem 1rem; font-weight: 700; font-size: .8125rem; letter-spacing: .05em; text-transform: uppercase;
+  }
+  .sp-eyebrow .dot { width: .45rem; height: .45rem; border-radius: 50%; background: var(--color-gold); box-shadow: 0 0 0 4px rgba(245,180,41,.25); }
+  .sp-hero h1 { color: #fff; font-family: var(--font-display); font-weight: 800; font-size: clamp(2.3rem, 5vw, 3.6rem); line-height: 1.05; margin: 1.3rem 0 1.1rem; letter-spacing: -.02em; }
+  .sp-hero h1 span { color: var(--color-gold); }
+  .sp-lede { font-size: 1.25rem; line-height: 1.5; color: rgba(255,255,255,.92); margin: 0 0 .9rem; max-width: 34rem; }
+  .sp-body { font-size: 1.0625rem; line-height: 1.6; color: rgba(255,255,255,.74); margin: 0 0 2rem; max-width: 34rem; }
+  .sp-cta-row { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .sp-cta {
+    display: inline-flex; align-items: center; background: var(--color-orange); color: #fff; font-weight: 800; font-size: 1.0625rem;
+    padding: 1.05rem 2rem; border-radius: .8rem; text-decoration: none; box-shadow: 0 16px 34px -10px rgba(240,126,35,.6);
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .sp-cta:hover { color: #fff; transform: translateY(-2px); box-shadow: 0 22px 40px -12px rgba(240,126,35,.7); }
+  .sp-note { color: rgba(255,255,255,.62); font-size: .9rem; }
+
+  .sp-founder { margin: 0; position: relative; }
+  .sp-photo { position: relative; border-radius: 1.6rem; overflow: hidden; aspect-ratio: 4 / 5; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); }
+  .sp-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(18,28,51,.55)); }
+  .sp-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .sp-quote {
+    position: relative; margin: -4.5rem 1.2rem 0; background: #fff; color: var(--color-ink); border-radius: 1.2rem;
+    padding: 1.4rem 1.5rem 1.2rem; box-shadow: 0 24px 50px -20px rgba(0,0,0,.45); z-index: 1;
+  }
+  .sp-quote::before { content: ''; position: absolute; left: 0; top: 1.2rem; bottom: 1.2rem; width: 4px; border-radius: 4px; background: var(--color-orange); }
+  .sp-quote p { margin: 0 0 .8rem; font-size: 1.0625rem; line-height: 1.55; color: var(--color-navy); font-weight: 500; }
+  .sp-who { font-size: .875rem; color: var(--color-navy-light); }
+  .sp-who strong { color: var(--color-navy); margin-right: .35rem; }
+
+  .sp-section { padding: 4.5rem 0; }
+  .sp-head { text-align: center; max-width: 40rem; margin: 0 auto 2.6rem; }
+  .sp-head h2 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); margin: .5rem 0 0; }
+  .sp-gets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+  .sp-get { background: var(--color-surface); border-radius: 1.2rem; padding: 2rem 1.7rem; border: 1px solid var(--color-line); transition: transform .25s ease, box-shadow .25s ease; }
+  .sp-get:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -24px rgba(27,42,74,.35); }
+  .sp-icon { width: 3rem; height: 3rem; border-radius: .9rem; display: grid; place-items: center; background: linear-gradient(135deg, var(--color-orange), var(--color-gold)); color: #fff; margin-bottom: 1.1rem; }
+  .sp-get h3 { margin: 0 0 .5rem; font-size: 1.15rem; }
+  .sp-get p { margin: 0; color: var(--color-navy-light); line-height: 1.6; }
+
+  .sp-steps-band { background: var(--color-river-light); }
+  .sp-steps { list-style: none; padding: 0; margin: 0 auto; max-width: 52rem; display: grid; gap: 1rem; counter-reset: s; }
+  .sp-steps li { display: flex; gap: 1.2rem; align-items: flex-start; background: #fff; border-radius: 1.1rem; padding: 1.4rem 1.6rem; box-shadow: 0 10px 30px -22px rgba(27,42,74,.4); }
+  .sp-num { flex: none; width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--color-navy); color: #fff; font-weight: 800; font-family: var(--font-display); }
+  .sp-steps h3 { margin: .15rem 0 .3rem; font-size: 1.1rem; }
+  .sp-steps p { margin: 0; color: var(--color-navy-light); line-height: 1.55; }
+
+  .sp-fit { display: grid; grid-template-columns: 1fr 1.1fr; gap: 3rem; align-items: center; }
+  .sp-fit h2 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); margin: .5rem 0 .8rem; }
+  .sp-fit p { color: var(--color-navy-light); line-height: 1.6; margin: 0; }
+  .sp-checks { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+  .sp-checks li { display: flex; gap: .8rem; align-items: flex-start; background: var(--color-surface); border-radius: .9rem; padding: 1rem 1.2rem; font-weight: 600; color: var(--color-navy); line-height: 1.45; }
+  .sp-checks :global(svg) { flex: none; color: var(--color-success); margin-top: .1rem; }
+
+  .sp-final { background: radial-gradient(100% 120% at 50% 0%, #2b4a7a 0%, var(--color-navy) 60%); color: #fff; padding: 4.5rem 0; text-align: center; }
+  .sp-final-inner { max-width: 44rem; }
+  .sp-final h2 { color: #fff; font-size: clamp(1.7rem, 3.6vw, 2.4rem); line-height: 1.2; margin: 0 0 1.8rem; }
+  .sp-final p { color: rgba(255,255,255,.66); font-size: .9375rem; margin: 1.6rem auto 0; max-width: 34rem; }
+
+  @media (max-width: 56rem) {
+    .sp-hero { padding: 3rem 0 3.5rem; }
+    .sp-hero-inner, .sp-fit { grid-template-columns: 1fr; gap: 2.4rem; }
+    .sp-founder { max-width: 26rem; margin: 0 auto; width: 100%; }
+    .sp-gets { grid-template-columns: 1fr; }
+    .sp-section { padding: 3.2rem 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { .sp-beam { animation: none; } .sp-cta, .sp-get { transition: none; } }
+</style>

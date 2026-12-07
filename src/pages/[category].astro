@@ -204,8 +204,17 @@ const schema = [
   {articles.length > 0 && (
     <section class="guides-band" aria-labelledby="guides-heading">
       <div class="container">
-        <span class="eyebrow">From the Knowledge Base</span>
-        <h2 id="guides-heading">Helpful guides for {category.data.name.toLowerCase()}</h2>
+        {category.id === 'marketing-agencies' ? (
+          <>
+            <span class="eyebrow">For local business owners</span>
+            <h2 id="guides-heading">Guides to grow your Sioux Falls business</h2>
+          </>
+        ) : (
+          <>
+            <span class="eyebrow">From the Knowledge Base</span>
+            <h2 id="guides-heading">Helpful guides for {category.data.name.toLowerCase()}</h2>
+          </>
+        )}
         <div class="grid">
           {articles.slice(0, 6).map((article) => (
             <a class="guide-card" href={`/guides/${article.id}`}>
