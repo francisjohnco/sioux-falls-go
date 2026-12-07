@@ -18,7 +18,7 @@ reviews:
   - author: "Viola Van Meeteren"
     rating: 5
     text: "Josh was super.  He explained what was happening.  Very efficient in his work.  Very professional. Ensured we were satisfied and happy before leaving.  If I hear of anyone needing garage help I will be recommending this company."
-    date: "2 weeks ago"
+    date: "3 weeks ago"
   - author: "Deborah Friman"
     rating: 5
     text: "Josh with Precision Garage Door of Sioux Falls just left after replacing the springs in our garage door and it's like having a new door. He previously did some work on the rollers and brackets and I was glad to see that he was the technician that came out to do the spring replacement. The door has never run so smoothly and quietly!\nHe's an example of the type of employee any service related company would want on their roster.\nTop notch job Josh!\nDeb Friman"
@@ -30,7 +30,7 @@ reviews:
   - author: "Chris McClendon"
     rating: 5
     text: "Chase did a awsome job with the whole job from begining to end, he knows his knowledge and showed  and explained what was wrong. Once  he figured out he provide the solution that needed to be done.  He communicated great and sent me pictures/ video once it was completed. I would recommend precision garage to other people after these experience. A company that cares about there customer and provideing a awsome service and keeping to fixing it the right way, is well worth the cost."
-    date: "5 months ago"
+    date: "6 months ago"
 ---
 
 Precision Garage Door Service handles repairs, replacements, and opener installation for Sioux Falls homes. Reviewers consistently mention same-day service and technicians who explain the actual problem before recommending a fix, rather than the most expensive one.
