@@ -1,7 +1,6 @@
 ---
 title: "Where to Eat in Downtown Sioux Falls If You're Just Passing Through"
 category: "restaurants-dining"
-heroImage: "/images/stock/restaurant-workers.jpg"
 contentType: "visitor-guide"
 relatedArticles: ["best-restaurants-in-sioux-falls", "sioux-falls-dining-a-locals-guide"]
 relatedBusinesses: ["shahi-india-grill"]
@@ -19,6 +18,12 @@ embeddedFaqs:
     answer: "Yes — downtown, Falls Park, and the SculptureWalk are all within reasonable walking distance of each other, making it practical to combine dining with sightseeing without needing to drive between stops."
   - question: "Should I try something other than a chain while visiting?"
     answer: "Downtown's independent restaurants, including some genuinely distinctive regional cuisine options, are worth prioritizing if you want a meal that feels specifically Sioux Falls rather than identical to home."
+heroImage: "https://images.pexels.com/photos/18336834/pexels-photo-18336834.jpeg"
+heroImageAlt: "Empty outdoor dining tables and chairs line a narrow brick alley beside a restaurant with large windows."
+heroImageCredit:
+  photographer: "Connor Scott McManus"
+  profileUrl: "https://www.pexels.com/@connorscottmcmanus"
+  source: "Pexels"
 ---
 
 If you're in Sioux Falls for a short visit and staying near downtown for Falls Park and the SculptureWalk, you don't need a car to eat well.

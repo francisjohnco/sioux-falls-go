@@ -20,6 +20,12 @@ embeddedFaqs:
     answer: "A common rule of thumb is that if repair costs exceed roughly 50% of replacement cost, or the appliance is near the end of its typical lifespan, replacement often makes more sense — a good technician will tell you this honestly rather than push a repair."
   - question: "Do repair costs vary by appliance brand?"
     answer: "Yes — parts availability and complexity vary significantly by brand and model, which can affect both repair cost and how quickly it can be completed."
+heroImage: "https://images.pexels.com/photos/133022/pexels-photo-133022.jpeg"
+heroImageAlt: "A cluttered wooden workbench covered with screws, spray cans, and repair tools in a small workshop."
+heroImageCredit:
+  photographer: "Alexander Dummer"
+  profileUrl: "https://www.pexels.com/@alexander-dummer-37646"
+  source: "Pexels"
 ---
 
 Appliance repair service calls in Sioux Falls typically run $75-$150 for diagnosis, with total repair costs varying widely by appliance type and the specific issue found.
