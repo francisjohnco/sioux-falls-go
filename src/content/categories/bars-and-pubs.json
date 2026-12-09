@@ -19,5 +19,12 @@
     "description": "Discover bars & pubs in Sioux Falls."
   },
   "icon": "utensils",
-  "parentCategory": "restaurants-dining"
+  "parentCategory": "restaurants-dining",
+  "heroImage": "https://images.pexels.com/photos/1267357/pexels-photo-1267357.jpeg",
+  "heroImageAlt": "A tattooed bartender pours a golden craft beer from a row of tap handles at a sunlit taproom bar.",
+  "heroImageCredit": {
+    "photographer": "ELEVATE",
+    "profileUrl": "https://www.pexels.com/@elevate",
+    "source": "Pexels"
+  }
 }

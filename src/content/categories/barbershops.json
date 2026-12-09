@@ -19,5 +19,12 @@
     "description": "Discover barbershops in Sioux Falls."
   },
   "icon": "sparkles",
-  "parentCategory": "beauty-personal-care"
+  "parentCategory": "beauty-personal-care",
+  "heroImage": "https://images.pexels.com/photos/7697476/pexels-photo-7697476.jpeg",
+  "heroImageAlt": "A barber carefully applies a straight razor shave to a reclined customer beneath bright vanity lights.",
+  "heroImageCredit": {
+    "photographer": "RDNE Stock project",
+    "profileUrl": "https://www.pexels.com/@rdne",
+    "source": "Pexels"
+  }
 }

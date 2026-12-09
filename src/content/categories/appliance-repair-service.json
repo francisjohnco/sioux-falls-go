@@ -53,5 +53,12 @@
       "a": "Yes, cooling problems are one of the most common refrigerator repairs and are often caused by a dirty condenser coil, a failing fan, or a refrigerant issue. A technician can usually diagnose the cause during the first visit. If it involves refrigerant, the technician must be EPA certified to handle it legally, so ask about that credential if it comes up."
     }
   ],
-  "contentUpdatedAt": "2026-11-18"
+  "contentUpdatedAt": "2026-11-18",
+  "heroImage": "https://images.pexels.com/photos/17134085/pexels-photo-17134085.jpeg",
+  "heroImageAlt": "Stainless steel double wall ovens built into modern kitchen cabinetry with open shelving and countertop appliances.",
+  "heroImageCredit": {
+    "photographer": "Gustavo Galeano Maz",
+    "profileUrl": "https://www.pexels.com/@fotografiagmazg",
+    "source": "Pexels"
+  }
 }

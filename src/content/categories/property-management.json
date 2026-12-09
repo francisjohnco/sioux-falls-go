@@ -18,5 +18,12 @@
     "title": "Top-Rated Property Management in Sioux Falls, SD",
     "description": "Discover property management in Sioux Falls."
   },
-  "icon": "key"
+  "icon": "key",
+  "heroImage": "https://images.pexels.com/photos/41329707/pexels-photo-41329707.jpeg",
+  "heroImageAlt": "Empty living room with gleaming hardwood floors, gray walls, and two bright windows in a renovated house.",
+  "heroImageCredit": {
+    "photographer": "William L (PleaseLinkToOurWebsite)",
+    "profileUrl": "https://www.pexels.com/@william-l-pleaselinktoourwebsite-1752285",
+    "source": "Pexels"
+  }
 }
