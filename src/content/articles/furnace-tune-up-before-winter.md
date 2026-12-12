@@ -16,6 +16,12 @@ updatedAt: 2026-10-13
 seo:
   title: "Furnace Tune-Up Before Winter in Sioux Falls Worth It?"
   description: "Sioux Falls winters hit hard and fast. Here's what a real furnace tune-up includes, what it costs nationally, and the red flags that mean walk away."
+heroImage: "https://images.pexels.com/photos/41329784/pexels-photo-41329784.jpeg"
+heroImageAlt: "A furnace and water heater stand in a clean unfinished basement with exposed ductwork overhead."
+heroImageCredit:
+  photographer: "William L (PleaseLinkToOurWebsite)"
+  profileUrl: "https://www.pexels.com/@william-l-pleaselinktoourwebsite-1752285"
+  source: "Pexels"
 ---
 
 Sioux Falls winters do not ease in gradually. Temperatures can drop from comfortable to dangerous within a day or two in October, and a furnace that sat idle all summer may not be ready for that. A furnace tune-up before winter is the one maintenance step that catches small problems before they become a no-heat emergency call on a Friday night in January.

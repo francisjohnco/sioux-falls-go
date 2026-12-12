@@ -16,6 +16,12 @@ updatedAt: 2026-10-11
 seo:
   title: "How to Choose an HVAC Company in Sioux Falls"
   description: "License checks, written quotes, load calculations, permits: here is exactly what to ask before hiring a furnace or AC company in Sioux Falls."
+heroImage: "https://images.pexels.com/photos/8188721/pexels-photo-8188721.jpeg"
+heroImageAlt: "A person reviews a printed form on a clipboard while typing on a laptop at a wooden table."
+heroImageCredit:
+  photographer: "Kampus Production"
+  profileUrl: "https://www.pexels.com/@kampus"
+  source: "Pexels"
 ---
 
 Choosing the right HVAC company matters as much as choosing the right equipment. A bad install on a good furnace can shorten its life, void the warranty, and leave you chasing cold rooms for years. If you want the full picture on heating and cooling decisions first, start with [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls), then come back here when you are ready to hire.
