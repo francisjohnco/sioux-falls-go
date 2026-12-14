@@ -1,7 +1,6 @@
 ---
 title: "Appliance Repair FAQ: Sioux Falls Homeowners' Most Common Questions"
 category: "appliance-repair-service"
-heroImage: "/images/scenic/downtown-1.jpg"
 contentType: "faq"
 relatedArticles: ["how-much-does-it-cost-to-hire-an-appliance-repair-company-in-sioux-falls", "how-to-choose-an-appliance-repair-company-in-sioux-falls", "appliances-south-dakota-winters-sioux-falls"]
 relatedBusinesses: ["the-appliance-doc"]
@@ -14,6 +13,12 @@ updatedAt: 2025-04-30
 seo:
   title: "Sioux Falls Appliance Repair FAQ | Sioux Falls Go"
   description: "Answers to the appliance repair questions Sioux Falls homeowners ask most — cost, hard water, and hiring."
+heroImage: "https://images.pexels.com/photos/28272321/pexels-photo-28272321.jpeg"
+heroImageAlt: "A bright kitchen with gray shaker cabinets, stainless steel refrigerator, range, and microwave on light hardwood floors."
+heroImageCredit:
+  photographer: "The R.E Editor"
+  profileUrl: "https://www.pexels.com/@the-r-e-editor-849420489"
+  source: "Pexels"
 ---
 
 ## Why do appliances seem to wear out faster in Sioux Falls?
