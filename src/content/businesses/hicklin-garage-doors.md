@@ -7,7 +7,7 @@ claimed: false
 address: "27083 Henry Pl #14, Sioux Falls, South Dakota 57108"
 phone: "(605) 332-5188"
 googleRating: 4.9
-googleReviewCount: 693
+googleReviewCount: 697
 seo:
   title: "Hicklin Garage Doors: Repair, Install & Openers"
   description: "Hicklin Garage Doors (formerly ACS Door Services) offers garage door repair and installation in Sioux Falls. Real reviews and a 4.9-star rating."
@@ -24,14 +24,14 @@ reviews:
     rating: 5
     text: "I had great service from start to finish.  It was convenient to schedule my service through google/text after hours.   Technician gave me a courtesy call to let me know he was on the way.  He was confident, knowledgeable, very respectful, and skilled at his craft.  He addressed my concerns and went the extra mile to make sure my door was repaired to not just his standard, but also mine. Highly recommend Hicklin for garage door services."
     date: "a month ago"
-  - author: "S Toll"
-    rating: 3
-    text: "They wouldn’t give an estimate for a simple single stall spring over the phone. Had to pay $85 for a technician to come to my home to let me know it would be over $500. Paid the service fee and called another reputable garage door company in Sioux Falls, got an estimate over the phone for $200 and had the work done. This company is way over priced. Shop around before having them do any work."
-    date: "2 weeks ago"
   - author: "Joan-Marie Reker"
     rating: 5
     text: "Installer (Joe) was polite, professional, patient. He explained available options to fix or replace the garage door, track and opener without trying to oversell. He worked efficiently and expertly installed the agreed parts. He came back the next day to troubleshoot and fix a different issue. I can confidently recommend this business to anyone needing repairs or a new garage door opener."
-    date: "3 weeks ago"
+    date: "4 weeks ago"
+  - author: "Jane Boysen"
+    rating: 5
+    text: "I made a call and The next morning the representative showed up 10 minutes early. Wonderful start. He was kind understanding and had the equipment he needed to put in the new garage door opener. Then. It was done in a timely manner and I appreciated it so much. Definitely five star."
+    date: "2 months ago"
 ---
 
 Hicklin Garage Doors, formerly ACS Door Services, is a family-owned Sioux Falls company serving residential, commercial, and agricultural customers since 2002. Reviewers frequently mention same-day service and technicians who arrive within the hour for urgent repairs.
