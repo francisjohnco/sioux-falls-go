@@ -16,6 +16,12 @@ updatedAt: 2026-12-06
 seo:
   title: "Google Business Profile Checklist for Sioux Falls"
   description: "Step-by-step checklist to optimize your Google Business Profile in Sioux Falls, covering categories, photos, reviews, posts, and monthly upkeep."
+heroImage: "https://images.pexels.com/photos/67112/pexels-photo-67112.jpeg"
+heroImageAlt: "Laptop open to Google search page on a wooden desk beside a smartphone and notebook."
+heroImageCredit:
+  photographer: "Caio"
+  profileUrl: "https://www.pexels.com/@caio"
+  source: "Pexels"
 ---
 
 Your Google Business Profile is often the first thing a potential customer sees before they ever visit your website or walk through your door. For a Sioux Falls business, that first impression carries extra weight: according to Mayor Paul TenHaken, as reported by SiouxFalls.Business in January 2026, the city added 5,088 new residents in a single year, bringing the total to 224,676. Those newcomers do not have a go-to dentist or plumber yet, and many of them will find you, or not find you, on Google Maps first. Getting your profile right is one of the highest-return tasks you can do this week, and [The 4 Pillars of a Growing Sioux Falls Business](/guides/four-pillars-local-business-growth-sioux-falls) explains exactly where it fits in the bigger picture.
