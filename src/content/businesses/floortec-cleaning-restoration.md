@@ -6,15 +6,15 @@ address: "230 Beech Ave #2, Tea, SD 57064"
 phone: "(800) 507-1822"
 placeId: "ChIJeeUzwDfJjocR3bfGXNenV3A"
 googleRating: 5
-googleReviewCount: 84
+googleReviewCount: 85
 seo:
   title: "FloorTec Cleaning & Restoration: Water Damage and Cleaning"
   description: "FloorTec Cleaning & Restoration handles flood cleanup, mold mitigation, and cleaning for Sioux Falls area homes. Real reviews and a 5.0-star rating."
 reviews:
-  - author: "Connie Dorzok"
+  - author: "Colby Zuhlke"
     rating: 5
-    text: "These guys came in and shampooed carpets for me and did a marvelous job. They always do highly recommend"
-    date: "2 weeks ago"
+    text: "Had some water damage in a recent storm and they showed up within a few days of calling and had an estimate shortly after. Very timely service. Happy we went with FloorTec!"
+    date: "a week ago"
   - author: "Lea"
     rating: 5
     text: "I would highly recommend Adam and his team at FloorTec for any cleaning project you have. They did everything in their power to expedite the cleaning project on our mom's house so we could get it on the market.They got it done a month before another cleaning company had quoted us. They do a fantastic job."
@@ -27,10 +27,10 @@ reviews:
     rating: 5
     text: "Absolutely fantastic crew!! Fast response, quality referral for recovery work, and great service by all from the flood cleanup to the final carpet cleaning! Would highly recommend!!"
     date: "a month ago"
-  - author: "Jill Wermers"
+  - author: "Connie Dorzok"
     rating: 5
-    text: "We were incredibly happy with the carpet cleaning. Floor Tech did an exceptional job!"
-    date: "2 weeks ago"
+    text: "These guys came in and shampooed carpets for me and did a marvelous job. They always do highly recommend"
+    date: "3 weeks ago"
 ---
 
 FloorTec Cleaning & Restoration helps Sioux Falls area homeowners with flood cleanup, mold mitigation, carpet cleaning, and duct cleaning, working out of Tea.
