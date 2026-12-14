@@ -110,6 +110,8 @@ const fullTitle = title.length + 17 <= 60 && !/sioux falls go/i.test(title) ? `$
     <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
 
     {allSchemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+    {/* TownScore tracker: visits, phone taps and form fills on every public page (Sioux Falls Go is site-sioux-falls-go in TownScore) */}
+    {!Astro.url.pathname.startsWith('/admin') && <script is:inline src="https://mytownscore.com/t.js" data-site="a8qnd5wvvf4w" defer></script>}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
