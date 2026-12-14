@@ -7,7 +7,7 @@ claimed: false
 address: "3509 S Phillips Ave, Sioux Falls, South Dakota 57105"
 phone: "(605) 368-2555"
 googleRating: 4.9
-googleReviewCount: 245
+googleReviewCount: 246
 seo:
   title: "Pro Garage Doors: Sales, Repair & Installation"
   description: "Pro Garage Doors offers residential and commercial garage door sales, repair, and installation in Sioux Falls. Real reviews and a 4.9-star rating."
@@ -15,7 +15,7 @@ reviews:
   - author: "Magen M Wilson"
     rating: 5
     text: "Highly recommend Pro Garage! One of our garage door springs broke, and we initially hired another company to repair it. Unfortunately, when they arrived, they increased their price to FOUR times what we were originally quoted. That’s when we found Pro Garage, and I’m so glad we did! Their pricing was fair and stayed within the original quote, with no hidden fees or surprises. Brad was the technician who came out, and he was fast, efficient, professional, and incredibly friendly!  It’s refreshing to find a company that is honest, reliable, and stands behind its pricing. We will definitely be using Pro Garage for any of our future garage door needs! Highly recommend!"
-    date: "a month ago"
+    date: "2 months ago"
   - author: "Ashley Magnuson"
     rating: 5
     text: "Highly recommend Pro Garage Door! They were incredibly quick to respond and came out right away to troubleshoot the issues we were having with our garage door. They were professional, knowledgeable, efficient, and so helpful throughout the entire process. It’s such a relief to work with a company that genuinely cares about helping their customers and gets the job done quickly and correctly. We had a great experience from start to finish and will absolutely use Pro Garage Door again for any issues!"
