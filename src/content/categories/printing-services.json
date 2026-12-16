@@ -53,5 +53,12 @@
       "a": "Bring a clear idea of what you need, the quantity, your deadline, and any existing brand colors or logos you want matched. If you already have a file, bring it on a USB drive or be ready to email it, and the shop can tell you right away whether anything needs to be adjusted before printing."
     }
   ],
-  "contentUpdatedAt": "2026-11-18"
+  "contentUpdatedAt": "2026-11-18",
+  "heroImage": "https://images.pexels.com/photos/5642074/pexels-photo-5642074.jpeg",
+  "heroImageAlt": "A woman in a colorful striped sweater operates a manual printing press in a bright, well-organized art studio.",
+  "heroImageCredit": {
+    "photographer": "Anna Shvets",
+    "profileUrl": "https://www.pexels.com/@shvetsa",
+    "source": "Pexels"
+  }
 }

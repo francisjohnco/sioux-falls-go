@@ -52,5 +52,12 @@
       "a": "Many Sioux Falls residents now work with preparers entirely remotely through secure document portals and video calls, and that can work well. The important thing is confirming the preparer is a real credentialed individual with a valid PTIN, not a pop-up service that disappears after filing season. Checking reviews and verifying credentials through the IRS directory at irs.gov adds a useful layer of confidence."
     }
   ],
-  "contentUpdatedAt": "2026-11-18"
+  "contentUpdatedAt": "2026-11-18",
+  "heroImage": "https://images.pexels.com/photos/7654448/pexels-photo-7654448.jpeg",
+  "heroImageAlt": "A woman in a blazer reviews file folders at a desk with a laptop and stacked documents in a bright office.",
+  "heroImageCredit": {
+    "photographer": "Pavel Danilyuk",
+    "profileUrl": "https://www.pexels.com/@pavel-danilyuk",
+    "source": "Pexels"
+  }
 }

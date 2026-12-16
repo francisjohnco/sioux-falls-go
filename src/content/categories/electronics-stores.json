@@ -53,5 +53,12 @@
       "a": "That depends on the product and the terms. Ask what the warranty actually covers, whether repairs happen locally or require mailing the device away, and how the coverage compares to your credit card's built-in purchase protection before you decide."
     }
   ],
-  "contentUpdatedAt": "2026-11-18"
+  "contentUpdatedAt": "2026-11-18",
+  "heroImage": "https://images.pexels.com/photos/25809226/pexels-photo-25809226.jpeg",
+  "heroImageAlt": "Tablets with keyboard cases displayed on a counter in a modern electronics store, with TVs visible in the background.",
+  "heroImageCredit": {
+    "photographer": "Matheus Bertelli",
+    "profileUrl": "https://www.pexels.com/@bertellifotografia",
+    "source": "Pexels"
+  }
 }

@@ -18,5 +18,12 @@
     "title": "Featured in Sioux Falls, SD",
     "description": "Discover featured in Sioux Falls."
   },
-  "icon": "star"
+  "icon": "star",
+  "heroImage": "https://images.pexels.com/photos/34021984/pexels-photo-34021984.jpeg",
+  "heroImageAlt": "A row of gold trophies displayed on a folding table outdoors at dusk, with apartment buildings in the background.",
+  "heroImageCredit": {
+    "photographer": "ViAn Photography",
+    "profileUrl": "https://www.pexels.com/@vian-photography-1491190549",
+    "source": "Pexels"
+  }
 }
