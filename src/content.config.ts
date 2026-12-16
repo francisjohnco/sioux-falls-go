@@ -186,6 +186,9 @@ const businesses = defineCollection({
     ownerName: z.string().optional(), // powers the "Meet the Owner" card — omitted entirely if not provided, never inferred or guessed
     ownerRole: z.string().optional(), // shown under the owner's name in the profile sidebar, e.g. "Owner and Lead Technician"
     logo: z.string().optional(), // business logo, shown next to the owner's name in the profile sidebar
+    ownerPhoto: z.string().optional(), // the owner's photo for the Storefront header's owner card (Champions)
+    sfbnProfile: z.string().url().optional(), // their Sioux Falls Business Network member page, when they hold a seat
+    services: z.array(z.string()).default([]), // short service names shown as chips under the Storefront header
     ownerQuote: z.string().optional(), // short personal line for that same card, distinct from pullQuote
     responseTime: z.string().optional(), // lowercase phrase completing "Usually responds ___", e.g. "within 1 hour", "within 24 hours" — set by the business owner to describe their own real response time, never a universal default
     excerpt: z.string().optional(), // 1-2 sentence summary, distinct from the full profile body — for card previews and social sharing

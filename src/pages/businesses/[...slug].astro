@@ -37,6 +37,8 @@ const ownerInitials = (business.data.ownerName || business.data.name).split(/\s+
 const category = await getEntry(business.data.category);
 const neighborhood = business.data.neighborhood ? await getEntry(business.data.neighborhood) : null;
 const isChampion = business.data.partnershipTier === 'community-champion';
+const nameInitials = business.data.name.split(/\s+/).filter((w) => /^[A-Za-z0-9]/.test(w)).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
+const mapsLink = business.data.latitude && business.data.longitude ? `https://maps.google.com/?q=${business.data.latitude},${business.data.longitude}` : business.data.address ? `https://maps.google.com/?q=${encodeURIComponent(business.data.address)}` : '';
 
 // Related guides: same category
 const allArticles = await getLiveArticles();
@@ -172,6 +174,57 @@ const schema = {
 >
   <SiteHeader slot="header" />
 
+  {isChampion ? (
+  <section class="sf">
+    <div class="sf-cover" style={business.data.heroImage ? `background-image: url(${business.data.heroImage})` : undefined}>
+      <p class="sf-crumbs"><a href="/local-pros">Local Pros</a> / <a href={`/${category.data.slug}`}>{category.data.name}</a></p>
+    </div>
+    <div class="container">
+      <div class="sf-id">
+        <div class="sf-logo">{business.data.logo ? <img src={business.data.logo} alt={`${business.data.name} logo`} width="104" height="104" /> : <span class="sf-mono">{nameInitials}</span>}</div>
+        <div class="sf-name">
+          <p class="sf-badges">
+            {isVerified && <a href="/verified" class="sf-b sf-b--ver"><Icon name="check" size={13} /> Verified</a>}
+            <a href="/community-champion" class="sf-b sf-b--champ">Community Champion</a>
+            {business.data.sfbnProfile && <a href={business.data.sfbnProfile} class="sf-b sf-b--sfbn">SFBN member</a>}
+          </p>
+          <h1>{business.data.name}</h1>
+          <p class="sf-cat"><a href={`/${category.data.slug}`}>{category.data.name}</a> in Sioux Falls</p>
+          <div class="sf-meta">
+            {business.data.googleRating && <span><span class="sf-stars">★★★★★</span> <b>{business.data.googleRating.toFixed(1)}</b> · {business.data.googleReviewCount} Google reviews</span>}
+            {business.data.hoursSchedule && <span class="trust-stat open-now-indicator" id="open-now-indicator-trust" hidden></span>}
+            {business.data.address && business.data.showAddress && <span><Icon name="pin" size={14} /> {business.data.address.replace(/, South Dakota/, ', SD')}</span>}
+          </div>
+        </div>
+        <div class="sf-acts">
+          {smartCTA.external ? (
+            <a href={smartCTA.href} target="_blank" rel="nofollow noopener" class="sf-cta"><Icon name="clipboard" size={18} /> {smartCTA.label}</a>
+          ) : (
+            <a href={smartCTA.href} class="sf-cta"><Icon name="clipboard" size={18} /> {smartCTA.label}</a>
+          )}
+        </div>
+      </div>
+      <div class="sf-row">
+        <div>
+          <div class="sf-quick">
+            {business.data.phone && <a href={`tel:${business.data.phone.replace(/[^\d+]/g, '')}`}><Icon name="phone" size={18} /><span>Call</span></a>}
+            {business.data.phone && <a href={`sms:${business.data.phone.replace(/[^\d+]/g, '')}`}><Icon name="mail" size={18} /><span>Text</span></a>}
+            {mapsLink && <a href={mapsLink} target="_blank" rel="noopener"><Icon name="map" size={18} /><span>Directions</span></a>}
+            {business.data.website && <a href={business.data.website} target="_blank" rel="noopener"><Icon name="globe" size={18} /><span>Website</span></a>}
+            <button type="button" class="sf-share" id="copy-link-btn-champion"><Icon name="share" size={18} /><span>Share</span></button>
+          </div>
+          {business.data.services.length > 0 && <p class="sf-services">{business.data.services.map((x) => <span>{x}</span>)}</p>}
+        </div>
+        {business.data.ownerName && (
+          <a class="sf-owner" href={business.data.sfbnProfile || '#about-owner'}>
+            {business.data.ownerPhoto ? <img src={business.data.ownerPhoto} alt={business.data.ownerName} width="44" height="44" /> : <span class="sf-oi">{ownerInitials}</span>}
+            <span><b>{business.data.ownerName}</b><small>{business.data.ownerRole || 'Owner'}{business.data.sfbnProfile && <> · <em>Meet them on SFBN</em></>}</small></span>
+          </a>
+        )}
+      </div>
+    </div>
+  </section>
+  ) : (
   <div class="champion-hero-v2" style={business.data.heroImage ? `background-image: linear-gradient(155deg, rgba(22,35,61,0.55), rgba(61,90,133,0.45)), url(${business.data.heroImage}); background-size: cover; background-position: center;` : undefined}>
     <div class="champion-hero-glow"></div>
     <div class="container champion-hero-inner-v2">
@@ -193,6 +246,7 @@ const schema = {
       </div>
     </div>
   </div>
+  )}
 
   <!-- Mobile-only sticky Call + smart CTA bar -->
   <div class="hero-sticky-bar">
@@ -215,6 +269,7 @@ const schema = {
     </div>
   )}
 
+  {!isChampion && (
   <div class="trust-bar">
     <div class="container trust-bar-inner">
       <div class="trust-stats">
@@ -237,6 +292,7 @@ const schema = {
       )}
     </div>
   </div>
+  )}
 
   <div class="container page">
     <div class="tabs" role="tablist">
@@ -247,9 +303,23 @@ const schema = {
       {mailerDeal && <button class="tab tab--postcard" data-tab="postcard" role="tab"><Icon name="mail" size={13} /> Postcard Offer</button>}
     </div>
 
-    <div class="champion-grid-v2">
+    <div class={`champion-grid-v2${isChampion ? ' sf-grid' : ''}`}>
       <div class="champion-main">
         <div class="tab-panel is-active" data-panel="story">
+          {isChampion && business.data.reviews.length > 0 && (
+            <div class="sf-reviews desk-only">
+              <div class="sf-reviews-hd"><h2>What customers say</h2>{business.data.placeId && <a href={`https://www.google.com/maps/place/?q=place_id:${business.data.placeId}`} target="_blank" rel="nofollow noopener">From Google · Read all {business.data.googleReviewCount || ''}</a>}</div>
+              <div class="sf-reviews-grid">
+                {business.data.reviews.slice(0, 3).map((r) => (
+                  <figure class="sf-rcard">
+                    <span class="sf-stars">{'★'.repeat(r.rating)}</span>
+                    <blockquote>{r.text.length > 190 ? r.text.slice(0, r.text.lastIndexOf(' ', 190)) + '…' : r.text}</blockquote>
+                    <figcaption><i>{r.author.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase()}</i><span>{r.author}<small>{r.date ? `${r.date} · ` : ''}Google review</small></span></figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
+          )}
           <div class="prose story">{woven.html ? <Fragment set:html={woven.html} /> : <Content />}</div>
 
           {featuredReview && (
@@ -422,6 +492,11 @@ const schema = {
           )}
         </div>
 
+        {isChampion && (mailerDeal || regularDeals.length > 0) && (
+          <button type="button" class="card sf-deal" data-go-tab="specials">
+            <small>Special</small><b>{(mailerDeal || regularDeals[0]).data.title}</b><span>See the details →</span>
+          </button>
+        )}
         {isChampion && (
           <div class="card champion-badge-card">
             <a href="/community-champion" class="champion-badge-link" aria-label="What a Sioux Falls Go Community Champion is"><picture><source srcset="/images/community-champion-seal.webp" type="image/webp" /><img src="/images/community-champion-seal.png" alt="Sioux Falls Go Community Champion badge" width="480" height="480" loading="lazy" decoding="async" /></picture></a>
@@ -430,6 +505,12 @@ const schema = {
           </div>
         )}
 
+        {isChampion && business.data.sfbnProfile && business.data.ownerName && (
+          <a class="card sf-member" href={business.data.sfbnProfile}>
+            {business.data.ownerPhoto ? <img src={business.data.ownerPhoto} alt="" width="52" height="52" loading="lazy" /> : <span class="sf-oi">{ownerInitials}</span>}
+            <span><small>Sioux Falls Business Network member</small><b>{business.data.ownerName}</b><em>See {business.data.ownerName.split(' ')[0]}'s member page →</em></span>
+          </a>
+        )}
         {spotlights.length > 0 && (
           <div class="spotlight-block">
             <h3>Latest from {business.data.name}</h3>
@@ -445,7 +526,7 @@ const schema = {
     </div>
 
     {business.data.reviews.length > 0 && (
-      <section class="reviews-section" id="reviews-section">
+      <section class={`reviews-section${isChampion ? ' mob-only' : ''}`} id="reviews-section">
         <div class="contour-rule" role="presentation"></div>
         <span class="eyebrow">What People Are Saying</span>
         <h2>Reviews</h2>
@@ -950,6 +1031,81 @@ const schema = {
   .cc-btn:hover { background: var(--color-orange-dark); border-color: var(--color-orange-dark); color: #fff; }
   .cc-btn--ghost { margin-top: 0.6rem; background: #fff; color: var(--color-navy); border-color: var(--color-line); }
   .cc-btn--ghost:hover { background: var(--color-surface); color: var(--color-navy); border-color: var(--color-line); }
+  /* Storefront header (Community Champions) */
+  .sf { background: var(--color-bg); }
+  .sf-cover { position: relative; height: 13rem; background: linear-gradient(135deg, var(--color-navy), var(--color-river)) center / cover no-repeat; }
+  .sf-cover::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(27,42,74,0.15), rgba(27,42,74,0.55)); }
+  .sf-crumbs { position: relative; z-index: 1; max-width: var(--container, 72rem); margin: 0 auto; padding: 1rem var(--space-3, 1rem) 0; font-size: 0.85rem; color: #fff; }
+  .sf-crumbs a { color: #fff; text-decoration: none; opacity: 0.9; }
+  .sf-crumbs a:hover { text-decoration: underline; }
+  .sf-id { display: grid; grid-template-columns: auto 1fr auto; gap: 1.25rem; align-items: end; margin-top: -3.25rem; position: relative; z-index: 2; }
+  .sf-logo { width: 7.5rem; height: 7.5rem; border-radius: 1.25rem; background: #fff; border: 4px solid #fff; box-shadow: 0 10px 30px rgba(27,42,74,0.18); overflow: hidden; display: flex; align-items: center; justify-content: center; }
+  .sf-logo img { display: block; width: 86%; height: 86%; object-fit: contain; }
+  .sf-mono { font-family: var(--font-display); font-weight: 700; font-size: 2.2rem; color: var(--color-navy); }
+  .sf-name { padding-top: 3.6rem; min-width: 0; }
+  .sf-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.4rem; }
+  .sf-b { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.75rem; font-weight: 600; padding: 0.22rem 0.6rem; border-radius: 999px; text-decoration: none; }
+  .sf-b--ver { background: #E6F5EC; color: #1E7A44; }
+  .sf-b--champ { background: #FFF4DB; color: #8A5A00; }
+  .sf-b--sfbn { background: var(--color-river-light); color: var(--color-river); }
+  .sf h1 { font-family: var(--font-display); font-size: clamp(1.7rem, 3.4vw, 2.5rem); line-height: 1.1; margin: 0; color: var(--color-navy); }
+  .sf-cat { margin: 0.25rem 0 0; color: var(--color-navy-light); font-size: 0.98rem; }
+  .sf-cat a { color: var(--color-river); font-weight: 600; text-decoration: none; }
+  .sf-meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin-top: 0.6rem; font-size: 0.9rem; color: var(--color-ink); align-items: center; }
+  .sf-meta > span { display: inline-flex; align-items: center; gap: 0.3rem; }
+  .sf-meta .trust-stat { margin: 0; }
+  .sf-stars { color: var(--color-gold); letter-spacing: 0.05em; }
+  .sf-acts { padding-bottom: 0.3rem; }
+  .sf-cta { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--color-orange); color: #fff; font-weight: 700; padding: 0.9rem 1.4rem; border-radius: 0.8rem; text-decoration: none; box-shadow: 0 8px 20px rgba(240,126,35,0.3); white-space: nowrap; }
+  .sf-cta:hover { background: var(--color-orange-dark); }
+  .sf-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1.25rem 0 1.4rem; border-bottom: 1px solid var(--color-line); }
+  .sf-quick { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .sf-quick a, .sf-quick button { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.6rem 0.95rem; border: 1px solid var(--color-line); border-radius: 0.7rem; background: #fff; color: var(--color-navy); font: 600 0.9rem var(--font-body); text-decoration: none; cursor: pointer; }
+  .sf-quick a:hover, .sf-quick button:hover { border-color: var(--color-river); color: var(--color-river); }
+  .sf-services { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0 0; }
+  .sf-services span { font-size: 0.8rem; background: var(--color-surface); border: 1px solid var(--color-line); padding: 0.25rem 0.65rem; border-radius: 999px; color: var(--color-navy-light); }
+  .sf-owner { display: flex; align-items: center; gap: 0.7rem; padding: 0.55rem 0.9rem 0.55rem 0.55rem; border: 1px solid var(--color-line); border-radius: 999px; text-decoration: none; color: var(--color-ink); background: var(--color-surface); }
+  .sf-owner img, .sf-oi { width: 2.75rem; height: 2.75rem; border-radius: 50%; object-fit: cover; flex: none; }
+  .sf-oi { display: grid; place-items: center; background: var(--color-navy); color: #fff; font-weight: 700; font-size: 0.9rem; }
+  .sf-owner b { display: block; font-size: 0.92rem; color: var(--color-navy); }
+  .sf-owner small { display: block; font-size: 0.78rem; color: var(--color-navy-light); }
+  .sf-owner em { font-style: normal; color: var(--color-river); font-weight: 600; }
+  @media (max-width: 45rem) {
+    .sf-cover { height: 9rem; }
+    .sf-id { grid-template-columns: 1fr; gap: 0.6rem; margin-top: -2.75rem; align-items: start; }
+    .sf-logo { width: 5.5rem; height: 5.5rem; border-radius: 1rem; }
+    .sf-name { padding-top: 0; }
+    .sf-cta { width: 100%; justify-content: center; }
+    .sf-quick { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.35rem; }
+    .sf-quick a, .sf-quick button { flex-direction: column; gap: 0.2rem; padding: 0.55rem 0.2rem; font-size: 0.72rem; justify-content: center; }
+    .sf-row > div { width: 100%; }
+    .sf-owner { width: 100%; border-radius: 0.9rem; }
+  }
+
+  /* Desktop only: reviews across the top of the story, sticky sidebar */
+  .mob-only { display: none; }
+  @media (max-width: 45rem) { .desk-only { display: none !important; } .mob-only { display: block; } }
+  .sf-reviews { margin-bottom: var(--space-4, 2rem); }
+  .sf-reviews-hd { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.9rem; }
+  .sf-reviews-hd h2 { margin: 0; font-size: 1.35rem; color: var(--color-navy); }
+  .sf-reviews-hd a { font-size: 0.85rem; color: var(--color-river); font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .sf-reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem; }
+  .sf-rcard { margin: 0; display: flex; flex-direction: column; gap: 0.6rem; padding: 1.1rem; border: 1px solid var(--color-line); border-radius: 1rem; background: #fff; box-shadow: 0 2px 10px rgba(27,42,74,0.05); }
+  .sf-rcard blockquote { margin: 0; font-size: 0.9rem; line-height: 1.55; color: var(--color-ink); flex: 1; }
+  .sf-rcard figcaption { display: flex; align-items: center; gap: 0.55rem; font-size: 0.85rem; font-weight: 600; color: var(--color-navy); }
+  .sf-rcard figcaption i { width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; background: var(--color-river-light); color: var(--color-river); font-style: normal; font-size: 0.75rem; flex: none; }
+  .sf-rcard small { display: block; font-weight: 400; color: var(--color-navy-light); font-size: 0.75rem; }
+  @media (min-width: 45.01rem) and (max-width: 62rem) { .sf-reviews-grid { grid-template-columns: 1fr 1fr; } .sf-rcard:nth-child(3) { display: none; } }
+  @media (min-width: 45.01rem) { .sf-grid .champion-side-v2 { position: sticky; top: 5.5rem; } }
+  .sf-deal { display: block; width: 100%; text-align: left; cursor: pointer; background: linear-gradient(135deg, #FFF4E8, #FFFFFF); border: 1px solid #F8D3B0; font: inherit; }
+  .sf-deal small { display: block; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.7rem; font-weight: 700; color: var(--color-orange-dark); }
+  .sf-deal b { display: block; margin: 0.25rem 0; color: var(--color-navy); font-size: 1rem; }
+  .sf-deal span { font-size: 0.85rem; color: var(--color-river); font-weight: 600; }
+  .sf-member { display: flex; gap: 0.8rem; align-items: center; text-decoration: none; color: var(--color-ink); }
+  .sf-member img, .sf-member .sf-oi { width: 3.25rem; height: 3.25rem; border-radius: 50%; object-fit: cover; }
+  .sf-member small { display: block; font-size: 0.72rem; color: var(--color-navy-light); }
+  .sf-member b { display: block; color: var(--color-navy); }
+  .sf-member em { font-style: normal; font-size: 0.85rem; color: var(--color-river); font-weight: 600; }
 </style>
 
 <script>
@@ -963,12 +1119,21 @@ const schema = {
     });
   });
 
-  const copyBtn = document.getElementById('copy-link-btn') || document.getElementById('copy-link-btn-champion');
-  copyBtn?.addEventListener('click', async () => {
-    await navigator.clipboard.writeText(location.href);
-    const original = copyBtn.innerHTML;
-    copyBtn.innerHTML = 'Copied!';
-    setTimeout(() => { copyBtn.innerHTML = original; }, 1800);
+  document.querySelectorAll<HTMLElement>('[data-go-tab]').forEach((b) => b.addEventListener('click', () => {
+    (document.querySelector(`.tab[data-tab="${b.dataset.goTab}"]`) as HTMLElement | null)?.click();
+    document.querySelector('.tabs')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }));
+  ['copy-link-btn', 'copy-link-btn-champion'].forEach((id) => {
+    const copyBtn = document.getElementById(id);
+    copyBtn?.addEventListener('click', async () => {
+      if (id === 'copy-link-btn-champion' && navigator.share) {
+        try { await navigator.share({ title: document.title, url: location.href }); return; } catch { return; }
+      }
+      await navigator.clipboard.writeText(location.href);
+      const original = copyBtn.innerHTML;
+      copyBtn.innerHTML = 'Copied!';
+      setTimeout(() => { copyBtn.innerHTML = original; }, 1800);
+    });
   });
 
   // Live open/closed indicator, computed from the real hoursSchedule data

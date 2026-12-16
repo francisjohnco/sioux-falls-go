@@ -6,6 +6,13 @@ seo:
   description: "Rent professional-grade drain cleaning equipment in Sioux Falls and handle clogs yourself, with guidance from a team that wants to save you money."
 category: "drain-cleaning"
 heroImage: "/images/businesses/605-drain-solutions.jpg"
+logo: "/images/businesses/605-drain-solutions-logo.png"
+placeId: "ChIJ548lNmbaUasRerirf1gnez4"
+ownerName: "Jeff Mootz"
+ownerRole: "Owner"
+ownerPhoto: "/images/businesses/jeff-mootz.jpg"
+sfbnProfile: "https://siouxfallsbusinessnetwork.com/members/jeff-mootz/"
+services: ["Drain cleaning", "Main sewer line", "Toilet clogs", "Drain machine rental"]
 hoursSchedule:
   mon: "7:30 AM - 5:30 PM"
   tue: "7:30 AM - 5:30 PM"
