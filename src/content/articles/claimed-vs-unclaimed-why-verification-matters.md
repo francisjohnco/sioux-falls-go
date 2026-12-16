@@ -45,7 +45,7 @@ Here's the honest difference between a claimed, verified listing and one that's 
 - Shows the green "Verified" badge — the same trust signal visitors already recognize from every other listing on the site
 - A profile written from an actual conversation with you, not a generic template
 - Eligible for the homepage spotlight and priority placement across the site
-- Access to the RankAPro app, so real customer reviews keep building your reputation automatically instead of sitting still
+- Access to the RankAPro review app, so you can send review requests to happy customers yourself and keep your reputation growing
 - A business we can genuinely stand behind, because we've actually talked to you
 
 ## Why "Verified" matters more than it looks
@@ -64,7 +64,7 @@ Here's the honest difference between a claimed, verified listing and one that's 
 
 ## What claiming actually gets you
 
-Once you claim your listing, you're also connected to the RankAPro app — the same review management system that helps a business turn its actual good service into actual good reviews, automatically, instead of hoping happy customers remember to leave one on their own.
+Once you claim your listing, you also get the RankAPro review app, a simple way to send a review request to a happy customer yourself, by text or email, instead of hoping they remember to leave one on their own.
 
 ## Claiming your listing is free
 
