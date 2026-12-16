@@ -11,8 +11,8 @@ embeddedFaqs: [{"question":"How often should I test my sump pump in Sioux Falls?
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
-publishedAt: 2026-12-19
-updatedAt: 2026-12-19
+publishedAt: 2027-01-15
+updatedAt: 2027-01-15
 seo:
   title: "Sump Pump Failure Prevention and Backup Options SF"
   description: "Sioux Falls clay soil and spring thaw put real pressure on sump pumps. Learn how to test yours, pick a battery backup, and avoid a flooded basement."

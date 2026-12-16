@@ -11,8 +11,8 @@ embeddedFaqs: [{"question":"How hard is the water in Sioux Falls exactly?","answ
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
-publishedAt: 2026-12-20
-updatedAt: 2026-12-20
+publishedAt: 2027-01-22
+updatedAt: 2027-01-22
 seo:
   title: "Hard Water and Your Kitchen Remodel in Sioux Falls"
   description: "Sioux Falls water runs up to 15 grains per gallon. Learn which faucet finishes hold up, what it means for your dishwasher, and whether a softener makes sense."

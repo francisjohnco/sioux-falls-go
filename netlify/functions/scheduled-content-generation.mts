@@ -113,6 +113,7 @@ export default async () => {
     if (res.ok) { await store.delete(p.id); console.log(`Published held draft "${draft.title}" for ${t.publishDate}`); }
   }
 
+  const allowBackfill = (await getStore('admin-settings').get('allow-backfill')) === 'on';
   const photoMisses: Record<string, number> = (await engine.get('photo-misses', { type: 'json' }).catch(() => null)) || {};
   for (let run = 0; run < 8 && Date.now() - started < 9 * 60 * 1000; run++) {
     const due: { queue: any; topic: any; ahead: number }[] = [];
@@ -123,7 +124,8 @@ export default async () => {
       const topic = pillarTopic || (queue.topics || []).find((t: any) => open(t.slug));
       if (!topic) continue;
       unfinished++;
-      const backfill = topic.publishDate && topic.publishDate <= today;
+      // Backdated topics only jump the line when the admin switch allows it, so the site stays at two a week.
+      const backfill = allowBackfill && topic.publishDate && topic.publishDate <= today;
       // how long since this category last got an article (published or scheduled): oldest goes next
       const lastDate = articleIndex.filter((a) => a.cluster === queue.cluster).map((a) => a.publishedAt).filter(Boolean).sort().pop() || '0000-00-00';
       const waiting = pending.some((p) => p.cluster === queue.cluster);
@@ -143,7 +145,7 @@ export default async () => {
     if (date) articleIndex.push({ slug: topic.slug, title: topic.title, cluster: queue.cluster, category: queue.category, publishedAt: date, live: date <= today, description: topic.brief || '', heroImage: res.headers.get('x-hero') || undefined });
     else pending.push({ slug: topic.slug, cluster: queue.cluster });
     allSlugs.add(topic.slug);
-    if (!(topic.publishDate && topic.publishDate <= today)) break;
+    if (!(allowBackfill && topic.publishDate && topic.publishDate <= today)) break;
   }
   if (last) return last;
   if (unfinished) return new Response('Every series is far enough ahead', { status: 200 });
@@ -239,7 +241,8 @@ async function runQueuedTopic(next: any, queue: any, articleIndex: any[], misses
     const clusterDates = articleIndex.filter((a) => a.cluster === cluster).map((a) => a.publishedAt).filter(Boolean);
     // A topic can carry its own date (used to backfill a series into the past);
     // otherwise it takes the series' next open slot.
-    const publishDate = next.publishDate && /^\d{4}-\d{2}-\d{2}$/.test(next.publishDate)
+    const ownDate = next.publishDate && /^\d{4}-\d{2}-\d{2}$/.test(next.publishDate) && (await getStore('admin-settings').get('allow-backfill')) === 'on';
+    const publishDate = ownDate
       ? next.publishDate
       : (() => { const t = chicagoToday(); const last = articleIndex.map((a) => a.publishedAt).filter((d) => typeof d === 'string' && d > t).sort().pop(); return nextSlotOn(last || t, SITE_WEEKDAYS); })();
     const file = buildArticleFile({ draft: withImage, categorySlug, contentType: next.contentType, relatedBusinesses, publishDate, slug: next.slug, cluster, clusterRole: isPillar ? 'pillar' : 'support' });

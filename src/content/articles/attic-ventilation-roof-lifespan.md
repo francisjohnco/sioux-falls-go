@@ -11,8 +11,8 @@ embeddedFaqs: [{"question":"Can I add attic ventilation without replacing my who
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
-publishedAt: 2026-12-19
-updatedAt: 2026-12-19
+publishedAt: 2027-01-19
+updatedAt: 2027-01-19
 seo:
   title: "Attic Ventilation and Your Roof's Lifespan Sioux Falls"
   description: "Poor attic ventilation cuts shingle life and causes ice dams. Sioux Falls homeowners: here's what to check, what to ask, and what it costs you to ignore it."

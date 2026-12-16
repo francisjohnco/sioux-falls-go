@@ -11,8 +11,8 @@ embeddedFaqs: [{"question":"Can interior waterproofing fix a crack in my foundat
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
-publishedAt: 2026-12-19
-updatedAt: 2026-12-19
+publishedAt: 2027-01-05
+updatedAt: 2027-01-05
 seo:
   title: "Interior vs Exterior Waterproofing in Sioux Falls"
   description: "Sioux Falls clay soil and freeze-thaw cycles shape which method actually works. Learn how each approach works, what disruption to expect, and what to ask."

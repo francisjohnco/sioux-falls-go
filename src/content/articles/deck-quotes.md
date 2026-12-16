@@ -11,8 +11,8 @@ embeddedFaqs: [{"question":"How many deck quotes should I get in Sioux Falls?","
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
-publishedAt: 2026-12-19
-updatedAt: 2026-12-19
+publishedAt: 2027-01-12
+updatedAt: 2027-01-12
 seo:
   title: "How to Compare Deck Quotes in Sioux Falls"
   description: "Getting multiple deck quotes in Sioux Falls? Learn what to look for line by line, what to ask each builder, and how to spot a low bid that will cost you later."

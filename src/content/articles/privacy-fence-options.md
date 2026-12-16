@@ -11,8 +11,8 @@ embeddedFaqs: [{"question":"Can I build a six-foot privacy fence in my front yar
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
-publishedAt: 2026-12-17
-updatedAt: 2026-12-17
+publishedAt: 2026-12-29
+updatedAt: 2026-12-29
 seo:
   title: "Privacy Fence Ideas for Sioux Falls Homes That Look Good"
   description: "Want a privacy fence that blocks the view without killing your curb appeal? Here are the styles, heights, and local rules Sioux Falls homeowners need to know."

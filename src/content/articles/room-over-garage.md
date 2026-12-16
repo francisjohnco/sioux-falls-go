@@ -11,8 +11,8 @@ embeddedFaqs: [{"question":"How do I know if my room over the garage has any ins
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
-publishedAt: 2026-12-16
-updatedAt: 2026-12-16
+publishedAt: 2026-12-22
+updatedAt: 2026-12-22
 seo:
   title: "Cold Room Over Garage in Sioux Falls Fix It Right"
   description: "Sioux Falls homeowners: here's the checklist for warming a bonus room over the garage. Floor insulation, air sealing, ducts, and what to ask a contractor."

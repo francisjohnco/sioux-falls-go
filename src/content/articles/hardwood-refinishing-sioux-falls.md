@@ -11,8 +11,8 @@ embeddedFaqs: [{"question":"How many times can hardwood floors be refinished bef
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
-publishedAt: 2026-12-16
-updatedAt: 2026-12-16
+publishedAt: 2026-12-18
+updatedAt: 2026-12-18
 seo:
   title: "Refinishing Hardwood Floors in Sioux Falls Worth It?"
   description: "Worn hardwood in your Sioux Falls home? Learn when refinishing beats replacing, what the process costs, and what questions to ask before you decide."

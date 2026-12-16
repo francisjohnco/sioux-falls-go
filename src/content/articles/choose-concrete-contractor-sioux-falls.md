@@ -11,8 +11,8 @@ embeddedFaqs: [{"question":"How many bids should I get for a concrete driveway i
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
-publishedAt: 2026-12-19
-updatedAt: 2026-12-19
+publishedAt: 2027-01-08
+updatedAt: 2027-01-08
 seo:
   title: "How to Choose a Concrete Contractor in Sioux Falls"
   description: "Sioux Falls homeowner's guide to hiring a concrete contractor: written bids, base prep, permits, reinforcement, timelines, and warranty questions to ask."
