@@ -67,7 +67,12 @@ async function loadPending(): Promise<any[]> {
 // (content cluster) is kept a few articles ahead of its own publish days.
 // The open-ended gap filler still runs only on its old Monday and Wednesday
 // slot, once every queue is finished.
+// PAUSED Dec 18, 2026 (Francis): no new articles while the content cleanup runs.
+// Set to false to turn the engine back on.
+const GENERATION_PAUSED = true;
+
 export default async () => {
+  if (GENERATION_PAUSED) return new Response('Article generation is paused', { status: 200 });
   const siteUrl = process.env.URL || process.env.DEPLOY_URL;
   if (!siteUrl) return new Response('Missing site URL env var', { status: 500 });
 
