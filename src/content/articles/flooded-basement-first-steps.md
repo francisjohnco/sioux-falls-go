@@ -16,6 +16,12 @@ updatedAt: 2026-11-15
 seo:
   title: "Flooded Basement in Sioux Falls What to Do First"
   description: "Standing water in your basement? Follow these safety-first steps for Sioux Falls homes, from cutting power to calling insurance before damage gets worse."
+heroImage: "https://images.pexels.com/photos/41511244/pexels-photo-41511244.jpeg"
+heroImageAlt: "Empty unfinished basement with white painted walls, concrete floor, and a small ground-level window."
+heroImageCredit:
+  photographer: "William Lemmon Broadway Insurance Services"
+  profileUrl: "https://www.pexels.com/@william-lemmon-broadway-insurance-services-1752285"
+  source: "Pexels"
 ---
 
 A flooded basement feels urgent because it is urgent. Every hour standing water sits against your framing, drywall, and belongings pushes you closer to a mold problem that is far harder and more expensive to fix than the water itself.
