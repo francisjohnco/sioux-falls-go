@@ -1,7 +1,6 @@
 ---
 title: "The Best Shopping for a Sioux Falls Winter Day"
 category: "shopping-retail"
-heroImage: "/images/stock/store-worker.jpg"
 contentType: "seasonal-guide"
 relatedArticles: ["best-shopping-in-sioux-falls", "shopping-by-neighborhood-sioux-falls"]
 relatedBusinesses: ["animalwisedco"]
@@ -19,6 +18,12 @@ embeddedFaqs:
     answer: "Yes — indoor, climate-controlled shopping has genuine seasonal appeal once outdoor temperatures drop, and the mall district sees real increased foot traffic through the coldest months."
   - question: "Is downtown shopping still practical in winter?"
     answer: "Yes, though walking between shops means dressing for the cold — many downtown shoppers plan routes to minimize outdoor walking time between stops during the coldest stretches."
+heroImage: "https://images.pexels.com/photos/7990522/pexels-photo-7990522.jpeg"
+heroImageAlt: "A woman browses winter coats on a rack inside a bright, modern clothing boutique."
+heroImageCredit:
+  photographer: "Ivan S"
+  profileUrl: "https://www.pexels.com/@ivan-s"
+  source: "Pexels"
 ---
 
 Sioux Falls winters shift shopping patterns in real, practical ways worth planning around.
