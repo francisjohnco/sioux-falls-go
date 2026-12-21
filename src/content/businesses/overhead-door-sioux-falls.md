@@ -8,7 +8,7 @@ placeId: "ChIJAfNGvKXLjocROdEkCNJc1yw"
 latitude: 43.553950
 longitude: -96.782135
 googleRating: 4.8
-googleReviewCount: 987
+googleReviewCount: 989
 hoursSchedule:
   mon: "8:00 AM - 5:00 PM"
   tue: "8:00 AM - 5:00 PM"
@@ -32,7 +32,7 @@ reviews:
   - author: "Regina Schneider"
     rating: 5
     text: "I'm very pleased with Overhead's service and assistance.  I didn't have to wait long for an appointment, the tech was knowledgeable and very helpful with how to maintain my doors for optimal performance.  He came prepared with all the equipment that was needed. Overhead Doors is definitely my go place for my garage needs!"
-    date: "3 weeks ago"
+    date: "a month ago"
   - author: "dave W"
     rating: 5
     text: "Used them for an emergency repair on a Sunday and spring fix the next day. Both techs responded in a timely manner and provided a repair so I could get my car out. The next day they arrived and replaced the broken spring and explained the issue. Both were respecrful and answered my questions. Will use again for repairs"
@@ -40,7 +40,7 @@ reviews:
   - author: "Suzanne Miller"
     rating: 5
     text: "It was great. I got a door handle with a lock on my shed. It wasn't what was discussed but it was what I wanted. Very happy! The person that came was really nice and did a great job."
-    date: "in the last week"
+    date: "a week ago"
 ---
 
 Overhead Door Company of Sioux Falls repairs and installs garage doors and openers for both homes and businesses, working out of its location on North Delbridge Drive on the west side of town.
