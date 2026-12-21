@@ -33,6 +33,27 @@ phone: "(605) 215-6356"
 hours: "Mon-Sat 7:30am-7pm; Sun 2pm-7pm"
 latitude: 43.523859
 longitude: -96.70505
+reviews:
+  - author: "D L"
+    rating: 5
+    text: "An excellent experience all around. Friendly and thorough when explaining how to use the machine. Jeff knows the business well in both the service and rental divisions. Very reasonable pricing. For me, the location is very convenient. Not far from my house. The machine that I rented is top notch. Worked perfectly. I'm recommending to everyone I know. Thank you Jeff!"
+    date: "a month ago"
+  - author: "Cory Karsten"
+    rating: 5
+    text: "Excellent service, super fast and friendly!  Rented the 75’ drain auger and Jeff went out of his way to have it available in 20 minutes.  Best rental price I could find in town and rentals are hard to come by these days."
+    date: "2 months ago"
+  - author: "Ana Rodriguez"
+    rating: 5
+    text: "Excellent service from start to finish! Jeff did an amazing job cleaning our floor drain. He was friendly, professional, and communicated very well throughout the process. The company is quick, reliable, and efficient. They showed up, got the job done, and made the entire experience easy. We truly appreciate their service and would highly recommend them to anyone looking for dependable, quality work!"
+    date: "a month ago"
+  - author: "Kaitlyn Wanamaker"
+    rating: 5
+    text: "Five stars is simply not enough!!\n\nI cannot say enough wonderful things about 605 Drain Solutions!\n\nWe found ourselves dealing with a significant plumbing issue that left half our house unable to drain properly. After exhausting our options trying to fix it ourselves, I came across 605 Drain Solutions and their DIY auger rentals.\n\nFrom the very beginning, the owner was incredibly honest, communicative, and accommodating. When an unexpected equipment issue came up, he immediately reached out with a solution and made sure we were taken care of.\n\nBut what really stood out was his willingness to go above and beyond. He personally came out to our home, walked us through using the equipment, helped us get everything flowing again, and took the time to teach us how to handle similar issues in the future.\n\nHe didn't just help us solve a problem. He gave us the knowledge and confidence to tackle it ourselves next time, and that means so much.\n\nIt's not every day you come across a business owner who genuinely cares about the people he's helping. His kindness, patience, honesty, and willingness to share his knowledge turned an incredibly stressful situation into such a positive experience.\n\nIf you EVER need drain equipment or assistance, please give 605 Drain Solutions your business. This is exactly the kind of small, locally owned business that deserves our community's support.\n\nThere are still genuinely good people in this world and the owner of 605 Drain Solutions is absolutely one of them. 605 Drain Solutions has officially gained a lifelong customer!"
+    date: "a month ago"
+  - author: "Jackie Sheehan"
+    rating: 5
+    text: "This is the company to call! Prices are fair, clearly stated and payment is easy too! You can rent equipment or have Jeff come and do it for you. We choose to have Jeff come out and clear our drain. Easy peasy! He is professional and fast. Will definitely recommend!"
+    date: "3 months ago"
 ---
 
 # Drain Cleaning Help in Sioux Falls That Saves You Time, Stress, and Money
