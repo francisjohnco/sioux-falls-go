@@ -20,18 +20,18 @@ reviews:
     rating: 5
     text: "Highly recommend Pro Garage Door! They were incredibly quick to respond and came out right away to troubleshoot the issues we were having with our garage door. They were professional, knowledgeable, efficient, and so helpful throughout the entire process. It’s such a relief to work with a company that genuinely cares about helping their customers and gets the job done quickly and correctly. We had a great experience from start to finish and will absolutely use Pro Garage Door again for any issues!"
     date: "3 months ago"
-  - author: "M S"
+  - author: "Brandon Grashoff"
     rating: 5
-    text: "Excellent experience! They were quick to respond, showed up on time, and did a great job with our garage door. Professional, knowledgeable, and easy to work with. Everything works perfectly, and the service was top-notch. Highly recommend"
-    date: "3 months ago"
+    text: "Brad was very professional and even answered my questions and gave me tips on maintaining my garage doors to extend their life.   In addition I like the fact that they gave me a ballpark estimate of cost before I authorized them to come out.  Thanks"
+    date: "a week ago"
   - author: "J3r3my Gill"
     rating: 5
     text: "Fast friendly and professional. Tony came to fix my outside keypad and I pointed out another concern that wasn't on my original ticket, he fixed both items on the visit. They stand behind their product and I appreciate that. Would definitely recommend them to anyone looking for garage door products!"
     date: "4 months ago"
-  - author: "Tom Paulson"
+  - author: "M S"
     rating: 5
-    text: "As luck would have it, the cable on my garage door broke last evening.  Called Pro Garage Door and spoke with Dustin.  Told him it wasn't an emergency and could wait until morning.  Early this morning Tony came and replaced the cable in a manner of minutes!  I couldn't have been more pleased!  Great job!  Thanks, Tom"
-    date: "4 months ago"
+    text: "Excellent experience! They were quick to respond, showed up on time, and did a great job with our garage door. Professional, knowledgeable, and easy to work with. Everything works perfectly, and the service was top-notch. Highly recommend"
+    date: "3 months ago"
 ---
 
 Pro Garage Doors has served Sioux Falls for over a decade with residential and commercial garage door sales, service, and repair. Reviewers highlight quick response times and technicians willing to inspect related issues, not just the original complaint.
