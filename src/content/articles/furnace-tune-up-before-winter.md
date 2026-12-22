@@ -51,11 +51,11 @@ After the visit, ask for a written summary of what was checked and what was foun
 
 ## Why Fall Timing Matters Specifically in Sioux Falls
 
-Sioux Falls sits in a humid continental climate. The heating season runs long, often from late September through April, and the furnace carries a heavy load through stretches of single-digit and subzero temperatures.
+The heating season runs long, often from late September through April, and the furnace carries a heavy load through stretches of single-digit and subzero temperatures.
 
 That extended season is exactly why fall timing matters for furnace maintenance before winter. Catching a failing igniter or a weak inducer motor in October costs far less than an emergency service call in February, when technicians are stretched thin and after-hours rates apply.
 
-Fall is also when HVAC companies are busiest with tune-up requests, so scheduling early, September if possible, usually means shorter waits and more appointment flexibility. Sioux Falls homeowners who have worked with local companies mention in their reviews that getting an appointment during peak demand can be genuinely difficult. Book early and you avoid that entirely.
+Fall is also when HVAC companies are busiest with tune-up requests, so scheduling early, September if possible, usually means shorter waits and more appointment flexibility. Sioux Falls homeowners who have worked with local companies mention in their reviews that getting an appointment during peak demand can be difficult. Book early and you avoid that entirely.
 
 One more local factor: Sioux Falls water is hard, running roughly 12 to 15 grains per gallon from the Big Sioux Aquifer. High-efficiency condensing furnaces produce condensate that drains through a line, and mineral buildup in that line is a real possibility here. A good fall tune-up includes checking and clearing that drain before it causes a lockout mid-winter.
 
@@ -77,7 +77,7 @@ Beyond the filter, here is what you can reasonably check yourself before a tune-
 
 None of this replaces a professional inspection, but it makes the technician's time more efficient and gives you something specific to report.
 
-## Maintenance Plans: When They Make Sense and When to Read the Fine Print
+## When a maintenance plan makes sense
 
 Many HVAC companies in Sioux Falls sell annual maintenance plans that bundle a fall furnace tune-up with a spring air conditioning check, sometimes adding priority scheduling or discounts on repairs.
 
@@ -93,7 +93,7 @@ But read the contract before you sign. Ask these specific questions:
 
 A plan that locks you into a multi-year contract with an auto-renew clause and a vague list of what is covered is not a deal. For a deeper look at how to evaluate these plans, [HVAC Maintenance Plans, Are They Worth Paying For?](/guides/hvac-maintenance-plans-explained) works through the fine print in detail.
 
-## Red Flags: When a Tune-Up Becomes a Hard Sell
+## When a tune-up turns into a hard sell
 
 This is the part that frustrates Sioux Falls homeowners the most, based on what they report in reviews: a technician arrives for a routine tune-up and leaves with a list of repairs totaling several thousand dollars, some urgent-sounding and some vague.
 

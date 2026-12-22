@@ -53,7 +53,7 @@ Measure every wall that will have cabinets, floor to ceiling and corner to corne
 - Gas lines if you have them
 - Any soffits or bulkheads above the upper cabinet line
 
-Measure twice, in different spots on the same wall. Walls in older Sioux Falls homes, especially in neighborhoods like McKennan Park or All Saints, are rarely perfectly square or plumb. A wall that reads one dimension at floor level may read differently at ceiling height. Your cabinet designer needs to know about those variations before the order goes in, not after.
+Measure twice, in different spots on the same wall. Walls in older Sioux Falls homes are rarely perfectly square or plumb. A wall that reads one dimension at floor level may read differently at ceiling height. Your cabinet designer needs to know about those variations before the order goes in, not after.
 
 If you are working with a designer, ask how they handle out-of-square walls in the cabinet plan. A good designer will plan every inch of the kitchen with those variations built in, and they will flag any gaps that need to be filled with filler strips.
 

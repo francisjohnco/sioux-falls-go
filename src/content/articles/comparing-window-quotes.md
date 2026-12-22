@@ -26,7 +26,7 @@ heroImageCredit:
 
 Getting three window replacement quotes and finding they are hundreds of dollars apart per window is not unusual. The quotes may not even be for the same thing. Understanding what goes into a window replacement quote is the fastest way to stop comparing apples to oranges and start making a confident decision. For a full picture of the replacement process from start to finish, see [Replacing Windows in Sioux Falls, the Homeowner's Guide](/guides/window-replacement-guide-sioux-falls).
 
-## Full-Frame vs. Insert: The Biggest Price Difference You'll See
+## Full-frame or insert, the biggest price difference you'll see
 
 This one item can explain most of the gap between two window installation cost quotes in Sioux Falls.
 

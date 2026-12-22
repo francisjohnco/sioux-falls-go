@@ -45,7 +45,7 @@ A clogged gutter going into winter does make ice dams worse. Standing water in a
 
 ## Where Ice Dams Really Start
 
-The honest answer is your attic, not your roof line. When the attic floor is under-insulated or has air leaks around fixtures, wiring, and plumbing penetrations, heat from your living space rises directly into the attic cavity.
+The real answer is your attic, not your roof line. When the attic floor is under-insulated or has air leaks around fixtures, wiring, and plumbing penetrations, heat from your living space rises directly into the attic cavity.
 
 That warm attic heats the roof deck from underneath. The deck stays warm enough to melt snow even when it is well below freezing outside.
 
@@ -53,7 +53,7 @@ The fix is sealing those air leaks and adding insulation to the attic floor, not
 
 For a thorough explanation of how ice dams damage roofs and what an attic inspection should cover, the [Ice Dams on Sioux Falls Roofs](/guides/ice-dams-sioux-falls-roof) guide goes deep on the building science and repair side.
 
-## Heat Cables: What They Do and When They Make Sense
+## What heat cables do and when they make sense
 
 Heat cables (also called heat tape or roof de-icing cables) run along the eave and sometimes down into the gutter channel. They draw enough electricity to keep a narrow path of water liquid so meltwater can drain instead of freezing solid.
 

@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Winters in Sioux Falls are not gentle. Between the heavy lake-effect-style dumps that roll in fast and the freeze-thaw cycles that turn a cleared driveway into a skating rink by morning, snow removal is not optional for homeowners here. It is also not simple. There are city ordinances, parking alerts, real penalties, and plenty of ways to damage your concrete or lawn if you get the details wrong. This guide pulls everything together so you know what the rules are, what to watch for when you hire help, and how to protect your property from the first flake to the spring thaw.
+Between heavy snow that piles up fast and the freeze-thaw cycles that turn a cleared driveway into a skating rink by morning, snow removal is not optional for homeowners here. It is also not simple. There are city ordinances, parking alerts, real penalties, and plenty of ways to damage your concrete or lawn if you get the details wrong. This guide pulls everything together so you know what the rules are, what to watch for when you hire help, and how to protect your property from the first flake to the spring thaw.
 
 ## The 48-Hour Sidewalk Rule in Sioux Falls
 
@@ -110,7 +110,7 @@ Snow removal that is done wrong or too aggressively can cost you more in spring 
 
 For lawns and landscaping:
 
-- Mark driveway edges with stakes or driveway markers before the first snow. This is especially important for homeowners in neighborhoods like McKennan Park or All Saints where driveways sit close to mature plantings.
+- Mark driveway edges with stakes or driveway markers before the first snow. This is especially important for homeowners in the neighborhoods south of downtown where driveways sit close to mature plantings.
 - Ask your contractor whether they use stakes and what their policy is if they damage a lawn edge.
 - Document the condition of your driveway edges and landscaping in October with photos. If damage happens, you will have a baseline to reference.
 
@@ -136,7 +136,7 @@ Do not sign until you can answer all of those questions from the contract docume
 
 ## Helping Neighbors Who Cannot Shovel
 
-The City's 48-hour rule is real and the penalties are real, which puts older neighbors and anyone with health limitations in a genuinely difficult position. If you have a neighbor who cannot safely clear their own sidewalk, there are organized ways to help beyond just showing up with a shovel.
+The City's 48-hour rule is real and the penalties are real, which puts older neighbors and anyone with health limitations in a difficult position. If you have a neighbor who cannot safely clear their own sidewalk, there are organized ways to help beyond just showing up with a shovel.
 
 Sioux Falls has informal and formal networks for this, including neighborhood groups and volunteer "snow angel" programs. Coordinating on a block level, even casually, makes it easier to make sure no one is left with an uncleared sidewalk and a mounting fine. For practical ways to organize and what services exist, read [Helping Neighbors Who Cannot Shovel](/guides/helping-neighbors-snow).
 

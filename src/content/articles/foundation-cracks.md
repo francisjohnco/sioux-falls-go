@@ -24,11 +24,11 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-A crack in your basement wall is one of those things you notice once and then can't stop thinking about. Some cracks are genuinely harmless. Others are early warnings of a serious structural problem. Knowing the difference saves you from both unnecessary panic and from missing something that actually needs attention. This article is a companion to [A Dry Basement in Sioux Falls, the Homeowner's Guide](/guides/basement-waterproofing-guide-sioux-falls), focused specifically on reading the cracks you find.
+A crack in your basement wall is one of those things you notice once and then can't stop thinking about. Some cracks are harmless. Others are early warnings of a serious structural problem. Knowing the difference saves you from both unnecessary panic and from missing something that actually needs attention. This article is a companion to [A Dry Basement in Sioux Falls, the Homeowner's Guide](/guides/basement-waterproofing-guide-sioux-falls), focused specifically on reading the cracks you find.
 
 Sioux Falls homeowners have a particular reason to pay attention. The expansive clay soil common throughout this region swells when wet and contracts when dry, putting cycles of pressure on foundation walls that other parts of the country simply don't experience the same way.
 
-## The Crack That's Usually Fine: Hairline Shrinkage Cracks
+## Hairline shrinkage cracks are usually fine
 
 Poured concrete shrinks as it cures. That is not a defect, it is chemistry.
 
@@ -41,11 +41,11 @@ What makes them low concern:
 - They are dry, with no staining, efflorescence (white mineral deposits), or moisture around them
 - They haven't changed in months or years
 
-The honest answer is that most hairline cracks in older Sioux Falls basements are cosmetic. That said, any crack is a potential water entry point. If yours is staying dry and stable, monitor it. If water starts finding it, that changes the conversation.
+The real answer is that most hairline cracks in older Sioux Falls basements are cosmetic. That said, any crack is a potential water entry point. If yours is staying dry and stable, monitor it. If water starts finding it, that changes the conversation.
 
 A simple way to monitor: draw a small pencil mark at each end of the crack and date it. Check back in three to six months. If the crack has grown past your marks, something is moving.
 
-## Cracks That Leak: Why Water Changes the Math
+## Why a crack that leaks changes the math
 
 A crack that leaks is a different problem than a crack that doesn't, even if the crack itself is small.
 
@@ -57,7 +57,7 @@ If a crack is leaking, the right question is not just "how do I seal this crack"
 
 A leaking crack that gets ignored tends to widen over time. Freeze-thaw cycles do real work on wet concrete, expanding water trapped inside the crack each winter.
 
-## Cracks That Signal Structural Movement: The Ones to Take Seriously
+## Cracks that signal structural movement
 
 Some crack patterns are not about concrete shrinkage or minor water infiltration. They indicate that the wall itself is moving.
 
@@ -107,4 +107,4 @@ Recheck in three months and again in six. Bring these photos to any professional
 
 If you are seeing moisture around any crack, also note the weather conditions when it appears. Spring-only leaking points to surface water. Leaking after any rain points to drainage issues. Leaking that seems unrelated to weather could indicate groundwater pressure, which is a different and more serious situation.
 
-Keep these records even if nothing turns out to be wrong. If you sell the home, buyers will ask about foundation cracks, and documented evidence of stability is genuinely reassuring.
+Keep these records even if nothing turns out to be wrong. If you sell the home, buyers will ask about foundation cracks, and documented evidence of stability is reassuring.

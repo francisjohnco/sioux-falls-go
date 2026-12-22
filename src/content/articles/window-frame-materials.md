@@ -36,7 +36,7 @@ The cycle that does the most damage is not pure cold, it is the freeze-thaw cycl
 
 Clay-heavy soil in many Sioux Falls neighborhoods also means foundations and wall framing shift slightly over time. That movement puts stress on a window frame that does not flex. If you have noticed doors or windows that stick seasonally, that is the house moving.
 
-Summer adds the opposite problem. South- and west-facing windows in neighborhoods like McKennan Park or All Saints can receive intense afternoon sun for hours, heating dark-colored frames significantly and driving expansion.
+Summer adds the opposite problem. South- and west-facing windows in the older central neighborhoods can receive intense afternoon sun for hours, heating dark-colored frames significantly and driving expansion.
 
 A good frame material handles both extremes without warping, cracking, or pulling away from the rough opening.
 
@@ -44,7 +44,7 @@ A good frame material handles both extremes without warping, cracking, or pullin
 
 Vinyl (PVC) is by far the most common window frame material in Sioux Falls, and for straightforward reasons.
 
-Vinyl does not rot, does not need painting, and does not conduct heat as readily as aluminum. It cleans easily, which matters when hard water leaves scale on exterior surfaces. Maintenance is genuinely low: an occasional wipe-down and a check of the weatherstripping every few years.
+Vinyl does not rot, does not need painting, and does not conduct heat as readily as aluminum. It cleans easily, which matters when hard water leaves scale on exterior surfaces. Maintenance is low: an occasional wipe-down and a check of the weatherstripping every few years.
 
 The tradeoff is expansion. Vinyl expands and contracts more than fiberglass or wood across a wide temperature range. In a climate with big swings, cheap or thin vinyl frames can warp slightly over time, especially on south-facing exposures. Quality matters here more than material alone.
 

@@ -138,7 +138,7 @@ Downtown Sioux Falls is filled with colorful surprises.
 
 • Many are created or sponsored by local artists and small businesses. Support them when you can!
 
-## **Bonus: Tap into VIP Freebies with Sioux Falls Go**
+## **Bonus VIP freebies with Sioux Falls Go**
 
 If you’re not signed up for the **Local Legends VIP list**, you’re missing out.
 

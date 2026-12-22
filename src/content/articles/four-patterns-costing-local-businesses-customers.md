@@ -28,13 +28,13 @@ If you have ever asked yourself why your business is slow when you know you do g
 
 Sioux Falls is growing fast. According to Mayor Paul TenHaken, reported by SiouxFalls.Business in January 2026, the city added 5,088 residents in a single year, reaching 224,676 by the end of 2025, with the metro projected to hit 360,000 by 2030. Those newcomers are searching for every kind of business, from dentists to dinner spots to contractors, and they do not have a neighbor to ask yet. If your business has a break in the customer journey, those searches go to someone else, usually without you ever knowing.
 
-## Pattern 1: The Invisible Expert
+## Pattern 1, the Invisible Expert
 
 **What you notice:** Your existing customers rave about you. Word of mouth is decent. But new customers are rare, calls from people who do not already know you are almost nonexistent, and you find yourself wondering why you are not getting calls when other businesses with worse reputations seem busier.
 
 This pattern fits businesses that have earned real trust but have done very little to be found by strangers. Your reviews may be solid but few. Your Google Business Profile might be incomplete or unclaimed. Your website may not clearly explain what you do or where you serve. You are essentially invisible to the thousands of people searching right now who have no existing connection to you.
 
-Why it happens: most owners who are genuinely good at their craft got their first customers through relationships, then stayed busy enough that they never needed to build search visibility. It works until growth slows or the referral network thins out.
+Why it happens: most owners who are good at their craft got their first customers through relationships, then stayed busy enough that they never needed to build search visibility. It works until growth slows or the referral network thins out.
 
 A realistic Sioux Falls example: a skilled trades business on the west side of the city does excellent work and has a loyal base of longtime customers. But the owner has never claimed a Google Business Profile, the business name is inconsistent across a few directories, and there are only three reviews online despite a decade of happy customers. A family moving into a new neighborhood in the city searches for that service and scrolls right past.
 
@@ -42,7 +42,7 @@ A realistic Sioux Falls example: a skilled trades business on the west side of t
 
 For a step-by-step walkthrough, the [Google Business Profile Checklist for Sioux Falls Businesses](/guides/google-business-profile-checklist-sioux-falls) covers every field worth filling in.
 
-## Pattern 2: The Well-Known Commodity
+## Pattern 2, the Well-Known Commodity
 
 **What you notice:** You show up in search. People find you. But you are losing jobs to competitors even when you quote a fair price, and customers sometimes go quiet after getting your estimate. You are present, but not chosen.
 
@@ -56,7 +56,7 @@ A realistic Sioux Falls example: a service business downtown has strong visibili
 
 [Why Helpful Content Wins Local Customers](/guides/helpful-content-wins-local-customers) explains exactly how to turn everyday customer questions into content that builds this kind of authority.
 
-## Pattern 3: The One-Time Wonder
+## Pattern 3, the One-Time Wonder
 
 **What you notice:** You get new customers and they seem happy, but your calendar is not building up the way it should. You feel like you are always starting over. Referrals are inconsistent. You are not sure if past customers even remember you.
 
@@ -68,9 +68,9 @@ A realistic Sioux Falls example: a neighborhood business near McKennan Park does
 
 **The first fix:** Set up one simple follow-up message, a text or email sent two to three days after a job is done. Thank them, make sure they were happy, and include a direct link to leave a Google review. According to Google Business Profile Help, replying to reviews shows customers you value their feedback, and more reviews can help your local ranking. Building this habit costs nothing but five minutes of setup.
 
-## Pattern 4: The Foundation Rebuild
+## Pattern 4, the Foundation Rebuild
 
-**What you notice:** Everything feels hard. Calls are rare, referrals are almost nonexistent, reviews are few and old, and you genuinely do not know where your next customer is coming from. You may have tried a few marketing things without seeing results.
+**What you notice:** Everything feels hard. Calls are rare, referrals are almost nonexistent, reviews are few and old, and you really do not know where your next customer is coming from. You may have tried a few marketing things without seeing results.
 
 This pattern means all four pillars are weak at the same time. It is the most common situation for a business that is brand new, went through a rough patch, or simply never built any marketing foundation. It is not a failure, it is a starting point, but it requires a clear order of operations so you do not spread effort thin across four things at once.
 

@@ -51,7 +51,7 @@ It rarely brings in customers all by itself anymore. See [What Your Website Real
 
 ### Will ChatGPT or Google's AI recommend my business?
 
-They can. AI tools lean on what the web already says about you: your website, your reviews, your listings, and mentions on trusted local sites. Clear information and real reviews make you easier to recommend.
+They can. AI tools lean on what the web already says about you: your website, your reviews, your listings, and mentions on vetted local sites. Clear information and real reviews make you easier to recommend.
 
 ## Reviews and Reputation
 

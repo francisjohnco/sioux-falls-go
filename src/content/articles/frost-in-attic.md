@@ -36,7 +36,7 @@ When temperatures swing back above freezing, that frost melts. The water runs do
 
 In Sioux Falls, those freeze-thaw cycles happen repeatedly through January and February. A single cold snap followed by a mild day is enough to turn an attic frost problem into a wet ceiling problem inside the house.
 
-## The Two Main Causes: Air Leaks and Exhaust Fans
+## Air leaks and exhaust fans are the two main causes
 
 Almost every case of attic frost comes down to one or both of these:
 

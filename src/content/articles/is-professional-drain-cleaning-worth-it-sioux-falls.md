@@ -59,4 +59,4 @@ Clearing a drain early costs a few hundred dollars at most. Clearing it after a 
 
 ## A Simple Rule of Thumb
 
-Try one honest DIY attempt on a single slow fixture. Call a professional if it fails, if more than one fixture is affected, or if the problem keeps coming back. If you are unsure, a short phone call costs nothing, and most companies will tell you whether your symptoms sound like a fixture problem or a main line problem. To find a company, the [plumbers in Sioux Falls](/plumbers) page lists local businesses we have checked.
+Try one careful DIY attempt on a single slow fixture. Call a professional if it fails, if more than one fixture is affected, or if the problem keeps coming back. If you are unsure, a short phone call costs nothing, and most companies will tell you whether your symptoms sound like a fixture problem or a main line problem. To find a company, the [plumbers in Sioux Falls](/plumbers) page lists local businesses we have checked.

@@ -52,7 +52,7 @@ Hidden damage is real. A project that starts as cracked grout can open up into r
 
 Always ask for an itemized written bid. That is the only way to compare two contractors fairly and understand exactly what is and is not included. For a deeper look at every cost factor and how to read a bid, see [What Drives the Cost of a Bathroom Remodel in Sioux Falls](/guides/bathroom-remodel-cost-sioux-falls).
 
-## Tub or Shower: Making the Right Call
+## Tub or shower?
 
 One of the most common decisions in a Sioux Falls bathroom remodel is what to do with the tub. Many homeowners have a whirlpool or soaking tub that never gets used, and that footprint is exactly the size of a generous walk-in shower.
 
@@ -126,7 +126,7 @@ A new shower or tub surround that is not waterproofed correctly behind the walls
 
 ## Vanities, Storage, and Small Bathroom Realities
 
-Most Sioux Falls homes, especially in older neighborhoods like McKennan Park and All Saints, have bathrooms that are genuinely small. The original vanity might be 24 inches wide. The door swings into the room. There is no linen closet.
+Most Sioux Falls homes, especially in the neighborhoods south of downtown, have bathrooms that are small. The original vanity might be 24 inches wide. The door swings into the room. There is no linen closet.
 
 Storage and vanity choices in a small bathroom are not just aesthetic. They affect how the room functions every day, whether the door can open fully, and whether two people can use the space at the same time.
 
@@ -134,7 +134,7 @@ A floating vanity can make a small floor look larger. A medicine cabinet recesse
 
 Lighting at the mirror matters more than most homeowners budget for. A single overhead fixture leaves shadows on a face. Side-mounted or bar lighting at mirror height is more functional and not necessarily more expensive. For sizing guidance, clearance requirements, and material choices that hold up to steam and hard water, read [Choosing a Vanity and Storage for a Small Sioux Falls Bathroom](/guides/small-bathroom-vanity-storage).
 
-## Aging in Place: Planning a Bathroom You Can Use for Decades
+## Planning a bathroom you can use for decades
 
 A growing number of Sioux Falls homeowners remodeling their bathrooms are thinking past aesthetics. They want a shower they can step into safely now and in twenty years, without the room feeling institutional.
 

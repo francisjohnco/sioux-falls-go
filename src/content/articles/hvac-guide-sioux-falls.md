@@ -30,7 +30,7 @@ This guide is the full roadmap. It covers how the local climate affects your equ
 
 ## How Sioux Falls Winters and Summers Work Your System
 
-Sioux Falls sits in a humid continental climate. Winters are long and genuinely cold, with temperatures that can drop to minus 20 degrees Fahrenheit or lower for days at a time. Summers bring heat and humidity that push air conditioners hard.
+Winters are long and cold, with temperatures that can drop to minus 20 degrees Fahrenheit or lower for days at a time. Summers bring heat and humidity that push air conditioners hard.
 
 That means your HVAC system is running in extreme conditions on both ends of the year, with almost no rest in between. A furnace that runs five months of hard winter, followed by an AC that runs three months of hot summer, ages faster than the same equipment would in a milder city.
 
@@ -55,7 +55,7 @@ Comfort problems, rooms that won't heat up, humidity that feels wrong, or a syst
 
 If your furnace stops working, there are safe checks you can do yourself before calling a technician. [This guide walks through exactly what to check first](/guides/furnace-not-working-sioux-falls), including the thermostat, filter, breaker, and blower switch, and tells you clearly when to stop and make the call.
 
-## Repair or Replace: How to Think Through the Decision
+## Should you repair or replace?
 
 This is the hardest question most homeowners face, and it comes up at the worst possible moment, usually when the system just failed and it's 10 degrees outside.
 
@@ -128,11 +128,11 @@ How often to change your filter depends on the filter type, whether you have pet
 
 A fall furnace tune-up is worth scheduling before the first cold snap. The [guide on fall tune-ups](/guides/furnace-tune-up-before-winter) explains what a real tune-up includes, what you should get in writing, and the red flags that suggest a company is using the visit to sell rather than to service.
 
-Maintenance plans offered by HVAC companies vary widely. Some are genuinely good value with priority scheduling and real discounts. Others are thin and not worth the annual fee. Read the fine print before you sign.
+Maintenance plans offered by HVAC companies vary widely. Some are good value with priority scheduling and real discounts. Others are thin and not worth the annual fee. Read the fine print before you sign.
 
 ## Safety, Carbon Monoxide, and the Heat Exchanger
 
-Carbon monoxide is the safety risk that homeowners most need to understand when it comes to furnaces. It is colorless, odorless, and genuinely dangerous. It comes from a cracked heat exchanger, a blocked flue, or incomplete combustion, problems that can develop without any visible warning.
+Carbon monoxide is the safety risk that homeowners most need to understand when it comes to furnaces. It is colorless, odorless, and dangerous. It comes from a cracked heat exchanger, a blocked flue, or incomplete combustion, problems that can develop without any visible warning.
 
 Every home with a gas furnace should have carbon monoxide detectors installed on each level, including near sleeping areas. The detector should be listed by an independent testing laboratory. If a detector alarms, get everyone out of the home and call 911 from outside.
 
@@ -144,7 +144,7 @@ Do not ignore a yellow or flickering burner flame on a gas furnace. Blue is corr
 
 Once your core system is running well, a few add-ons make a meaningful difference in a Sioux Falls home specifically.
 
-Whole-home humidifiers are genuinely useful here. Winter air in Sioux Falls is very dry, and forced-air heating makes it drier. Dry air makes you feel colder at the same temperature, causes static electricity, and dries out wood floors and furniture. A whole-home humidifier installs on the furnace and runs automatically. The [guide on whole-home humidifiers](/guides/whole-home-humidifier-sioux-falls) covers whether it makes sense for your home and what to watch out for with window condensation.
+Whole-home humidifiers are useful here. Winter air in Sioux Falls is very dry, and forced-air heating makes it drier. Dry air makes you feel colder at the same temperature, causes static electricity, and dries out wood floors and furniture. A whole-home humidifier installs on the furnace and runs automatically. The [guide on whole-home humidifiers](/guides/whole-home-humidifier-sioux-falls) covers whether it makes sense for your home and what to watch out for with window condensation.
 
 Heat pumps are worth understanding if you are replacing a system. Cold-climate heat pumps have improved significantly and can operate efficiently even when temperatures drop below zero. The electrical panel question is real, though. If your panel is already at capacity, adding a heat pump may require an upgrade. This is a question to ask explicitly before any equipment decision.
 

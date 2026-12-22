@@ -39,7 +39,7 @@ We also search for hidden gems. Businesses that may not be loud online but quiet
 
 That is how you get on our radar.
 
-### Step 2: Your Invitation
+### Step 2. Your Invitation
 
 If we believe your business aligns with our mission, we personally reach out and invite you.
 
@@ -47,7 +47,7 @@ This is important to understand: You are never automatically listed. You are per
 
 We spotlight local legends who serve with care, integrity, and consistency. If you are interested, then and only then do we move to the next step.
 
-### Step 3: Why We Ask You to Book a Call
+### Step 3. Why We Ask You to Book a Call
 
 This is where many people hesitate, so let’s clear this up.
 
@@ -69,7 +69,7 @@ This is what turns your page from a basic business profile into something people
 
 Just a simple, friendly conversation so we can introduce you properly to the city.
 
-### Step 4: We Build Your Spotlight Page
+### Step 4. We Build Your Spotlight Page
 
 After your 15-minute interview, we take everything you shared and craft your spotlight profile.
 
@@ -80,7 +80,7 @@ This page:
   * Builds trust before people even call you
   * Sets you apart from generic listings
 
-### Step 5: You Review Everything Before We Publish
+### Step 5. You Review Everything Before We Publish
 
 We do not publish anything without your approval. We schedule a short **30-minute review call** where:
 
@@ -91,7 +91,7 @@ We do not publish anything without your approval. We schedule a short **30-minut
 
 Only after you approve it do we publish it live.
 
-### Step 6: We Help You Build Local Authority With Reviews
+### Step 6. We Help You Build Local Authority With Reviews
 
 Once your page is live, we also help you strengthen your online authority.
 

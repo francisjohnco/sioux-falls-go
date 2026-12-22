@@ -32,7 +32,7 @@ Depreciation is the part that surprises most people. The insurer figures out wha
 
 That gap is not necessarily gone. It depends entirely on your policy.
 
-## RCV vs. ACV: The Policy Difference That Changes Everything
+## RCV or ACV, the policy difference that changes everything
 
 There are two basic types of roof coverage. Your policy is one or the other, and it matters enormously.
 
@@ -44,7 +44,7 @@ Check the declarations page of your policy. Look for the words "replacement cost
 
 The South Dakota Division of Insurance advises homeowners to read their policy carefully before filing and to ask the insurer for an itemized explanation of any settlement offer. That is free to request and your right as a policyholder. Their number is 605-773-3563.
 
-## Recoverable Depreciation: How You Collect the Rest
+## How you collect recoverable depreciation
 
 If you have an RCV policy, the held-back depreciation is called recoverable depreciation on your roof claim. It is yours to collect once the work is done. The process usually looks like this:
 

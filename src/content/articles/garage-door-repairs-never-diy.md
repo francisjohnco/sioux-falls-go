@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Every homeowner wants to save money, and a lot of garage door tasks are genuinely fine to handle yourself. But some repairs sit behind a level of stored energy that can break a wrist, crack a skull, or crush a foot before you have time to react. Knowing which side of that line you're on is the most important thing you can read before picking up a wrench. For the full picture of how garage door repair works in Sioux Falls, start with [Garage Door Repair in Sioux Falls, the Complete Guide](/guides/garage-door-repair-sioux-falls), then come back here for the safety breakdown.
+Every homeowner wants to save money, and a lot of garage door tasks are fine to handle yourself. But some repairs sit behind a level of stored energy that can break a wrist, crack a skull, or crush a foot before you have time to react. Knowing which side of that line you're on is the most important thing you can read before picking up a wrench. For the full picture of how garage door repair works in Sioux Falls, start with [Garage Door Repair in Sioux Falls, the Complete Guide](/guides/garage-door-repair-sioux-falls), then come back here for the safety breakdown.
 
 ## What You Can Safely Do Yourself
 
@@ -41,7 +41,7 @@ There is a solid list of maintenance and minor fixes that require no special too
 
 Sensor alignment is a good example of a job that sounds technical but is not dangerous. The sensors just need to face each other squarely and have clean lenses. The [Garage Door Sensors Not Working? Simple Checks First](/guides/garage-door-sensors-not-working) guide walks through that process step by step.
 
-Bottom seal replacement is another job most homeowners can handle on a Saturday morning. In Sioux Falls, where blowing snow and hard freeze-thaw cycles wear out seals faster than in milder climates, keeping that seal fresh is genuinely worth doing yourself rather than waiting for a service call.
+Bottom seal replacement is another job most homeowners can handle on a Saturday morning. In Sioux Falls, where blowing snow and hard freeze-thaw cycles wear out seals faster than in milder climates, keeping that seal fresh is worth doing yourself rather than waiting for a service call.
 
 Lubrication is the single best thing you can do to extend the life of your hardware. Apply it two or three times a year, more often if the door runs in an attached garage that sits below freezing for weeks at a time.
 

@@ -62,7 +62,7 @@ The right sequence is:
 
 Spray foam is the one exception, because it handles both steps at once. For everything else, air sealing is a separate step and needs to happen before the insulation goes in. [Air Sealing, the Cheapest Comfort Upgrade](/guides/air-sealing-basics) explains where those leaks typically hide and what the sealing process looks like.
 
-## Mixing Types: When It Makes Sense
+## When mixing insulation types makes sense
 
 Many well-insulated Sioux Falls homes use more than one material, and that is completely normal.
 

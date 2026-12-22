@@ -26,7 +26,7 @@ heroImageCredit:
 
 A Sioux Falls summer can flip from comfortable to brutal in a day, so a central AC that stops cooling is a real problem, not just an inconvenience. Some causes are things you can fix yourself in ten minutes. Others need a licensed technician. Knowing which is which saves you time, money, and the frustration of waiting for a service call that turns out to be unnecessary. For the full picture of how your system works together, see [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls).
 
-## Start Here: The Checks Every Homeowner Can Do
+## Start with the checks any homeowner can do
 
 Before you call anyone, go through this list. These are the most common reasons an air conditioner is blowing warm air, and several cost nothing to fix.
 
@@ -85,7 +85,7 @@ Signs that point to a refrigerant problem:
 
 A technician will need to find the leak, repair it, and then recharge the system. This is not a DIY repair. If the quote you get surprises you, that is worth a second set of eyes. Sioux Falls homeowners have reported being quoted very different prices for the same repair, and a second opinion has sometimes saved them significantly. [When to Get a Second Opinion on an HVAC Repair](/guides/hvac-second-opinion) walks through how to do that without wasting anyone's time.
 
-## Same-Day Service: What to Expect in Sioux Falls
+## What to expect from same-day service in Sioux Falls
 
 When the AC quits on a 95-degree afternoon, same-day service is what you want. Sioux Falls homeowners consistently say same-day availability is a top priority, and it is reasonable to ask for it. Here is how to give yourself the best chance.
 

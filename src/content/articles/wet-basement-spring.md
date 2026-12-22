@@ -46,7 +46,7 @@ Knowing where water gets in helps you narrow down what to check. Here are the mo
 - **The floor itself.** Floor cracks can seep when the water table is high. A puddle in the middle of the floor with no wall source nearby is often coming up through the slab.
 - **Tie rod holes.** In poured concrete walls, the metal rods used during forming are removed and the holes are patched. Those patches can fail, especially after years of freeze-thaw pressure.
 
-## Snowmelt, Grading, and Gutters: What to Check Outside First
+## Check snowmelt, grading and gutters outside first
 
 Before anything else, walk around your house on the first warm day and watch where the water goes. These outdoor problems cause or worsen the majority of spring basement leaks, and some of them cost nothing to fix.
 

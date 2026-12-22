@@ -33,7 +33,7 @@ Window cleaning seems straightforward, but second-story access and interior sche
 ## What to verify first
 
 - **Insurance covering ladder or lift work**, if your home has second-story windows.
-- **Satisfaction guarantee policy** a reputable company will return to fix streaks or missed spots within a reasonable window.
+- **Satisfaction guarantee policy** a good company will return to fix streaks or missed spots within a reasonable window.
 - **Real local reviews**, ideally recent ones mentioning similar-sized homes.
 
 ## Questions worth asking

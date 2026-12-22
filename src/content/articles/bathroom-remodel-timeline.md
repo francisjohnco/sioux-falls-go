@@ -7,7 +7,7 @@ clusterRole: "support"
 relatedNeighborhoods: []
 relatedArticles: []
 relatedBusinesses: []
-embeddedFaqs: [{"question":"How far in advance should I book a bathroom remodeler in Sioux Falls?","answer":"Good remodelers in this market are often booked months out. Reaching out four to six months before your target start date is reasonable, and some homeowners wait longer. Getting on a contractor's schedule early also gives you time to finalize tile and fixture selections before demo day."},{"question":"Can I keep using my toilet while the shower or tub is being remodeled?","answer":"Often yes, but it depends on the scope of work and your specific project. Ask your contractor explicitly whether the toilet can stay functional during demo and rough work, and get the answer in writing as part of the project plan."},{"question":"What happens if a City of Sioux Falls inspection fails?","answer":"The contractor must correct the issue and schedule a re-inspection before work can continue to the next stage. This adds time to the project and is one reason delays happen even when a remodel is running smoothly otherwise. Ask your contractor how they handle inspection failures before you sign."},{"question":"Does a tub-to-shower conversion really take only one day?","answer":"A prefabricated insert system can genuinely be installed in a single day in many cases, and some Sioux Falls homeowners have confirmed this in their own experience. A custom tile shower takes considerably longer because of the waterproofing, setting, curing, and grouting stages involved."},{"question":"Who is responsible for permits when I hire a contractor for a bathroom remodel in Sioux Falls?","answer":"According to the City of Sioux Falls, licensed electrical, mechanical, and plumbing contractors are required for that work, and a Residential Building Contractor's License is required for contractors working on residential homes within city limits. Ask your contractor who will pull each permit and confirm they are on the City's Currently Licensed Contractors list before work starts."}]
+embeddedFaqs: [{"question":"How far in advance should I book a bathroom remodeler in Sioux Falls?","answer":"Good remodelers in this market are often booked months out. Reaching out four to six months before your target start date is reasonable, and some homeowners wait longer. Getting on a contractor's schedule early also gives you time to finalize tile and fixture selections before demo day."},{"question":"Can I keep using my toilet while the shower or tub is being remodeled?","answer":"Often yes, but it depends on the scope of work and your specific project. Ask your contractor explicitly whether the toilet can stay functional during demo and rough work, and get the answer in writing as part of the project plan."},{"question":"What happens if a City of Sioux Falls inspection fails?","answer":"The contractor must correct the issue and schedule a re-inspection before work can continue to the next stage. This adds time to the project and is one reason delays happen even when a remodel is running smoothly otherwise. Ask your contractor how they handle inspection failures before you sign."},{"question":"Does a tub-to-shower conversion really take only one day?","answer":"A prefabricated insert system can be installed in a single day in many cases, and some Sioux Falls homeowners have confirmed this in their own experience. A custom tile shower takes considerably longer because of the waterproofing, setting, curing, and grouting stages involved."},{"question":"Who is responsible for permits when I hire a contractor for a bathroom remodel in Sioux Falls?","answer":"According to the City of Sioux Falls, licensed electrical, mechanical, and plumbing contractors are required for that work, and a Residential Building Contractor's License is required for contractors working on residential homes within city limits. Ask your contractor who will pull each permit and confirm they are on the City's Currently Licensed Contractors list before work starts."}]
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
@@ -28,11 +28,11 @@ Losing your only bathroom for weeks is one of the main reasons Sioux Falls homeo
 
 ## Why "How Long Does a Bathroom Remodel Take" Doesn't Have One Answer
 
-No honest contractor can hand you a fixed number of days without knowing the scope of your project, the condition of what's behind your walls, and how their schedule lines up with their subcontractors and suppliers.
+No good contractor can hand you a fixed number of days without knowing the scope of your project, the condition of what's behind your walls, and how their schedule lines up with their subcontractors and suppliers.
 
-A simple tub-to-shower swap with a prefabricated insert can genuinely be finished in a day. Some Sioux Falls homeowners have been surprised by exactly that. A full gut remodel with custom tile, moved plumbing, and new electrical is a different job entirely.
+A simple tub-to-shower swap with a prefabricated insert can be finished in a day. Some Sioux Falls homeowners have been surprised by exactly that. A full gut remodel with custom tile, moved plumbing, and new electrical is a different job entirely.
 
-The honest answer is a range that depends on your specific project, and any contractor who gives you a firm day count before seeing the walls open is guessing.
+The real answer is a range that depends on your specific project, and any contractor who gives you a firm day count before seeing the walls open is guessing.
 
 What you can do is understand what each stage requires, ask your contractor what could extend it, and build your household plan around realistic possibilities rather than the best case.
 
@@ -62,7 +62,7 @@ Rough inspections happen after plumbing and electrical are roughed in but before
 
 The City of Sioux Falls requires permits and inspections for projects that involve a home's building, electrical, mechanical, or plumbing systems. Homes outside city limits in Minnehaha County go through the county's Planning and Zoning office instead.
 
-Inspection scheduling depends on the City's calendar, and a failed inspection means rework before re-inspection. This is one of the legitimate reasons a project can take longer than the original estimate, and it is not something a good contractor should try to skip.
+Inspection scheduling depends on the City's calendar, and a failed inspection means rework before re-inspection. This is one of the real reasons a project can take longer than the original estimate, and it is not something a good contractor should try to skip.
 
 **Waterproofing**
 
@@ -113,7 +113,7 @@ First, talk to your contractor about sequencing. Some work can be done to keep t
 Second, make a temporary plan before demo starts:
 
 - Ask a neighbor, family member, or close friend if you can use their shower for the duration.
-- If you are in a part of Sioux Falls with hotel options nearby, pricing a week or two is worth the peace of mind.
+- If you are in a part of Sioux Falls with hotel options nearby, pricing a week or two can save a lot of stress.
 - Some homeowners use a gym membership for showers during a short remodel.
 - If you have more than one bathroom, the question is simpler, but sequencing still matters.
 
@@ -121,7 +121,7 @@ Third, ask your contractor for a realistic best-case and worst-case schedule in 
 
 The homeowners who get through a remodel without major disruption are almost always the ones who planned for the inconvenient version of the timeline, not the ideal one.
 
-## Before You Start: Two Things to Settle First
+## Two things to settle before you start
 
 The timeline question and the living-without-one question get easier once you have already locked in two things.
 

@@ -26,7 +26,7 @@ heroImageCredit:
 
 If you run a business in Sioux Falls and money is going out the door for marketing, there is a question worth asking before the next invoice. Is this paying for the problem I actually have?
 
-For a lot of owners, the honest answer is no. And that is where the cost doubles.
+For a lot of owners, the real answer is no. And that is where the cost doubles.
 
 ## The first cost is the marketing itself
 
@@ -83,7 +83,7 @@ Take about ten minutes and check each step the way a customer would.
 - Open your website on your phone. Is it clear what you do and where you work?
 - Ask yourself whether you ask every customer for a review, and whether past customers ever hear from you.
 
-The first step where you honestly answer "not really" is likely where the money is leaking. That is where the next dollar does the most good.
+The first step where you answer "not really" is likely where the money is leaking. That is where the next dollar does the most good.
 
 ## Where a score can help
 

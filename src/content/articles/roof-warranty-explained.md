@@ -52,7 +52,7 @@ The workmanship warranty, sometimes called a labor warranty, is the roofer's pro
 
 Workmanship warranties vary enormously between contractors. Some offer one year. Some offer five. A few offer ten years or more, often tied to what's called a contractor certification program offered by manufacturers like Owens Corning, GAF, or CertainTeed.
 
-These manufacturer certification programs matter because they come with perks. A certified contractor who installs the full system of matching products (underlayment, starter strips, ridge caps, all from the same manufacturer) can often unlock enhanced warranty coverage, sometimes including a workmanship component backed by the manufacturer itself, not just the roofer's word.
+These manufacturer certification programs matter because they come with perks. A certified contractor who installs the full system of matching products (underlayment, starter strips, ridge caps, all from the same manufacturer) can often qualify you for enhanced warranty coverage, sometimes including a workmanship component backed by the manufacturer itself, not just the roofer's word.
 
 That distinction matters a lot if the roofer goes out of business in year three of a ten-year workmanship warranty.
 

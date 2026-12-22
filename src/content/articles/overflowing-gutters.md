@@ -26,7 +26,7 @@ heroImageCredit:
 
 Overflowing gutters are one of the most common complaints from Sioux Falls homeowners, and they almost always happen during the worst possible moment: a heavy summer downpour when you can't do anything about it. The good news is that most gutter overflow has a fixable cause, and in many cases you can find it yourself before spending money on a service call. This checklist walks through every common reason, starting with the simplest and moving toward the ones that need a contractor. For background on how gutters work as a system, see [Gutters for a Sioux Falls Home, the Homeowner's Guide](/guides/gutter-guide-sioux-falls).
 
-## Start Here: Check for Clogs First
+## Start by checking for clogs
 
 The single most common reason gutters overflow is a clog, and it doesn't have to be dramatic.
 
@@ -41,7 +41,7 @@ Before you assume anything structural is wrong, check these spots:
 
 If water pours freely through the downspout when you flush it with a garden hose, the downspout isn't the problem. If it trickles or backs up, you've found it.
 
-A regular cleaning schedule prevents most of this. Sioux Falls has enough cottonwood, ash, and elm trees in older neighborhoods like McKennan Park and All Saints that gutters can clog between fall and spring without anyone noticing until a June rain. See [A Gutter Cleaning Schedule for Sioux Falls](/guides/gutter-cleaning-schedule) for timing that fits this climate.
+A regular cleaning schedule prevents most of this. Sioux Falls has enough cottonwood, ash, and elm trees in older neighborhoods near downtown that gutters can clog between fall and spring without anyone noticing until a June rain. See [A Gutter Cleaning Schedule for Sioux Falls](/guides/gutter-cleaning-schedule) for timing that fits this climate.
 
 ## The Slope Problem (Water Sitting in the Gutter)
 
@@ -104,6 +104,6 @@ Call a contractor when:
 - Cleaning doesn't stop the overflow
 - You see soft fascia or wood rot behind the gutters
 - The overflow is concentrated at a roof valley and you're not sure what the fix is
-- You want an honest assessment of whether your gutters are sized correctly for your home
+- You want an straight assessment of whether your gutters are sized correctly for your home
 
 A good contractor will walk the roofline with you, explain what they're seeing, and give you a written quote that separates materials from labor. Ask specifically about downspout count and size, slope adjustments, and whether any fascia needs replacing before new gutters go up.

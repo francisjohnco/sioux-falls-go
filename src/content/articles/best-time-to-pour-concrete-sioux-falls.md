@@ -30,11 +30,11 @@ Timing a concrete project in Sioux Falls is not just about the calendar. The fre
 
 Fresh concrete needs to cure at a stable temperature. When temperatures drop too fast, the water in the mix freezes before the chemical hardening process finishes, and the result is weak, crumbly concrete that looks fine at first.
 
-Sioux Falls sits in a humid continental climate with freeze-thaw cycles that can happen dozens of times in a single late-fall or early-spring stretch. That repeated freezing and thawing is one of the main reasons driveways and sidewalks crack and spall here faster than in milder climates.
+Freeze-thaw cycles can happen dozens of times in a single late-fall or early-spring stretch here. That repeated freezing and thawing is one of the main reasons driveways and sidewalks crack and spall here faster than in milder climates.
 
 The ground itself is also a factor. Local soils have a significant clay content that holds moisture and shifts with temperature changes. A slab poured over wet, unstable ground in marginal weather is set up for problems before the first winter even hits. Good drainage and proper base prep matter year-round, but they matter most in the shoulder seasons.
 
-## The Best Window: Late Spring Through Early Fall
+## The best window is late spring through early fall
 
 The most reliable window for pouring concrete in Sioux Falls is roughly late May through early September. During those months, daytime and nighttime temperatures are both stable enough for a normal cure, and the ground is dry enough to compact properly.
 
@@ -44,7 +44,7 @@ If your project is straightforward, like a standard driveway replacement or a ba
 
 August and early September are still good months for concrete, but the contractor's schedule may be tighter and the finish line before cold weather is closer. Projects that run longer than the original timeline, something homeowners have experienced, become a bigger concern the later in the season you start.
 
-## Cold Weather Concrete: What It Means and When It Applies
+## What cold weather concrete means and when it applies
 
 Contractors do pour concrete in colder months, but it requires extra steps. Cold weather concrete generally means work done when air temperatures are at or below 40 degrees Fahrenheit during or shortly after the pour.
 

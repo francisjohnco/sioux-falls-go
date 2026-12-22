@@ -15,7 +15,7 @@ seo:
   description: "A local's guide to Sioux Falls shopping, from downtown boutiques to the Empire Mall."
 embeddedFaqs:
   - question: "Is Sioux Falls shopping mostly big-box and mall-based, or are there independent options?"
-    answer: "Both, the Empire Mall area is a major retail hub, but downtown and several neighborhoods support a genuine independent boutique and specialty shop scene worth exploring separately."
+    answer: "Both, the Empire Mall area is a major retail hub, but downtown and several neighborhoods support a real independent boutique and specialty shop scene worth exploring separately."
   - question: "What's the Empire Mall area known for?"
     answer: "It's Sioux Falls's largest concentrated retail and mall district, drawing shoppers from across the wider region, not just the city itself."
 heroImage: "https://images.pexels.com/photos/16218522/pexels-photo-16218522.jpeg"

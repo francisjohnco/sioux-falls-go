@@ -36,7 +36,7 @@ At the same time, Sioux Falls had 604 single-family homes and townhomes under co
 
 If you are looking at specific developments, lot terrain varies considerably. Some lots in northeast Sioux Falls and the far west side are graded for walkout basements. Others, particularly in flatter sections of the metro, lend themselves more naturally to either a full basement or slab. Knowing what your lot allows before you get attached to a foundation type saves real money and time.
 
-## Full Basement: The Sioux Falls Default, and Why
+## Why a full basement is the Sioux Falls default
 
 A full basement has been the standard in Sioux Falls for generations, and the reasoning is not just tradition.
 
@@ -48,7 +48,7 @@ Storage, mechanicals, and storm shelter capacity are real advantages here. Sioux
 
 The downsides are real too. Expansive clay soil can exert lateral pressure on basement walls over time. Drainage matters enormously: a lot that does not grade water away from the foundation will cause problems, and those problems are expensive. Radon mitigation is worth planning for at the construction stage, since South Dakota has measurable radon risk and roughing in a passive system during the pour costs far less than adding one later.
 
-## Walkout Basements: When the Lot Makes It Work
+## When the lot makes a walkout basement work
 
 A walkout basement is a full basement where at least one wall is fully exposed on a sloped lot, allowing a standard door and windows at grade level. It combines the square footage advantage of a basement with better natural light, actual egress without climbing stairs, and in many cases a patio or deck at the lower level.
 
@@ -56,7 +56,7 @@ Walkout basements work best on lots with meaningful grade change, typically eigh
 
 Walkout basement homes also tend to perform well on resale in Sioux Falls. The combination of bonus square footage, natural light, and outdoor access from the lower level appeals to a broad range of buyers. The same clay soil and drainage concerns from a full basement apply here, with added attention needed at the exposed lower wall, where grading and waterproofing have to work together.
 
-## Slab on Grade: The Case for It in Sioux Falls
+## The case for slab on grade in Sioux Falls
 
 Slab on grade means no basement at all. The structure sits on a reinforced concrete pad poured at or near ground level, with footings extending to the 42-inch frost depth around the perimeter.
 
@@ -70,7 +70,7 @@ From a resale perspective in Sioux Falls, slab on grade homes have historically 
 
 A slab on grade home designed for single-level living in Sioux Falls looks quite different from a standard floor plan, so plan choices early. The article on [Building a Downsizing Home in Sioux Falls](/guides/downsizing-new-build-sioux-falls) goes deeper on what those design decisions look like in practice.
 
-## Cost Differences: What to Know Before You Ask for Bids
+## Cost differences to know before you ask for bids
 
 National cost patterns suggest that a full basement adds somewhere in the range of $30,000 to $70,000 or more to a build compared to a slab, depending on size, soil conditions, finish level, and regional labor. That is a national range, not a Sioux Falls average, and the gap in this market may be narrower than in warmer climates because footings are deep here regardless.
 

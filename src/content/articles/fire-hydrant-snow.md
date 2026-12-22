@@ -59,7 +59,7 @@ A common complaint among Sioux Falls homeowners is finding that the plow has bur
 
 If you have a curbside mailbox on a post, also check that the post is still plumb after a heavy storm. Plow wings catch mailbox posts, and a leaning post is a sign the carrier may flag your box. For more on what to do when plow damage happens, see [When a Plow Damages Your Lawn or Driveway](/guides/snow-removal-damage).
 
-## Timing: When to Clear Each Spot
+## When to clear each spot
 
 Clearing the hydrant and mailbox at the right moment matters. If you do it too early, one more plow pass buries both again.
 

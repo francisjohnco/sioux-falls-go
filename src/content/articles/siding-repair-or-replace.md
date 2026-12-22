@@ -73,7 +73,7 @@ In Sioux Falls, the freeze-thaw cycles every winter do real work on siding that 
 
 If a contractor opens up a section for repair and finds rot or wet insulation, ask them to show you what they found before anything is covered back up. That moment is when repair and replacement costs start to converge, and knowing the full scope protects you.
 
-## Moisture in the Walls: The Sign That Changes Everything
+## Moisture in the walls changes everything
 
 Water behind siding is the most important factor in the repair-versus-replacement decision, and it is the one that is easiest to miss because you cannot see it from the outside.
 

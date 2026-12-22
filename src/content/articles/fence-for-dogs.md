@@ -34,7 +34,7 @@ Height is the first question most people ask, and the right answer depends entir
 
 A six-foot fence will contain most breeds. A four-foot fence will not contain a large dog that is motivated or athletic. Some dogs clear five feet without touching it.
 
-Before you decide on height, think honestly about your dog:
+Before you decide on height, think about your dog:
 
 - Does it jump for fun or only when excited by something specific?
 - Has it escaped a fence before, and how?
@@ -60,7 +60,7 @@ Things to confirm with your installer before signing anything:
 
 Uneven ground is a real issue. A fence that looks solid on flat ground can have gaps of six inches or more where the terrain dips. Walk your yard before the installer measures and point out every low spot.
 
-## Digging: The Problem You Cannot See Until It Is Too Late
+## Call before you dig
 
 Some dogs dig for fun. Others dig with purpose, and a fence is a goal.
 
@@ -76,7 +76,7 @@ These are not standard inclusions in most fence quotes. Ask for them specificall
 
 Sioux Falls clay soil can make a buried L-footer more effective because heavy clay compacts back firmly around it. That same clay also heaves posts in winter. If you are concerned about post movement, [Why Fence Posts Heave and Lean](/guides/fence-posts-frost-heave) explains what causes it and what to ask your installer about footings.
 
-## Gates: Where Dogs Escape Most Often
+## Gates are where dogs escape most often
 
 Gates are where dog fences fail most often, and the failure usually happens months or years after installation, not the first week.
 

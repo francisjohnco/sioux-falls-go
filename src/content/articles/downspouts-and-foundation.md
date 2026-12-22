@@ -38,7 +38,7 @@ The general rule contractors and grading guides use is that water should end up 
 
 The ground itself needs to slope away from the foundation too. A common guideline is about one inch of drop per foot for the first six to ten feet out from the house. If your yard is flat or tilts inward at the base, downspout extensions alone won't fully solve the problem.
 
-## Downspout Extensions: Simple and Often Overlooked
+## Downspout extensions are simple and often overlooked
 
 A downspout extension is exactly what it sounds like: a piece of pipe or flexible corrugated tube that attaches to the bottom of your downspout and carries water farther across the yard before releasing it.
 

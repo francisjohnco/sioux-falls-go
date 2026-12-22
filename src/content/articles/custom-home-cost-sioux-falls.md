@@ -36,7 +36,7 @@ If that price point is above your budget, there are other options. Mapleton High
 
 Lot price is not just a number, it is a signal. A $150,000 lot in an established neighborhood near McKennan Park or All Saints may come with existing infrastructure but tighter setbacks and architectural covenants. A $275,000 lot in a new outer-ring development may require you to extend utilities or pave a longer driveway. Before you close on any lot, the article [Buying a Building Lot in Sioux Falls, What to Check](/guides/buying-a-lot-sioux-falls) walks through what to verify: covenants, builder requirements, utility specials, soil and drainage, and school boundaries. Those details affect your total cost as much as the sticker price on the land.
 
-## Site Work: The Cost That Surprises People
+## Site work is the cost that surprises people
 
 Site work is everything that happens between closing on the lot and pouring concrete, and it is notoriously hard to estimate without eyes on the specific property. It includes clearing, grading, excavation, temporary power, erosion control, utility connections, and the driveway approach. On a flat lot with utilities stubbed to the property line, site work is relatively straightforward. On a sloped lot, a heavily wooded lot, or a lot with expansive clay soil, it can be a significant line item.
 
@@ -46,7 +46,7 @@ A walkout basement adds complexity and cost compared to a standard lookout or fl
 
 ## What Moves the House Cost Per Square Foot
 
-The cost of the structure itself is where most budget conversations happen, and it is also where the most variables live. Without a Sioux Falls-specific published average to cite, the most honest thing to say is this: the cost per square foot for a custom home in Sioux Falls depends heavily on five factors, and changing any one of them can move the number substantially.
+The cost of the structure itself is where most budget conversations happen, and it is also where the most variables live. Without a Sioux Falls-specific published average to cite, the most useful thing to say is this: the cost per square foot for a custom home in Sioux Falls depends heavily on five factors, and changing any one of them can move the number substantially.
 
 **Foundation type.** A full basement adds livable or finishable square footage but also adds excavation, concrete, waterproofing, and egress windows. A slab eliminates the basement cost but means you are paying finished-floor prices for every square foot. Neither is automatically cheaper per finished square foot; it depends on how you count the space.
 
@@ -58,7 +58,7 @@ The cost of the structure itself is where most budget conversations happen, and 
 
 **Builder type and customization level.** A fully custom builder designing to your specifications from scratch operates differently, and prices differently, than a semi-custom builder working from a plan library. Understanding which kind of builder you are hiring is worth getting clear on before you compare bids.
 
-## Soft Costs: Permits, Design, and Financing
+## Soft costs like permits, design and financing
 
 Soft costs are the expenses that do not go into the physical structure but are required to legally build and finance it. They are real money and they belong in your budget from the start.
 
@@ -76,4 +76,4 @@ Getting three bids is the standard advice, but bids are only useful if they are 
 
 Ask every builder to confirm they are licensed with the City of Sioux Falls. According to the City of Sioux Falls Building Permit FAQs, you can verify a contractor's license by calling Building Services at 605-367-8672 or checking the city's Currently Licensed Contractors list online. You can also look up permit history on the city's permit data site, which updates every Sunday, to see what a builder has pulled recently and whether inspections were completed.
 
-The Sioux Empire Parade of Homes runs twice a year, in spring and fall, with homes open from 1 to 5 PM on parade weekends, according to Dakota News Now reporting from September 2026. Details are at siouxempireparadeofhomes.com, and the Home Builders Association of the Sioux Empire is involved. Walking parade homes is one of the best ways to see builder quality in person before you commit, and to have an honest conversation with a builder on their own finished work. The [How to Choose a Custom Home Builder in Sioux Falls](/guides/choose-custom-home-builder-sioux-falls) guide covers exactly what to look for and what questions to ask during that process.
+The Sioux Empire Parade of Homes runs twice a year, in spring and fall, with homes open from 1 to 5 PM on parade weekends, according to Dakota News Now reporting from September 2026. Details are at siouxempireparadeofhomes.com, and the Home Builders Association of the Sioux Empire is involved. Walking parade homes is one of the best ways to see builder quality in person before you commit, and to have an straight conversation with a builder on their own finished work. The [How to Choose a Custom Home Builder in Sioux Falls](/guides/choose-custom-home-builder-sioux-falls) guide covers exactly what to look for and what questions to ask during that process.

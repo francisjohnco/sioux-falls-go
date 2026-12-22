@@ -22,7 +22,7 @@ _A new way to support local, and build a stronger Sioux Falls._
 
 **What Is Sioux Falls Go and How It Works for Our Community**
 
-Sioux Falls Go is a community powered platform that connects locals with trusted local businesses and makes supporting Sioux Falls fun and rewarding.
+Sioux Falls Go is a community powered platform that connects locals with vetted local businesses and makes supporting Sioux Falls fun and rewarding.
 
 Whether you are a resident looking for reliable services or a business wanting to grow your visibility, Sioux Falls Go brings the community together in a powerful new way.
 
@@ -45,7 +45,7 @@ Look for three badges inside the directory:
   * **City Authority  
 ** Leaders in their field who demonstrate expertise, integrity, and a clear track record of serving Sioux Falls well.
 
-These badges help locals find the most trusted businesses in the city.
+These badges help locals find the best-reviewed businesses in the city.
 
 ### **Why Locals Love Sioux Falls Go**
 

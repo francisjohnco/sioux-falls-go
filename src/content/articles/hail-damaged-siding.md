@@ -53,7 +53,7 @@ Hail damage looks different depending on what your siding is made of. Knowing th
 
 **Engineered wood** can dent, dislodge, or split at impact points. If the finish coat is broken, moisture gets into the wood composite core quickly. Any split or exposed core needs attention before the next rain.
 
-**Aluminum siding**, less common now but still present in older Sioux Falls neighborhoods like McKennan Park and All Saints, dents visibly and permanently. Even dents that seem cosmetic can break the paint seal and lead to corrosion over time.
+**Aluminum siding**, less common now but still present in the older central neighborhoods, dents visibly and permanently. Even dents that seem cosmetic can break the paint seal and lead to corrosion over time.
 
 For a side-by-side look at how these materials hold up to hail, wind, and deep cold in general, [Vinyl, Fiber Cement or Engineered Wood Siding?](/guides/vinyl-vs-fiber-cement-siding) covers each in detail.
 

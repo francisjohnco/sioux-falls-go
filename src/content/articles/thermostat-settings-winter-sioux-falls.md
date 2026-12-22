@@ -20,7 +20,7 @@ seo:
 
 Getting your thermostat settings right matters more in Sioux Falls than in most cities. When January temperatures drop to single digits or below, the difference between a good setting and a careless one can mean frozen pipes, a furnace running nonstop, or a heating bill that hurts. This article focuses entirely on thermostat strategy, so for the bigger picture of how your whole heating system fits together, start with [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls).
 
-## Comfort vs. Savings: Finding Your Winter Setting
+## Finding a winter setting that balances comfort and savings
 
 The question every Sioux Falls homeowner asks is some version of: how low can I set the thermostat without being miserable or causing a problem?
 
@@ -34,9 +34,9 @@ The key word is "setback," meaning you intentionally lower the temperature durin
 
 A bigger setback saves more energy, but in a Sioux Falls winter there is a floor below which you should not go, and that floor is not about comfort. It is about your pipes.
 
-## The Pipe Safety Floor: Never Go Below This in a Sioux Falls Winter
+## The lowest safe thermostat setting for pipes in a Sioux Falls winter
 
-Sioux Falls homes sit on expansive clay soil with a 42-inch frost line. That means exterior walls and uninsulated spaces can get genuinely cold even when your furnace is running.
+Sioux Falls homes sit on expansive clay soil with a 42-inch frost line. That means exterior walls and uninsulated spaces can get cold even when your furnace is running.
 
 If your thermostat setback goes too low, areas near exterior walls, in crawl spaces, or along poorly insulated garage walls can drop to freezing. Pipes in those areas are at real risk.
 
@@ -46,7 +46,7 @@ If you have ever had a pipe freeze in a cold snap, go even more conservative. Th
 
 One other thing: a Sioux Falls winter does not give you a warning day before a cold snap. Temperatures can fall 30 degrees in a few hours. Your thermostat setting at 9 p.m. on a mild January evening may be tested by minus-10 by morning.
 
-## Smart Thermostats: What They Actually Do Well
+## What smart thermostats actually do well
 
 A smart thermostat is not magic, but it does one thing that manual programmable thermostats rarely get done: it actually runs on a consistent schedule because you set it once from your phone and mostly leave it alone.
 
@@ -84,7 +84,7 @@ A few other steps that work alongside your thermostat setting:
 
 A furnace that quits while you are in Phoenix for two weeks is not just an inconvenience. With Sioux Falls temperatures, you can have frozen and burst pipes within 24 hours.
 
-## Heat Pump Thermostats: Different Rules Apply
+## Heat pump thermostats follow different rules
 
 If your home has a heat pump, either a standalone or a dual-fuel setup paired with a gas furnace, your thermostat strategy is a little different.
 

@@ -15,7 +15,7 @@ seo:
   description: "A local's guide to the best coffee shops in Sioux Falls, from downtown spots to neighborhood favorites."
 embeddedFaqs:
   - question: "Are Sioux Falls coffee shops generally locally owned, or mostly chains?"
-    answer: "The metro has a real mix, but Sioux Falls has a genuinely active independent coffee shop scene, especially concentrated downtown and in a few close-in neighborhoods."
+    answer: "The metro has a real mix, but Sioux Falls has a active independent coffee shop scene, especially concentrated downtown and in a few close-in neighborhoods."
   - question: "Do most Sioux Falls coffee shops have wifi for remote work?"
     answer: "Most do, though policies on how long you can camp out with a laptop vary. Some are very welcoming to remote workers, others are more focused on quick turnover."
   - question: "Is downtown Sioux Falls the main coffee shop hub?"
@@ -28,11 +28,11 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Sioux Falls has a genuinely active independent coffee shop scene, anchored downtown but extending well beyond it, worth knowing whether you're a local building a regular routine or visiting and looking for something better than a chain.
+Sioux Falls has a active independent coffee shop scene, anchored downtown but extending well beyond it, worth knowing whether you're a local building a regular routine or visiting and looking for something better than a chain.
 
 ## What makes a Sioux Falls coffee shop worth visiting
 
-Beyond good coffee itself, the local favorites tend to share a few things: a real sense of place rather than a generic template, genuine community, regulars who know the staff, staff who know the regulars, and often a food menu that goes beyond pastries into something worth a real breakfast or lunch stop.
+Beyond good coffee itself, the local favorites tend to share a few things: a real sense of place rather than a generic template, real community, regulars who know the staff, staff who know the regulars, and often a food menu that goes beyond pastries into something worth a real breakfast or lunch stop.
 
 ## Downtown concentration
 

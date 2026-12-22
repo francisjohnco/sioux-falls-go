@@ -63,7 +63,7 @@ If your result is 4.0 pCi/L or higher, the EPA recommends mitigation. The mean l
 
 A single short-term test at an unusually high or low level is worth confirming with a second test before making decisions. If the first result is very high, above 10 pCi/L, run a second short-term test rather than waiting for a long-term one.
 
-## Radon Mitigation: What the Fix Looks Like
+## What radon mitigation looks like
 
 The most common fix for elevated radon in a basement is a sub-slab depressurization system. A contractor drills one or more holes through the basement floor, inserts a pipe, and runs it up through or around the house to vent outside above the roofline. A small fan draws radon-laden air out from under the slab before it can enter the living space.
 

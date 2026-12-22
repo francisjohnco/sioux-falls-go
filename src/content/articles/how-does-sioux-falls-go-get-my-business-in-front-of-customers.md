@@ -140,7 +140,7 @@ Search is changing.
 
 It’s no longer just about ranking on page one of Google.
 
-AI tools, voice search, and answer-based platforms are now pulling information from trusted local sources across the web.
+AI tools, voice search, and answer-based platforms are now pulling information from vetted local sources across the web.
 
 When your business is featured on Sioux Falls Go, it doesn’t just live on your website. It exists within a structured, locally relevant ecosystem.
 

@@ -28,7 +28,7 @@ Filing a roof insurance claim in South Dakota feels straightforward until you ar
 
 For the full picture on repairs and replacements, start with [Roof Repair and Replacement in Sioux Falls, the Complete Guide](/guides/roof-repair-replacement-sioux-falls). This article focuses entirely on the insurance process, from your first call to cashing the final check.
 
-## Step One: Document, Notify, and Protect
+## Step One. Document, Notify, and Protect
 
 The South Dakota Division of Insurance tells homeowners to photograph damage, file promptly, and make temporary repairs to prevent further damage while keeping every receipt. Do not make permanent repairs before contacting your insurer.
 

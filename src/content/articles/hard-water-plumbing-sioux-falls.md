@@ -18,7 +18,7 @@ seo:
   description: "Sioux Falls water runs 10 to 15 grains per gallon. Learn what that hardness does to pipes, water heaters, and fixtures, and what to ask a plumber."
 ---
 
-Sioux Falls water is genuinely hard. According to the City of Sioux Falls 2020 finished water quality report, homes served by the City's own treatment plant see total hardness around 15 grains per gallon, while homes receiving Lewis and Clark water run closer to 10 grains per gallon. Which source feeds your home can vary by neighborhood and even by street. That hardness is not a health concern, but it is a plumbing concern, and understanding it can save you from repairs that sneak up quietly over years.
+Sioux Falls water is hard. According to the City of Sioux Falls 2020 finished water quality report, homes served by the City's own treatment plant see total hardness around 15 grains per gallon, while homes receiving Lewis and Clark water run closer to 10 grains per gallon. Which source feeds your home can vary by neighborhood and even by street. That hardness is not a health concern, but it is a plumbing concern, and understanding it can save you from repairs that sneak up quietly over years.
 
 For a broader look at how Sioux Falls homes age and what to watch for, start with [Plumbing in a Sioux Falls Home, the Homeowner's Guide](/guides/plumbing-guide-sioux-falls).
 

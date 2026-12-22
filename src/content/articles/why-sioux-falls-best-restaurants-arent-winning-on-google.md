@@ -25,7 +25,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-We recently set out to build a Fine Dining section for this directory. The bar we set was simple. A restaurant needed a 4.8 star rating or higher on Google to qualify. We expected this to be easy. Sioux Falls has a genuinely strong food scene, and we had a long list of restaurants that locals talk about constantly.
+We recently set out to build a Fine Dining section for this directory. The bar we set was simple. A restaurant needed a 4.8 star rating or higher on Google to qualify. We expected this to be easy. Sioux Falls has a strong food scene, and we had a long list of restaurants that locals talk about constantly.
 
 It wasn't easy at all.
 
@@ -43,7 +43,7 @@ The instinct is to assume a lower rating means worse food or worse service. We d
 
 What's actually happening is simpler and much more common than most restaurant owners realize. These restaurants are relying on organic reviews. A customer has an exceptional meal, and maybe they leave a review if they think of it later that night. A customer has one bad experience out of twenty visits, and they're far more likely to open Google right then and there to vent.
 
-This is the built in bias of passive review collection. Happy customers are busy living their lives. Frustrated customers are motivated in the moment. Left alone, that dynamic drags even genuinely excellent restaurants toward the middle of the pack, one review at a time, over years.
+This is the built in bias of passive review collection. Happy customers are busy living their lives. Frustrated customers are motivated in the moment. Left alone, that dynamic drags even excellent restaurants toward the middle of the pack, one review at a time, over years.
 
 The restaurants that end up at 4.8 or higher usually aren't better. They're actively managing the moment a review gets written, instead of hoping it happens on its own.
 

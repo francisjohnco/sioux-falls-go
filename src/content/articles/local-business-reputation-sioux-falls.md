@@ -90,7 +90,7 @@ Here is a process that works:
 
 What you should never do: accuse the reviewer of lying, post personal details about the customer, or argue with their account of events. Readers notice how businesses behave when things go wrong far more than they notice the original complaint.
 
-If a review clearly violates Google's policies (it is fake, from a competitor, or contains prohibited content), you can flag it for removal through your Business Profile. That process is not fast, and it is not guaranteed, but it is the right step when a review is genuinely illegitimate.
+If a review clearly violates Google's policies (it is fake, from a competitor, or contains prohibited content), you can flag it for removal through your Business Profile. That process is not fast, and it is not guaranteed, but it is the right step when a review is illegitimate.
 
 A full guide with example replies for common situations is at [How to Respond to a Bad Review, With Examples](/guides/respond-to-negative-review-local-business).
 
@@ -98,7 +98,7 @@ A full guide with example replies for common situations is at [How to Respond to
 
 This is worth saying plainly: online reviews are just what your reputation looks like to a stranger.
 
-Sioux Falls is a city where people know each other. Neighborhoods like McKennan Park and All Saints have active community networks. The same contractor someone praises at a backyard gathering is the one they tag in a local Facebook group that night. The restaurant someone complains about to a friend is the restaurant that gets a one-star review the next morning.
+Sioux Falls is a city where people know each other. the older central neighborhoods have active community networks. The same contractor someone praises at a backyard gathering is the one they tag in a local Facebook group that night. The restaurant someone complains about to a friend is the restaurant that gets a one-star review the next morning.
 
 Your online reputation and your offline reputation are not two separate things you manage separately. They are reflections of the same underlying reality: how you treat people.
 

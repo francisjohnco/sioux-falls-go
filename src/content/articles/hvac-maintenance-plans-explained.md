@@ -26,7 +26,7 @@ heroImageCredit:
 
 Every fall, Sioux Falls homeowners get a pitch for an HVAC maintenance plan, usually right after a technician finishes a tune-up or repair. The offer sounds reasonable: pay a flat annual fee and your heating and cooling gets looked after twice a year. But the value depends heavily on what the plan actually covers, and that varies a lot between companies.
 
-Before signing anything, it helps to understand the full picture of HVAC ownership in a South Dakota climate. The [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls) covers the broader context, including what our freeze-thaw cycles and humid continental winters actually demand from your equipment.
+Before signing anything, it helps to understand the full picture of HVAC ownership in a South Dakota climate. The [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls) covers the broader context, including what our freeze-thaw cycles and long winters actually demand from your equipment.
 
 ## What an HVAC Maintenance Plan Usually Includes
 
@@ -44,7 +44,7 @@ The cooling visit should cover the outdoor condenser coils, refrigerant pressure
 
 What a plan does NOT typically include: parts, refrigerant, emergency repairs, or duct cleaning. Those are almost always billed separately. Read the agreement before you sign, not after.
 
-## The Two Benefits That Actually Matter: Priority Scheduling and Discounts
+## Priority scheduling and discounts are the benefits that matter
 
 Plan members usually get two perks beyond the visits themselves.
 
@@ -63,17 +63,17 @@ A few plan terms that come up in real complaints and reviews:
 - **Specific equipment only.** Some plans cover only the equipment the company installed, not older units or equipment from a competitor's install.
 - **No-show or rushed visits.** A maintenance plan is only worth what the technician actually does. If the fall tune-up turns into a 20-minute sales visit, you have not received what you paid for. Ask upfront what the inspection checklist looks like in writing.
 
-Also watch for a plan that is really a loss-leader for upselling. Some homeowners report that every plan visit ends with a list of recommended repairs. Some of those recommendations are legitimate. Some are not. If a technician quotes you a large repair after every visit, that is worth a second opinion. The article [When to Get a Second Opinion on an HVAC Repair](/guides/hvac-second-opinion) walks through how to compare quotes honestly.
+Also watch for a plan that is really a loss-leader for upselling. Some homeowners report that every plan visit ends with a list of recommended repairs. Some of those recommendations are legitimate. Some are not. If a technician quotes you a large repair after every visit, that is worth a second opinion. The article [When to Get a Second Opinion on an HVAC Repair](/guides/hvac-second-opinion) walks through how to compare quotes.
 
 ## How to Calculate Whether a Plan Makes Sense for Your Home
 
 There is no universal answer, but here is a straightforward way to think about it.
 
-First, find out what two individual tune-up visits would cost from that same company without a plan. The plan price should be meaningfully less, plus the priority and discount perks on top. If the math is close, the plan adds little value unless you genuinely expect to use the repair discount.
+First, find out what two individual tune-up visits would cost from that same company without a plan. The plan price should be meaningfully less, plus the priority and discount perks on top. If the math is close, the plan adds little value unless you expect to use the repair discount.
 
 Second, consider your equipment's age. A furnace that is 8 to 12 years old with no recent repairs is a reasonable candidate for a plan, because a small problem caught early is cheaper than an emergency call in a cold snap. A furnace that is 18 years old and already showing problems may be better served by putting that money toward replacement instead. See [Repair or Replace Your Furnace? A Sioux Falls Guide](/guides/furnace-repair-or-replace-sioux-falls) for how to work through that decision.
 
-Third, think about your situation honestly. If you are good at scheduling your own annual tune-up and changing your filter on time, a plan adds less value. If you tend to skip maintenance until something breaks, a plan that prompts a visit twice a year might actually save you money.
+Third, think about your situation. If you are good at scheduling your own annual tune-up and changing your filter on time, a plan adds less value. If you tend to skip maintenance until something breaks, a plan that prompts a visit twice a year might actually save you money.
 
 ## Verifying the Company Before You Commit
 

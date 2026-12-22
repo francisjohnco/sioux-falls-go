@@ -104,7 +104,7 @@ Document your trees now, while they're intact. Take photos from multiple angles 
 
 Review your homeowner's insurance policy to understand what tree damage coverage you have. Most policies cover damage to structures caused by falling trees but may have limited coverage for tree removal itself or for trees that fall without hitting anything. Consider whether additional coverage makes sense given your property's tree situation.
 
-Identify in advance who you'll call if you need emergency tree services. After major storms, every tree service in town is swamped with calls. Establishing a relationship with a reputable company before you need them can mean faster response when disaster strikes. Keep emergency contact numbers somewhere accessible even if power is out.
+Identify in advance who you'll call if you need emergency tree services. After major storms, every tree service in town is swamped with calls. Establishing a relationship with a good company before you need them can mean faster response when disaster strikes. Keep emergency contact numbers somewhere accessible even if power is out.
 
 Know when to call utility companies rather than tree services. If a fallen tree involves power lines, contact Xcel Energy immediately. Never attempt to remove branches from power lines yourself, even if the lines appear dead. Stay at least 50 feet away from any downed wires.
 

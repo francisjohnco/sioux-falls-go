@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Sioux Falls winters are not gentle. With a humid continental climate, freeze-thaw cycles that run from October through March, and plenty of snow, a poorly insulated home does not just feel cold, it costs real money every month. This guide walks you through where your home is losing heat, what to fix first, and how to make smart decisions at every step, whether you are in a 1940s bungalow in McKennan Park, a postwar ranch in All Saints, or a newer build on the south side.
+In a poorly insulated house, a Sioux Falls winter costs real money every month, not just comfort. This guide walks you through where your home is losing heat, what to fix first, and how to make smart decisions at every step, whether you are in a 1940s bungalow near downtown, a postwar ranch, or a newer build on the south side.
 
 ## Where Sioux Falls Homes Lose Heat
 
@@ -80,7 +80,7 @@ Ice dams are a related issue. When the attic is warm enough to melt the undersid
 
 Attics get most of the attention, but walls and floors over attached garages matter too, especially in Sioux Falls where January temperatures regularly drop well below zero.
 
-Older homes in neighborhoods like McKennan Park and All Saints were often built with minimal wall insulation or none at all. Adding insulation to existing walls without opening them up requires a dense-pack process, where a contractor drills small holes in the siding or the interior drywall and blows cellulose or fiberglass into the cavity. It is not a DIY project, but it is well worth considering if you are already planning to reside the house. [Adding Insulation to Walls in an Older Home](/guides/wall-insulation-older-homes) explains the process, what to check for with older wiring, and how to plan around a siding project.
+Older homes in older Sioux Falls neighborhoods were often built with minimal wall insulation or none at all. Adding insulation to existing walls without opening them up requires a dense-pack process, where a contractor drills small holes in the siding or the interior drywall and blows cellulose or fiberglass into the cavity. It is not a DIY project, but it is well worth considering if you are already planning to reside the house. [Adding Insulation to Walls in an Older Home](/guides/wall-insulation-older-homes) explains the process, what to check for with older wiring, and how to plan around a siding project.
 
 Rooms above attached garages are their own problem. The garage itself is unheated, and in Sioux Falls that means the floor of the room above it can drop to near-outdoor temperatures unless the floor assembly is properly insulated and air sealed. Ductwork routing also matters here. [Warming a Room Over the Garage](/guides/room-over-garage) goes through what to check and what to ask a contractor.
 

@@ -37,7 +37,7 @@ Knowing which system you have is straightforward. Stand inside your garage with 
 - One or two coiled springs centered above the door on a metal rod: that's a torsion system.
 - Two long springs running parallel to the ceiling tracks on each side: those are extension springs.
 
-Most attached garages on homes in neighborhoods like McKennan Park or All Saints with standard 7-foot or 8-foot doors were built with one of these two systems. Older homes and lighter single doors often got extension springs; heavier double doors and newer construction more commonly use torsion systems.
+Most attached garages on homes in older neighborhoods near downtown with standard 7-foot or 8-foot doors were built with one of these two systems. Older homes and lighter single doors often got extension springs; heavier double doors and newer construction more commonly use torsion systems.
 
 ## Lifespan in Cycles, Explained Simply
 

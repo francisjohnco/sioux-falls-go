@@ -51,7 +51,7 @@ Common causes include:
 - A failing outlet or receptacle
 - Undersized wiring for the load being drawn
 
-Warmth on a two-prong ungrounded outlet in an older home is a particular concern. Many homes in neighborhoods like McKennan Park and All Saints were built in an era when ungrounded wiring was standard, and those older systems weren't designed for today's loads.
+Warmth on a two-prong ungrounded outlet in an older home is a particular concern. Many homes in the neighborhoods south of downtown were built in an era when ungrounded wiring was standard, and those older systems weren't designed for today's loads.
 
 Do not ignore a warm outlet and do not keep using it while you wait to get it looked at. Unplug whatever is plugged into it, stop using it, and call an electrician. This is a "soon" situation that can become a "now" situation quickly if there's an active loose connection arcing inside the wall.
 
@@ -78,7 +78,7 @@ A breaker that trips once after you plug in too many things on one circuit is do
 
 Possible reasons a breaker keeps tripping include:
 
-- A circuit that's genuinely overloaded for your current usage (the load has grown beyond what the circuit was sized for)
+- A circuit that's overloaded for your current usage (the load has grown beyond what the circuit was sized for)
 - A short circuit somewhere in the wiring or in a device plugged into that circuit
 - A ground fault (moisture or a wiring problem creating an unintended path for current)
 - A failing breaker that can no longer hold its rated load reliably

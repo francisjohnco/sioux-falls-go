@@ -51,7 +51,7 @@ A proper installation starts with a load calculation, sometimes called a Manual 
 
 If a contractor sizes your new system by looking at the old unit's model number and matching it, that's a shortcut worth questioning. The old unit may have always been the wrong size.
 
-Ductwork is a major wildcard in cost. A home with good, sealed ducts in decent condition needs much less work than one with leaky or undersized runs. Sioux Falls homes in older neighborhoods like McKennan Park or All Saints sometimes have duct systems that were designed for smaller, less efficient equipment, and updates add to the project cost.
+Ductwork is a major wildcard in cost. A home with good, sealed ducts in decent condition needs much less work than one with leaky or undersized runs. Sioux Falls homes in older neighborhoods near downtown sometimes have duct systems that were designed for smaller, less efficient equipment, and updates add to the project cost.
 
 If a contractor recommends duct repairs or replacement, ask for specifics: which runs, what the problem is, and whether they'll show you photos before and after. This is exactly the concern Sioux Falls homeowners have raised about duct work they paid for but weren't sure was done. The article [Is Duct Cleaning Worth It? What to Expect](/guides/duct-cleaning-worth-it) covers what a legitimate job looks like.
 
@@ -78,7 +78,7 @@ Several add-ons come up frequently during HVAC installs in Sioux Falls, and know
 
 ## How to Compare Bids Line by Line
 
-Getting multiple bids is worth the time, but comparing them honestly requires that they're structured the same way. Ask every contractor to break out the same categories:
+Getting multiple bids is worth the time, but comparing them requires that they're structured the same way. Ask every contractor to break out the same categories:
 
 - Equipment model and efficiency rating (so you can look it up yourself)
 - Labor for installation

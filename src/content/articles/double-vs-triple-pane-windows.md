@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Sioux Falls winters are not gentle. When the temperature drops to minus ten and the wind is coming off the prairie, the glass in your windows is often the first thing you feel, even if the frames are sealed tight. The question most homeowners here eventually ask is whether triple pane windows are worth it, or whether a well-specified double pane window does the job. The answer depends on the window's performance numbers, your house, and where in the house the windows are going.
+When the temperature drops to minus ten and the wind is coming off the prairie, the glass in your windows is often the first thing you feel, even if the frames are sealed tight. The question most homeowners here eventually ask is whether triple pane windows are worth it, or whether a well-specified double pane window does the job. The answer depends on the window's performance numbers, your house, and where in the house the windows are going.
 
 Before going deeper on the glass itself, [Replacing Windows in Sioux Falls, the Homeowner's Guide](/guides/window-replacement-guide-sioux-falls) covers the full replacement process from permits to install, so you are not starting from scratch here.
 
@@ -73,7 +73,7 @@ Triple pane windows do not automatically outperform double pane windows on noise
 
 ## Weight, Frame Load, and When Double Pane Is Enough
 
-Triple pane windows are heavier than double pane windows, sometimes significantly so. In older Sioux Falls homes, particularly in neighborhoods like McKennan Park or All Saints with original wood frames, the existing rough opening and surrounding structure may not be sized for the extra weight without reinforcement.
+Triple pane windows are heavier than double pane windows, sometimes significantly so. In older Sioux Falls homes with original wood frames, the existing rough opening and surrounding structure may not be sized for the extra weight without reinforcement.
 
 For insert replacements (where the new window goes into the existing frame), weight adds load to aging sill pans and frame members. Ask your installer whether the existing frame is suitable for a triple pane unit before you commit.
 

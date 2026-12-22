@@ -30,11 +30,11 @@ While downtown holds the highest concentration of coffee shops, Sioux Falls's es
 
 ## Downtown
 
-The highest concentration of independent shops, drawing a mix of downtown workers, visitors exploring Falls Park and the SculptureWalk, and residents of nearby historic neighborhoods like McKennan Park and All Saints.
+The highest concentration of independent shops, drawing a mix of downtown workers, visitors exploring Falls Park and the SculptureWalk, and residents of nearby older Sioux Falls neighborhoods.
 
 ## McKennan Park and All Saints
 
-These established, walkable neighborhoods just south of downtown tend to have a genuine regulars' culture at their nearby coffee spots. The kind of place where staff know your order before you finish saying it.
+These established, walkable neighborhoods just south of downtown tend to have a real regulars' culture at their nearby coffee spots. The kind of place where staff know your order before you finish saying it.
 
 ## The growing southeast side
 

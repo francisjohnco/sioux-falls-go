@@ -71,7 +71,7 @@ Stairs are the most used and most dangerous part of a deck in winter, and they'r
 
 **Width and rise**
 
-Wider stairs feel safer and are easier to navigate when carrying groceries or helping someone with limited mobility. The specific dimensions are set by code, so your builder will handle that, but ask to see the stair design before it's built if you have strong preferences about width or the number of steps.
+Wider stairs feel safer and are easier to get around when carrying groceries or helping someone with limited mobility. The specific dimensions are set by code, so your builder will handle that, but ask to see the stair design before it's built if you have strong preferences about width or the number of steps.
 
 **Stringer material**
 
@@ -79,7 +79,7 @@ The stringers are the angled side supports that carry the load of the treads. Pr
 
 **Tread material**
 
-Composite treads are popular because they resist rot and don't splinter, but surface texture matters a lot on stairs. Smooth composite can be genuinely slippery when wet or icy. Ask specifically about the slip resistance rating of whatever tread product your builder plans to use.
+Composite treads are popular because they resist rot and don't splinter, but surface texture matters a lot on stairs. Smooth composite can be slippery when wet or icy. Ask specifically about the slip resistance rating of whatever tread product your builder plans to use.
 
 Wood treads are rougher by nature and easier to add grip tape or strips to. If you go with wood, ask about the gap spacing between boards since debris and ice can pack in and become a hazard.
 

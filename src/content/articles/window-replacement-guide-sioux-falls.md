@@ -110,7 +110,7 @@ Vinyl, fiberglass, and wood all behave differently through a Sioux Falls winter 
 
 Vinyl is the most common choice in this market. It does not rot, does not need painting, and handles cold well. The tradeoff is that it expands and contracts more than fiberglass and can warp in prolonged direct sun on south-facing walls.
 
-Fiberglass is more dimensionally stable across temperature extremes and is generally considered a longer-lasting frame material, though it costs more than vinyl. Wood frames are still used in historic homes and neighborhoods like McKennan Park or All Saints where exterior appearance matters, but they require ongoing maintenance to hold up against moisture and cold.
+Fiberglass is more dimensionally stable across temperature extremes and is generally considered a longer-lasting frame material, though it costs more than vinyl. Wood frames are still used in historic homes and older Sioux Falls neighborhoods where exterior appearance matters, but they require ongoing maintenance to hold up against moisture and cold.
 
 The right material depends on your budget, your home's style, and which walls are most exposed. See [vinyl, fiberglass or wood windows in a prairie climate](/guides/window-frame-materials) for a full comparison.
 

@@ -49,4 +49,4 @@ Many Sioux Falls homeowners schedule window cleaning in spring after winter grim
 
 ## Getting a fair quote
 
-Ask whether screens and track cleaning are included or separate. A quote that seems notably cheaper than others may simply exclude these add-ons rather than being a genuinely better deal for the same scope of work.
+Ask whether screens and track cleaning are included or separate. A quote that seems notably cheaper than others may simply exclude these add-ons rather than being a better deal for the same scope of work.

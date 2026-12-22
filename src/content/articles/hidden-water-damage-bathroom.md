@@ -76,7 +76,7 @@ If water has been moving into your walls or down through the floor assembly, it 
 
 This is where homeowners feel most blindsided, and it is worth understanding before demo day.
 
-A reputable remodeler cannot quote you for damage they have not seen yet. What they can do is tell you upfront how they handle it when they find something unexpected. Ask this question before you sign the contract.
+A good remodeler cannot quote you for damage they have not seen yet. What they can do is tell you upfront how they handle it when they find something unexpected. Ask this question before you sign the contract.
 
 Good answers sound like:
 

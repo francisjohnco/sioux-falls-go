@@ -52,4 +52,4 @@ Home watch means trusting someone with access to your home while you're away, so
 
 ## Why this matters more than it might seem
 
-A missed frozen pipe or an unnoticed roof leak can cause thousands of dollars in damage over weeks of absence. The difference between a genuinely thorough home watch provider and a casual "we'll swing by" arrangement often only becomes obvious after something goes wrong, which is exactly why the verification questions above are worth taking seriously before you leave, not after.
+A missed frozen pipe or an unnoticed roof leak can cause thousands of dollars in damage over weeks of absence. The difference between a thorough home watch provider and a casual "we'll swing by" arrangement often only becomes obvious after something goes wrong, which is exactly why the verification questions above are worth taking seriously before you leave, not after.

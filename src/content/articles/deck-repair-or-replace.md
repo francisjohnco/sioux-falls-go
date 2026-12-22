@@ -26,7 +26,7 @@ heroImageCredit:
 
 A deck that looked great ten years ago can send mixed signals today: a few soft boards here, a wobbly post there, and suddenly you're not sure whether a quick fix is enough or whether you're throwing money at a losing cause. That question comes up constantly among Sioux Falls homeowners, especially those with decks that are 15 to 20 years old and starting to show their age. Before you call a contractor, it helps to understand what actually determines that answer. For the full picture on building new, see [Building a Deck in Sioux Falls, the Homeowner's Guide](/guides/deck-guide-sioux-falls).
 
-## The Frame vs. the Boards: Why It Matters
+## Why the frame matters more than the boards
 
 The single most important factor in a repair-or-replace decision is the condition of the structural frame, not the surface you walk on.
 
@@ -61,13 +61,13 @@ If you are unsure what you are looking at, [the spring safety checklist for olde
 
 ## Signs That Point Toward Repair or Resurfacing
 
-Not every aging deck needs to come down. Sometimes the frame is genuinely sound and the surface is what has failed.
+Not every aging deck needs to come down. Sometimes the frame is sound and the surface is what has failed.
 
 If joists and beams are solid, posts are plumb and firm, and hardware is intact, replacing the decking boards and railings can give you a deck that feels and functions like new. This is especially common on decks built with pressure-treated framing, which often outlasts the decking boards laid on top of it.
 
 Composite decking is a popular choice when homeowners resurface an existing sound frame, and it tends to hold up well through Sioux Falls winters without the annual sealing that wood requires. The tradeoff questions around material choice are covered in depth in [Wood or Composite Decking in Sioux Falls](/guides/wood-vs-composite-deck).
 
-Spot repairs (a single rotted board, one loose post base, a stair stringer that cracked) are reasonable when damage is genuinely isolated and the rest of the structure checks out. The mistake is treating spot repairs as a reason to avoid a full inspection. Isolated rot is often not isolated.
+Spot repairs (a single rotted board, one loose post base, a stair stringer that cracked) are reasonable when damage is isolated and the rest of the structure checks out. The mistake is treating spot repairs as a reason to avoid a full inspection. Isolated rot is often not isolated.
 
 ## Permit and Licensing Facts You Need to Know
 
@@ -83,7 +83,7 @@ If a contractor discourages you from pulling a permit or says it isn't necessary
 
 ## Questions to Ask Before You Decide
 
-A good contractor will help you understand the decision rather than push you toward the more expensive option automatically. Sioux Falls homeowners have noted, in public reviews and project requests, that the contractors they trusted most were the ones who explained their findings clearly and showed up when they said they would.
+A good contractor will help you understand the decision rather than push you toward the more expensive option automatically. Sioux Falls homeowners have noted, in public reviews and project requests, that the contractors they called back were the ones who explained their findings clearly and showed up when they said they would.
 
 Here are the questions worth asking at the estimate stage:
 
@@ -96,4 +96,4 @@ Here are the questions worth asking at the estimate stage:
 
 Getting two or three written quotes that answer these questions in detail will tell you far more than any single contractor's verbal opinion. For a full breakdown of what to compare across quotes, see [How to Compare Deck Quotes](/guides/deck-quotes).
 
-The honest answer to repair versus replace is almost always: it depends on the frame. Any process that skips a real structural inspection before giving you an answer is guessing, and that guess is expensive either way.
+The straight answer to repair versus replace is almost always: it depends on the frame. Any process that skips a real structural inspection before giving you an answer is guessing, and that guess is expensive either way.

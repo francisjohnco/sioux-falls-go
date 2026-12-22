@@ -56,7 +56,7 @@ Community Champions demonstrate kindness, consistency, and a commitment to servi
 
 They earn increased visibility inside Sioux Falls Go and are regularly featured in our spotlight campaigns.
 
-They are trusted by the community and recognized for their willingness to invest in Sioux Falls in meaningful ways.
+They are relied on by the community and recognized for their willingness to invest in Sioux Falls in meaningful ways.
 
 ⸻
 

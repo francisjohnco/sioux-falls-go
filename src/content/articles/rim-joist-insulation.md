@@ -42,7 +42,7 @@ Homes here deal with long stretches of extreme cold pressing against that thin b
 
 The Big Sioux Aquifer supplies Sioux Falls with notoriously hard water, and that mineral-heavy water contributes to condensation and efflorescence on foundation walls near the sill plate. Where moisture already collects, any insulation you add needs to handle that environment without trapping water against the wood.
 
-Older neighborhoods like McKennan Park and All Saints have beautiful homes with deep character, but their basement framing reflects the building practices of their era. Rim joists were often left bare, or batts were stuffed in loosely without any air barrier, which does almost nothing against air movement.
+older Sioux Falls neighborhoods have beautiful homes with deep character, but their basement framing reflects the building practices of their era. Rim joists were often left bare, or batts were stuffed in loosely without any air barrier, which does almost nothing against air movement.
 
 The frost line in this region is deep, meaning foundations go down far, but the rim joist itself sits at the very top of that foundation and takes the full brunt of winter air before the soil insulation effect kicks in at all.
 
@@ -81,7 +81,7 @@ Once you are confident the framing is dry and the exterior is draining away from
 
 ## DIY vs. Hiring a Pro for Rim Joist Insulation
 
-The cut-and-cobble rigid foam method is genuinely one of the more accessible DIY basement insulation projects for a handy homeowner.
+The cut-and-cobble rigid foam method is one of the more accessible DIY basement insulation projects for a handy homeowner.
 
 The materials are available at local building supply stores. The work is done in a finished or unfinished basement without scaffolding or attic access. You can do one wall at a time and stop when you need to.
 

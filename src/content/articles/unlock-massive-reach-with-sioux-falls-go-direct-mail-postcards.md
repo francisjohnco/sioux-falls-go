@@ -32,7 +32,7 @@ If you’re a **local Sioux Falls business looking to dominate your market**, ou
 
 Most local businesses spend a small fortune on direct mail campaigns, only to wonder if it’s worth it. Not with Sioux Falls Go. Our community-powered postcard is a shared platform where your business gets premium exposure without the premium price tag.
 
-• **Lowest Cost Per Card:** By sharing space with other trusted local businesses, you pay a fraction of the usual cost (nearly half even with our regular price).
+• **Lowest Cost Per Card:** By sharing space with other vetted local businesses, you pay a fraction of the usual cost (nearly half even with our regular price).
 
 • **High-Quality Design:** Our postcards are professionally designed to capture attention, ensuring your brand stands out.
 
@@ -46,7 +46,7 @@ Building trust is everything. When your brand is featured alongside other reputa
 
 • **Trust by Association:** Get featured with other high-quality local brands Sioux Falls residents already know and trust.
 
-• **Authority Boost:** Your business isn’t just another name. It’s part of a trusted local community initiative.
+• **Authority Boost:** Your business isn’t just another name. It’s part of a vetted local community initiative.
 
 • **Psychological Proof:** Being featured on a community postcard signals reliability and quality to every recipient.
 

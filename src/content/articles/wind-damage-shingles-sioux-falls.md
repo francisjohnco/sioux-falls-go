@@ -110,6 +110,6 @@ A few timing realities to keep in mind:
 - Demand for roofers spikes immediately after a major storm event. Contractors book out quickly. Call early, even if you are still waiting on your adjuster.
 - Ask any contractor for a written timeline, not just a verbal estimate.
 - If a contractor cannot get to your job before the weather turns, ask specifically about temporary protection and whether they can install it now.
-- If your roof is older and the wind damage is significant, it may be worth asking honestly whether repair or replacement makes more sense before winter. [Repair or Replace Your Roof? A Sioux Falls Homeowner's Guide](/guides/repair-or-replace-roof-sioux-falls) lays out the factors clearly.
+- If your roof is older and the wind damage is significant, it may be worth asking whether repair or replacement makes more sense before winter. [Repair or Replace Your Roof? A Sioux Falls Homeowner's Guide](/guides/repair-or-replace-roof-sioux-falls) lays out the factors clearly.
 
 The worst outcome is getting the run-around from several contractors while October arrives and a temporary tarp is all that stands between your attic and the first snowfall. Start the process now, document everything, and ask for written answers to your questions.

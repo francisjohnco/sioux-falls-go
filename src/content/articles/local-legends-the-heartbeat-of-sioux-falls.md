@@ -38,11 +38,11 @@ Local Legends are more than customers. They are investors in our culture, our ec
 
 > **Local Legends make Sioux Falls stronger, more connected, and more vibrant with every choice they make.**
 
-## **Inside the Circle: Sioux Falls GO VIP Shoppers**
+## **Inside the Sioux Falls Go VIP shopper circle**
 
 Among the Local Legends is a growing circle of shoppers who go even further. We call them **Sioux Falls GO VIP Shoppers**. They’re not just passionate about shopping local… they’ve turned it into a mission.
 
-**VIP Shoppers**  get early access to promotions, earn exclusive perks, and help steer the future of local commerce by nominating standout businesses, voting on local rankings, and being part of our Local Legends community.
+**VIP Shoppers** get early access to promotions, earn exclusive perks, and help steer the future of local commerce by nominating standout businesses, voting on local rankings, and being part of our Local Legends community.
 
 ## **Why become a VIP?**
 
@@ -50,12 +50,12 @@ Among the Local Legends is a growing circle of shoppers who go even further. We 
 Be the first to hear about limited-time offers, shop local events, and exclusive promotions from top-tier businesses.
 
 • **Members-Only Discounts**  
-Get special deals from businesses that display the _Community Champion_, _Zip Authority_, or _Gives Back_  badges. Only visible to local-first supporters like you.
+Get special deals from businesses that display the _Community Champion_, _Zip Authority_, or _Gives Back_ badges. Only visible to local-first supporters like you.
 
 • **Influence the Future of Sioux Falls**  
 Nominate your favorite businesses for features, campaigns, and awards. You’re not just a shopper. You’re a voice that matters.
 
-## **The Symbols That Matter: What to Look For**
+## **The symbols worth looking for**
 
 To spot a Local-Legend-approved business, keep an eye out for these meaningful badges on Sioux Falls GO:
 

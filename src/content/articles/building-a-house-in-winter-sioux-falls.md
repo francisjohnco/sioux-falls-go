@@ -20,7 +20,7 @@ seo:
 
 Plenty of Sioux Falls custom homes get started between November and March. The question is not whether it can be done, but whether the timing works for your goals, your budget, and your builder's crew. If you are still early in the process, the [How to Build a Custom Home in Sioux Falls (2026 Guide)](/guides/build-custom-home-sioux-falls) lays out the full picture before you commit to a start season.
 
-Winter construction here is not the same as winter construction in, say, Phoenix or even Minneapolis. Sioux Falls sits in a humid continental climate with roughly 38 inches of snow per year, brutal freeze-thaw cycles, and expansive clay soil that behaves differently depending on how deep the frost penetrates. Understanding those conditions is what separates a smooth winter start from an expensive delay.
+Winter construction here is not the same as winter construction in, say, Phoenix or even Minneapolis. Sioux Falls gets plenty of snow, brutal freeze-thaw cycles, and expansive clay soil that behaves differently depending on how deep the frost penetrates. Understanding those conditions is what separates a smooth winter start from an expensive delay.
 
 ## What the 42-Inch Frost Line Actually Means for Your Foundation
 
@@ -32,7 +32,7 @@ Excavation is usually still possible into late fall and even during mild winter 
 
 Your builder should have a clear plan for frost conditions, including whether they will use ground thawing equipment or heated enclosures around the foundation area. Ask for that plan in writing before you sign a contract.
 
-## Cold Weather Concrete: What It Takes to Pour in Winter
+## What it takes to pour concrete in winter
 
 Concrete does not cure well when it freezes. The chemical process that hardens concrete (called hydration) slows dramatically below 50 degrees and stops almost entirely at or below freezing. If fresh concrete freezes before it reaches adequate strength, it can be permanently weakened.
 
@@ -45,7 +45,7 @@ Reputable builders handle this in a few ways:
 
 None of these is unusual for Sioux Falls builders who work year-round. What matters is that your builder has actually done this before, not just read about it. Ask specifically how they handled cold weather pours on their last two or three winter starts, and ask whether those homes have had any foundation issues since.
 
-## What Genuinely Cannot Happen in Deep Winter
+## What Cannot Happen in Deep Winter
 
 Honest answer: some things get harder, and a few things have to wait.
 

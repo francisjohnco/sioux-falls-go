@@ -41,13 +41,13 @@ Most plumbing service calls in Sioux Falls run $85 to $150 for the visit and dia
 
 ## Why Sioux Falls plumbing costs skew a little higher than the national averages you'll find online
 
-Sioux Falls water is genuinely hard. Most sources put it in the 12.8 to 15 grains per gallon range, drawn largely from the Big Sioux Aquifer. Hard water accelerates scale buildup inside water heaters, faucets, and fixtures, which means appliances here often need service or replacement sooner than the same units would in a city with softer water. If your water heater is failing years "early," that's usually why.
+Sioux Falls water is hard. Most sources put it in the 12.8 to 15 grains per gallon range, drawn largely from the Big Sioux Aquifer. Hard water accelerates scale buildup inside water heaters, faucets, and fixtures, which means appliances here often need service or replacement sooner than the same units would in a city with softer water. If your water heater is failing years "early," that's usually why.
 
 The other local factor is our frost line. Sioux Falls requires water lines to be buried at least 42 inches deep, a local amendment to the international code, not the national default, specifically because of how hard our ground freezes. That depth requirement affects the cost of any job that involves running new water line, since it's simply more digging than in a milder climate.
 
 ## What actually moves the price on a single job
 
-- **Age of the home.** Homes in older neighborhoods (McKennan Park, All Saints, downtown-adjacent areas) more often have original galvanized or early-generation copper lines, which take longer to work with than modern PEX.
+- **Age of the home.** Homes in older neighborhoods (the older neighborhoods near downtown) more often have original galvanized or early-generation copper lines, which take longer to work with than modern PEX.
 - **Access.** A slab leak or a line inside a finished basement wall costs more to reach than an open crawlspace.
 - **Time of year.** Frozen or burst pipes in January cost more than the same repair scheduled in July, partly due to emergency-rate pricing and partly because everyone else's pipes are freezing too.
 - **Whether it's an emergency call.** After-hours and weekend emergency rates are standard across the industry, not unique to Sioux Falls, but worth asking about upfront.

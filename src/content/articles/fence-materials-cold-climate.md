@@ -34,7 +34,7 @@ Wind is a real factor too. A solid privacy panel catches wind like a sail. Some 
 
 Sun matters more than most people expect. Prolonged UV exposure fades and dries out certain materials faster than the cold does. If a south-facing fence bakes in the sun all summer, that narrows your low-maintenance options.
 
-The honest answer is that no material is immune to these conditions. The question is which trade-offs you are willing to manage.
+The real answer is that no material is immune to these conditions. The question is which trade-offs you are willing to manage.
 
 ## Wood Fences
 
@@ -45,7 +45,7 @@ The trade-off is upkeep. Wood needs to be cleaned, stained, or sealed on a regul
 What wood does well:
 
 - Privacy (solid board styles block sight lines completely)
-- Curb appeal in older neighborhoods like McKennan Park or All Saints
+- Curb appeal in older neighborhoods near downtown
 - Customizable height, style, and spacing
 - Repairability (one bad board or post can be replaced without touching the rest)
 
@@ -115,7 +115,7 @@ What to watch for:
 
 ## Making the Final Call
 
-No material wins on every dimension. Run through these honestly before you decide:
+No material wins on every dimension. Run through these before you decide:
 
 - **Privacy vs. visibility.** Wood and vinyl cover sight lines. Aluminum and chain link do not.
 - **Upkeep tolerance.** Wood needs the most attention. Vinyl and aluminum need the least.

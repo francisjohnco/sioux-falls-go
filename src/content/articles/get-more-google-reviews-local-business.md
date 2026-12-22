@@ -53,7 +53,7 @@ Don't wait a week. The feeling fades, life moves on, and your follow-up feels li
 
 If you use a follow-up system, text or email within 24 to 48 hours works well for most service businesses. Timing the ask close to the positive moment is what turns a satisfied customer into a reviewer.
 
-## Making It Easy: The Direct Review Link
+## Make it easy with a direct review link
 
 Most customers who meant to leave a review never did because they couldn't find where to do it. Remove that friction entirely.
 
@@ -71,7 +71,7 @@ The easier you make it, the more reviews you get. That's not manipulation, it's 
 
 If you want to go further, you can create a QR code from that link using any free QR generator and print it on receipts, business cards, or a small sign at your counter.
 
-## Scripts That Work: In Person, Text, and Email
+## Scripts for in person, text and email
 
 You don't need to be slick. You need to be human and specific. Here are starting points you can adapt.
 
@@ -86,7 +86,7 @@ Subject: Quick favor if you have 2 minutes
 
 "Hi [Name], it was great working with you. If you have a moment, we'd really appreciate a Google review. It helps other [Sioux Falls homeowners / pet owners / customers] find us when they're looking for someone they can trust. Here's the direct link: [your link]. Thanks so much."
 
-Keep it short. Keep it honest. Don't tell them what to say or ask them to leave five stars. Just ask for their honest experience.
+Keep it short. Keep it honest. Don't tell them what to say or ask them to leave five stars. Just ask for their real experience.
 
 ## What Google Does Not Allow (Read This Carefully)
 
@@ -100,7 +100,7 @@ Google's rules exist to keep reviews trustworthy, and violating them can get you
 
 **You cannot ask customers in bulk to leave reviews at a specific time** in a way that creates a sudden, unnatural spike.
 
-What you can do: ask any real customer for an honest review, make it easy, and do it consistently. That's it. Slow and steady genuinely wins here.
+What you can do: ask any real customer for an honest review, make it easy, and do it consistently. That's it. Slow and steady wins here.
 
 If you want to go deeper on how reputation fits into your overall visibility, [Reputation, How Reviews Win or Lose Sioux Falls Customers](/guides/local-business-reputation-sioux-falls) covers the full picture including how to respond to every review, which Google says shows customers you value their feedback.
 

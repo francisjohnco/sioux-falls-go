@@ -96,6 +96,6 @@ For a limited time, you can claim a spot in our Spotlight Postcard at a **specia
 
 No problem. 
 
-Check out **[The 3 Benefits of Sioux Falls Go Direct Mail Postcards](/guides/unlock-massive-reach-with-sioux-falls-go-direct-mail-postcards) You won't find anywhere else **as you consider your options.
+Check out **[The 3 Benefits of Sioux Falls Go Direct Mail Postcards](/guides/open up-massive-reach-with-sioux-falls-go-direct-mail-postcards) You won't find anywhere else **as you consider your options.
 
 Blessings.

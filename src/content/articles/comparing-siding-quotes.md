@@ -44,7 +44,7 @@ If a quote is a single line item with a total price, ask the contractor to break
 
 A quote that skips any of these categories is not an apples-to-apples comparison with one that includes them. The cheapest number on paper can easily become the most expensive job once the missing pieces get added back in.
 
-## Square Footage: The Number That Anchors Everything
+## Square footage anchors everything
 
 Square footage is the foundation of any siding estimate. If two quotes show different square footages for the same house, ask both contractors how they measured.
 
@@ -82,7 +82,7 @@ A complete siding estimate should include:
 
 If a quote does not mention these items, it is worth asking whether the contractor plans to skip them or assume they are already adequate. Skipping or reusing deteriorated wrap and flashing is one of the most common ways a low bid costs more in the long run. The guide on [What Goes Under Your Siding and Why It Matters](/guides/what-goes-under-siding) explains what each layer does and the problems a missing one causes.
 
-## Permits and Licenses: What Sioux Falls Requires
+## Permits and licenses Sioux Falls requires
 
 Re-siding a home inside Sioux Falls city limits requires a building permit. That is not optional.
 
@@ -92,7 +92,7 @@ You can verify any contractor before you sign by checking the City's Currently L
 
 Ask each contractor who is pulling the permit. The permit should be pulled by the contractor, not left to you. If a bid does not mention permits at all, ask directly. A contractor who suggests skipping the permit is a contractor who is asking you to absorb all the risk.
 
-## Warranty: What You Are Actually Getting
+## What the warranty actually gets you
 
 Every siding quote should include two separate warranties: one from the manufacturer and one from the contractor for their labor.
 

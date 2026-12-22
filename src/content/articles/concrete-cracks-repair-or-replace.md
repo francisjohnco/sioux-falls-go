@@ -7,7 +7,7 @@ clusterRole: "support"
 relatedNeighborhoods: []
 relatedArticles: []
 relatedBusinesses: []
-embeddedFaqs: [{"question":"How do I know if a crack in my Sioux Falls driveway is serious?","answer":"Measure the width and look for vertical displacement, meaning one edge higher than the other. A crack wider than half an inch or with any height difference is worth having a contractor evaluate in person, not just patching over."},{"question":"Can mudjacking fix heaved concrete in Sioux Falls?","answer":"Mudjacking works better for settled concrete than heaved concrete. Heaving is usually caused by freeze pressure from below, and once the freeze releases the slab may settle again on its own, so the fix depends on what caused the heave in the first place."},{"question":"How long does concrete crack repair last in South Dakota winters?","answer":"A properly sealed stable crack can last several years, but if the underlying cause, like a drainage problem or soil movement, is still active, the repair may fail within one to two freeze-thaw seasons. Fixing the source of the crack is what makes any repair last."},{"question":"Do I need a permit to lift or repair my concrete in Sioux Falls?","answer":"Permit requirements for repair and lifting work depend on the scope and location. Driveway and sidewalk work can involve the City of Sioux Falls Zoning Department. Ask your contractor whether the specific work you are having done requires a permit before they start."},{"question":"Is it worth repairing old concrete or should I just replace it?","answer":"Age alone is not the deciding factor, but concrete that is spalling badly, has corroded reinforcement, or has widespread through-cracks rarely makes economic sense to repair. Get a contractor's honest assessment of the base condition before deciding, since that is usually what determines whether repair or replacement holds up long-term."}]
+embeddedFaqs: [{"question":"How do I know if a crack in my Sioux Falls driveway is serious?","answer":"Measure the width and look for vertical displacement, meaning one edge higher than the other. A crack wider than half an inch or with any height difference is worth having a contractor evaluate in person, not just patching over."},{"question":"Can mudjacking fix heaved concrete in Sioux Falls?","answer":"Mudjacking works better for settled concrete than heaved concrete. Heaving is usually caused by freeze pressure from below, and once the freeze releases the slab may settle again on its own, so the fix depends on what caused the heave in the first place."},{"question":"How long does concrete crack repair last in South Dakota winters?","answer":"A properly sealed stable crack can last several years, but if the underlying cause, like a drainage problem or soil movement, is still active, the repair may fail within one to two freeze-thaw seasons. Fixing the source of the crack is what makes any repair last."},{"question":"Do I need a permit to lift or repair my concrete in Sioux Falls?","answer":"Permit requirements for repair and lifting work depend on the scope and location. Driveway and sidewalk work can involve the City of Sioux Falls Zoning Department. Ask your contractor whether the specific work you are having done requires a permit before they start."},{"question":"Is it worth repairing old concrete or should I just replace it?","answer":"Age alone is not the deciding factor, but concrete that is spalling badly, has corroded reinforcement, or has widespread through-cracks rarely makes economic sense to repair. Get a contractor's straight assessment of the base condition before deciding, since that is usually what determines whether repair or replacement holds up long-term."}]
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
@@ -26,7 +26,7 @@ heroImageCredit:
 
 Concrete in Sioux Falls takes a beating that most of the country never sees. The freeze-thaw cycle here runs dozens of swings a year, the clay soil underneath shifts with every wet spring, and hard water from the Big Sioux Aquifer leaves mineral deposits that work into surface pores over time. The result is that most driveways, sidewalks, and patios here eventually crack, and the real question is whether a crack is cosmetic or a warning sign. For the full picture on concrete in Sioux Falls, start with the [Concrete Driveways and Patios in Sioux Falls, the Complete Guide](/guides/concrete-guide-sioux-falls).
 
-## Reading the Crack: Hairline vs. Structural
+## Hairline crack or structural crack?
 
 Not every crack means your concrete is failing. The first thing to figure out is what kind of crack you are dealing with.
 
@@ -54,7 +54,7 @@ The more serious patterns here are almost always caused by what is happening und
 
 **Settling** is when the slab sinks, usually because a void formed underneath or the base material washed away. Poor drainage is a common cause here, especially in neighborhoods where downspouts or yard grading push water toward the slab rather than away from it. The [Drainage and Grading guide](/guides/concrete-drainage-and-grading) covers exactly how grading protects your concrete long-term.
 
-## Mudjacking and Foam Lifting: When Repair Makes Sense
+## When mudjacking or foam lifting makes sense
 
 If the slab itself is in decent shape but it has sunk or tilted, lifting it may be an option before you consider full replacement.
 
@@ -73,11 +73,11 @@ Lifting makes the most sense when:
 
 If the slab is badly cracked, spalled, or more than 20 to 25 years old, lifting a deteriorated slab usually just delays an inevitable replacement.
 
-## Concrete Crack Repair: What It Actually Fixes
+## What concrete crack repair actually fixes
 
 Surface crack repair, the kind you can do yourself or hire out for a small job, works best on cracks that are stable and hairline-width. Products range from polyurethane caulk to epoxy injection to resurfacing overlays.
 
-The honest limitation: concrete crack repair seals the crack from water intrusion, which is genuinely valuable in a Sioux Falls winter. Water in a crack freezes, expands, and widens the crack fast. Sealing it early slows that process down.
+The honest limitation: concrete crack repair seals the crack from water intrusion, which is valuable in a Sioux Falls winter. Water in a crack freezes, expands, and widens the crack fast. Sealing it early slows that process down.
 
 What repair does not do is restore structural integrity to a slab that has lost it, bond two panels that are still moving relative to each other, or fix a base problem. If the two edges of a crack are still shifting seasonally, any filler will fail within a year or two.
 

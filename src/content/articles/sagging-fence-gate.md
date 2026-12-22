@@ -26,7 +26,7 @@ heroImageCredit:
 
 A sagging gate is one of the most common fence complaints from Sioux Falls homeowners, and it rarely fixes itself. Left alone, a gate that drags or stops latching puts stress on the whole frame and usually gets worse each season. The good news is that most sagging gates have one or two fixable causes, and you can often spot them in an afternoon. If you want the full picture on fencing around your home, start with [Building a Fence in Sioux Falls, the Homeowner's Guide](/guides/fence-guide-sioux-falls).
 
-## Why Gates Sag: The Real Causes
+## Why gates sag
 
 A gate is essentially a heavy frame hung on a post, and anything that shifts the post or weakens the connection will cause a sag.
 
@@ -39,7 +39,7 @@ The most common culprits in Sioux Falls are:
 
 Understanding which cause you're dealing with tells you whether this is a one-hour fix or a bigger project.
 
-## The Checklist: How to Diagnose Your Sagging Gate
+## How to diagnose a sagging gate
 
 Work through this list before buying any hardware. The diagnosis determines the fix.
 

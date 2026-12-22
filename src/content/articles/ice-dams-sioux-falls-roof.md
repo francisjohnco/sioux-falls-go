@@ -39,7 +39,7 @@ Here is the basic cycle:
 - The eaves stay cold (they hang over unheated space), so the water refreezes
 - The ice ridge grows, water backs up behind it, and that pooled water can work under shingles and into your home
 
-Sioux Falls sits in a humid continental climate with plenty of snow every winter and persistent freeze-thaw swings throughout January, February, and March. A warm afternoon followed by a hard overnight freeze is exactly the pattern that builds ice dams fast.
+Snow and freeze-thaw swings run through January, February and March. A warm afternoon followed by a hard overnight freeze is exactly the pattern that builds ice dams fast.
 
 The underlying cause is almost always heat loss from the living space below. Poor attic insulation lets heat rise through the ceiling. Poor attic ventilation lets that heat sit and warm the roof deck instead of escaping. The fix is rarely just the roof itself.
 
@@ -110,6 +110,6 @@ The real solutions live in the attic, not on the roof:
 
 **Ice and water shield.** When a roof is replaced, a waterproof membrane called ice and water shield is installed under the shingles at the eaves and in valleys. It does not stop ice dams from forming, but it stops the backed-up water from getting into the house if one forms. If your current roof was installed without it, or if it only extends the minimum distance, ask about it when you replace the roof.
 
-Homes in older Sioux Falls neighborhoods like McKennan Park and All Saints often have original attic insulation that falls well short of current energy code, and original ventilation designs that were never built for today's tighter house construction. If you have had repeated ice dam problems, an energy audit or an attic inspection by a qualified contractor is a worthwhile investment.
+Homes in the neighborhoods south of downtown often have original attic insulation that falls well short of current energy code, and original ventilation designs that were never built for today's tighter house construction. If you have had repeated ice dam problems, an energy audit or an attic inspection by a qualified contractor is a worthwhile investment.
 
-A roofer who is honest about this will tell you that fixing the attic is the real solution, not just adding heat cables to the edge of the roof. Heat cables work as a band-aid and add to your electric bill every winter. They are worth considering only when attic work is not practical.
+A roofer who is upfront about this will tell you that fixing the attic is the real solution, not just adding heat cables to the edge of the roof. Heat cables work as a band-aid and add to your electric bill every winter. They are worth considering only when attic work is not practical.

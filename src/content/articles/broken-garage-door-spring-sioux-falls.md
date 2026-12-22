@@ -36,7 +36,7 @@ This is the most important section in this article. A garage door typically weig
 
 If you press the wall button or remote, the opener motor will strain against that full weight. At best, the motor burns out. At worst, the door lurches, cables snap under the uneven load, the door comes down fast and hard, and anything or anyone in its path gets hurt. This is not a theoretical risk. Garage door injuries are a real and documented category of home accident, and they spike in DIY repair attempts.
 
-Replacing a spring requires compressing or winding a new spring to a specific tension using winding bars and knowing exactly how many turns to apply based on the door's weight and spring specifications. Getting that wrong can send the bar flying with serious force. This is why spring replacement belongs on the list of repairs that professionals handle, full stop. For more on that line between safe DIY and genuinely dangerous territory, see [Garage Door Repairs You Should Never Do Yourself](/guides/garage-door-repairs-never-diy).
+Replacing a spring requires compressing or winding a new spring to a specific tension using winding bars and knowing exactly how many turns to apply based on the door's weight and spring specifications. Getting that wrong can send the bar flying with serious force. This is why spring replacement belongs on the list of repairs that professionals handle, full stop. For more on that line between safe DIY and dangerous territory, see [Garage Door Repairs You Should Never Do Yourself](/guides/garage-door-repairs-never-diy).
 
 Do not attempt to prop the door open manually and slide under it. Do not disconnect the opener and try to lift it by hand. Leave the door exactly where it is until a qualified technician arrives.
 
@@ -48,7 +48,7 @@ First, never try to open the door more than a few inches to see if it moves. If 
 
 Once the car is out, lower the door carefully and do not try to use the door again until the spring is replaced. If you have an attached garage, consider locking the door from the inside through your house until the repair is done, since a manually released garage door with a broken spring can often be lifted from the outside with minimal effort, which is a real security concern.
 
-If your car is not stuck and you can wait, just leave the door closed and do not touch it. That is genuinely the safest option.
+If your car is not stuck and you can wait, just leave the door closed and do not touch it. That is the safest option.
 
 ## Why Technicians Often Replace Both Springs at Once
 
@@ -68,4 +68,4 @@ On licensing: the City of Sioux Falls licenses residential contractors, and acco
 
 Several Sioux Falls garage door companies offer evening, weekend, or emergency service, while others keep standard weekday hours. Ask about after-hours fees before you book, since emergency rates can be meaningfully higher than standard rates. If the door is closed and secured and you can wait until morning, you may save money by scheduling a standard appointment. If your car is stuck and you need it, or if the door is stuck open and your garage contents are exposed, that is a real emergency and worth the premium.
 
-Finally, a reputable company will test the door balance and opener force settings after the spring is replaced, not just hand you back the remote and leave. The balance test (disconnecting the opener and seeing whether the door stays in place halfway up) confirms the new spring is wound correctly. If a technician skips that step, ask them to do it.
+Finally, a good company will test the door balance and opener force settings after the spring is replaced, not just hand you back the remote and leave. The balance test (disconnecting the opener and seeing whether the door stays in place halfway up) confirms the new spring is wound correctly. If a technician skips that step, ask them to do it.

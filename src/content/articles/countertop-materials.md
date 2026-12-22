@@ -30,7 +30,7 @@ A countertop is one of the first things anyone notices in a kitchen, and one of 
 
 The word "material" covers a lot of ground, and the differences show up in real use, not just looks.
 
-The main options you will encounter are quartz (engineered stone), granite (natural stone), quartzite (natural stone, different from quartz), laminate, solid surface, butcher block, and porcelain slab. Each has a genuinely different relationship with heat, water, stains, and cutting.
+The main options you will encounter are quartz (engineered stone), granite (natural stone), quartzite (natural stone, different from quartz), laminate, solid surface, butcher block, and porcelain slab. Each has a different relationship with heat, water, stains, and cutting.
 
 Here is a quick reference for how the common choices behave:
 
@@ -44,7 +44,7 @@ Here is a quick reference for how the common choices behave:
 
 No single material wins across every category. What matters is which tradeoffs you can actually live with.
 
-## Quartz vs Granite: The Real Comparison
+## Quartz or granite?
 
 This is the question most Sioux Falls homeowners end up spending the most time on, so it deserves a straight answer.
 
@@ -52,9 +52,9 @@ Quartz is engineered from crushed stone and resin. Because it is non-porous, it 
 
 Granite is quarried in one-of-a-kind slabs. No two pieces are identical, which some people love and some people find stressful when matching across a seam. Granite handles direct heat without complaint. The porous surface does need sealing, typically once a year or when water stops beading, though some denser granites need it less often. Ask your fabricator specifically how porous the slab you are considering actually is.
 
-For Sioux Falls kitchens, one thing worth knowing: the City of Sioux Falls 2020 finished water quality report found total hardness of about 15 grains per gallon for water treated at the City's plant and about 10 grains per gallon for Lewis and Clark water. That is genuinely hard water. Hard water leaves mineral deposits on any surface that stays wet. A sealed granite or non-porous quartz will be easier to clean around the sink than an unsealed or lightly sealed stone. The article [Hard Water and Your New Kitchen](/guides/hard-water-kitchen) covers this in more detail.
+For Sioux Falls kitchens, one thing worth knowing: the City of Sioux Falls 2020 finished water quality report found total hardness of about 15 grains per gallon for water treated at the City's plant and about 10 grains per gallon for Lewis and Clark water. That is hard water. Hard water leaves mineral deposits on any surface that stays wet. A sealed granite or non-porous quartz will be easier to clean around the sink than an unsealed or lightly sealed stone. The article [Hard Water and Your New Kitchen](/guides/hard-water-kitchen) covers this in more detail.
 
-The honest answer: if you want lower maintenance and a consistent look, quartz is easier. If you want natural variation and care more about heat resistance, granite is a strong choice. Neither one is wrong.
+The straight answer: if you want lower maintenance and a consistent look, quartz is easier. If you want natural variation and care more about heat resistance, granite is a strong choice. Neither one is wrong.
 
 ## Seams, Edges, and What to Inspect Before You Sign Off
 
@@ -87,7 +87,7 @@ Avoid these common mistakes regardless of material:
 
 Laminate and solid surface require no sealing but cannot be refinished if the surface is damaged. The question is not which material requires the least maintenance in a lab test. The question is which maintenance routine you will actually follow in your real kitchen.
 
-## The Look Over Time: What You Will Still Like in Ten Years
+## What you will still like in ten years
 
 This is where countertop decisions go wrong most often. People choose what looks exciting in a showroom and lose interest in it faster than they expected.
 

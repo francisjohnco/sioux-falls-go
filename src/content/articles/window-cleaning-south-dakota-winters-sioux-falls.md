@@ -36,12 +36,12 @@ Road salt spray from passing traffic, sand from de-icing efforts, and general wi
 
 ## Why cleaning in freezing temperatures doesn't work well
 
-Cleaning solution can freeze on glass surfaces before it's properly wiped away in genuinely cold conditions, leading to streaking rather than a clean result. Most professional window cleaners prefer scheduling when temperatures are consistently above freezing, which naturally pushes exterior work toward spring through fall.
+Cleaning solution can freeze on glass surfaces before it's properly wiped away in cold conditions, leading to streaking rather than a clean result. Most professional window cleaners prefer scheduling when temperatures are consistently above freezing, which naturally pushes exterior work toward spring through fall.
 
 ## The case for cleaning twice a year
 
 - **Spring cleaning** addresses the accumulated winter grime and salt residue, restoring clarity after the toughest season.
-- **Fall cleaning**, before the coldest months set in, maximizes natural light through your windows during Sioux Falls's shorter winter days. Genuinely useful when daylight is already limited.
+- **Fall cleaning**, before the coldest months set in, maximizes natural light through your windows during Sioux Falls's shorter winter days. useful when daylight is already limited.
 
 ## Maximizing winter daylight
 

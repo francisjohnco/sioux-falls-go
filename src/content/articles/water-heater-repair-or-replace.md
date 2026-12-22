@@ -56,7 +56,7 @@ If the first technician cannot tell you exactly which component failed and why, 
 
 ## Signs That Usually Mean Replacement
 
-Some situations genuinely do mean the unit has reached the end of its useful life. Knowing them saves you from paying for a repair that buys only a few more months.
+Some situations really do mean the unit has reached the end of its useful life. Knowing them saves you from paying for a repair that buys only a few more months.
 
 Signs that point toward replacement:
 

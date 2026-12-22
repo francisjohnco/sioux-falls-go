@@ -128,7 +128,7 @@ Choose a company that offers:
 
   * Proper licensing and insurance
   * Local references
-  * Transparent pricing
+  * Clear pricing
   * Written warranties
   * Emergency service options
 
@@ -158,7 +158,7 @@ Routine service helps prevent:
 
 Preventive maintenance protects your comfort and investment.
 
-## **Get Help From Trusted Local HVAC Professionals**
+## **Get Help From Local HVAC Professionals**
 
 If you’re experiencing heating or cooling issues, working with a qualified local technician ensures faster service and better long-term results.
 

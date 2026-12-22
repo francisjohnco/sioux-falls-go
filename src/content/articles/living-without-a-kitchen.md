@@ -96,7 +96,7 @@ Living without a kitchen is a logistics problem, not just a cooking problem. The
 A few things that actually help:
 
 - Batch cook at the start of the week when the contractor is not working, using your temporary kitchen setup
-- Identify two or three nearby spots for a quick weeknight meal so you are not making that decision when you are already tired (Sioux Falls has solid options across neighborhoods like McKennan Park and downtown if you live on the east or central side)
+- Identify two or three nearby spots for a quick weeknight meal so you are not making that decision when you are already tired (Sioux Falls has solid options across the older neighborhoods and downtown if you live on the east or central side)
 - Build a small meal plan for each week of the project so grocery shopping stays simple
 - Keep a cooler stocked with easy snacks and breakfast items so mornings do not require cooking
 - Give yourself and your household permission to spend a little more on convenience during this stretch. It is temporary.

@@ -52,7 +52,7 @@ When choosing a plumber, look for:
 
   * Good local reviews
   * Proper South Dakota licensing
-  * Clear pricing and transparent estimates
+  * Clear pricing and clear estimates
   * Experience with local plumbing issues  
 Choosing a trusted, licensed professional ensures the job is done safely and correctly.  
 

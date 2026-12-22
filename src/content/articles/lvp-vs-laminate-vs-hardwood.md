@@ -52,7 +52,7 @@ Engineered hardwood sits in the middle. It handles humidity better than solid, b
 
 ## How Sioux Falls Winters Affect All Three
 
-Sioux Falls has a humid continental climate with significant humidity swings between January and July. Indoor humidity in a tightly sealed home in January can drop well below 30 percent without a humidifier running. That matters because wood, and to a lesser extent laminate, moves with those changes.
+Indoor humidity here swings hard between January and July. Indoor humidity in a tightly sealed home in January can drop well below 30 percent without a humidifier running. That matters because wood, and to a lesser extent laminate, moves with those changes.
 
 Solid hardwood gaps and cups as humidity drops and rises. Engineered hardwood is more stable but still moves. LVP expands and contracts with temperature more than humidity, and large open rooms without enough expansion gaps can cause planks to buckle against walls.
 

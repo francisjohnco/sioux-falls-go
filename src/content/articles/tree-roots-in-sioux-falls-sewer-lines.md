@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Sioux Falls has no shortage of mature trees. The older neighborhoods like McKennan Park and All Saints are lined with elms, cottonwoods, and silver maples whose root systems can easily reach 20 to 40 feet from the trunk. Those roots follow moisture, and your sewer line is one of the most reliable moisture sources in your yard. That combination makes tree roots in sewer lines one of the most common and most misunderstood drain problems homeowners here deal with.
+Sioux Falls has no shortage of mature trees. the neighborhoods south of downtown are lined with elms, cottonwoods, and silver maples whose root systems can easily reach 20 to 40 feet from the trunk. Those roots follow moisture, and your sewer line is one of the most reliable moisture sources in your yard. That combination makes tree roots in sewer lines one of the most common and most misunderstood drain problems homeowners here deal with.
 
 If you want the full picture of how sewer cleaning works before diving into this topic, start with [The Sioux Falls Homeowner's Guide to Drain Cleaning](/guides/drain-cleaning-sioux-falls). This article focuses specifically on roots: how they get in, what you notice first, the difference between clearing a line and actually fixing it, and how to avoid paying twice.
 
@@ -56,7 +56,7 @@ Spring is when these symptoms often peak. The ground thaws, roots become active 
 
 Do not wait for a full backup to investigate. By the time sewage is backing up into your basement, the root mass has usually been building for a year or more and clearing it will cost more than catching it earlier would have.
 
-## Clearing vs. Repairing: These Are Not the Same Thing
+## Clearing a drain is not the same as repairing it
 
 This distinction matters more than almost anything else on this page, so read it carefully.
 
@@ -91,9 +91,9 @@ There is no universal answer, but here are the honest variables:
 - **Clearing method.** Jetting after augering generally buys more time than augering alone.
 - **Whether the entry point was repaired.** If the gap was sealed or the damaged section was replaced, root return is significantly slower or stops entirely.
 
-Nationally, homeowners with root-affected lines who clear but do not repair often find they need service every 18 months to 3 years. Some go longer. Some need it annually. If you have needed clearing twice in three years, that pattern alone is a signal to get a camera inspection and have an honest conversation about whether repair pencils out against the ongoing clearing cost.
+Nationally, homeowners with root-affected lines who clear but do not repair often find they need service every 18 months to 3 years. Some go longer. Some need it annually. If you have needed clearing twice in three years, that pattern alone is a signal to get a camera inspection and have an straight conversation about whether repair pencils out against the ongoing clearing cost.
 
-## Costs: What to Expect and How to Get a Trustworthy Quote
+## What it costs and how to get a quote you can rely on
 
 Costs for root clearing and sewer repair vary widely based on method, pipe depth, access, and what the camera reveals.
 

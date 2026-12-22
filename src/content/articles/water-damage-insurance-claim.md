@@ -38,7 +38,7 @@ What policies routinely exclude is gradual damage: a slow drip behind a wall tha
 
 Insurers take the position that gradual damage represents a maintenance failure, not a sudden accident. They look at the condition of the damaged materials to form a view on how long the water had been present.
 
-This matters enormously in Sioux Falls homes. The city's freeze-thaw cycles and humid continental winters put stress on pipes, foundation walls, and sump systems season after season. What looks like a sudden failure to you may look like deferred maintenance to an adjuster.
+This matters enormously in Sioux Falls homes. Freeze-thaw cycles and long winters put stress on pipes, foundation walls, and sump systems season after season. What looks like a sudden failure to you may look like deferred maintenance to an adjuster.
 
 Before you assume anything, call your insurer and ask them directly: does my policy cover sudden and accidental water damage from an internal source? Ask them to point you to the specific policy language.
 
@@ -66,7 +66,7 @@ Good documentation is the foundation of a successful water damage insurance clai
 
 The South Dakota Division of Insurance advises homeowners to photograph all damage before making permanent repairs. Take photos and video of every affected room, every damaged material, every piece of ruined personal property. Capture the source of the water if it is visible.
 
-Write down the date and time you discovered the damage. Note anything that seems relevant: a pipe that made noise before it failed, a smell you noticed a few days earlier, a drain that had been slow. Your own timeline can support or complicate your claim, so be honest and thorough.
+Write down the date and time you discovered the damage. Note anything that seems relevant: a pipe that made noise before it failed, a smell you noticed a few days earlier, a drain that had been slow. Your own timeline can support or complicate your claim, so be clear and thorough.
 
 Keep every receipt from temporary repairs you make to prevent further damage, such as a tarp, a shop vac rental, or plywood to cover a damaged area. The Division of Insurance says temporary repairs are expected of you, and the costs are part of your claim. What you should not do is begin permanent repairs, replacing drywall, flooring, or structural materials, before an adjuster has seen the damage.
 

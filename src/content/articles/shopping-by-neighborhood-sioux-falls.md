@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Sioux Falls retail centers around two major hubs, but neighborhood-level options are genuinely worth knowing too.
+Sioux Falls retail centers around two major hubs, but neighborhood-level options are worth knowing too.
 
 ## The Empire Mall district
 
@@ -32,7 +32,7 @@ The city's largest concentrated retail area, drawing shoppers from across the br
 
 ## Downtown
 
-A genuinely distinct independent retail scene, benefiting from the same ongoing revitalization that's shaped the area's dining and coffee shop growth.
+A distinct independent retail scene, benefiting from the same ongoing revitalization that's shaped the area's dining and coffee shop growth.
 
 ## The growing southeast side
 

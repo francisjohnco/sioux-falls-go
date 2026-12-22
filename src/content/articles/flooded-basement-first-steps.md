@@ -28,7 +28,7 @@ A flooded basement feels urgent because it is urgent. Every hour standing water 
 
 This checklist walks you through the first several hours, from the moment you discover the water to the point where a professional crew takes over. For the full picture of what comes next, including professional drying and rebuilding, see the main guide: [Water Damage in Your Sioux Falls Home, What to Do](/guides/water-damage-guide-sioux-falls).
 
-## Step 1: Do Not Go In Until You Know It Is Safe
+## Step 1. Do Not Go In Until You Know It Is Safe
 
 This is not a small caution. It is the step that matters most.
 
@@ -38,7 +38,7 @@ Gas is a separate risk. If you smell anything like rotten eggs, leave the house 
 
 Once power is confirmed off and there is no gas smell, you can enter carefully. Wear rubber-soled boots if you have them. Watch for uneven or slippery flooring.
 
-## Step 2: Stop the Source of the Water
+## Step 2. Stop the Source of the Water
 
 Standing water you cannot stop will keep rising. Figure out where it is coming from before anything else.
 
@@ -53,7 +53,7 @@ If it is a plumbing source, shut off the main water valve immediately. In most S
 
 If it is sump pump failure, the pump may need to be replaced or temporarily supplemented with a submersible utility pump you can rent. If you are not sure what caused the flooding, [Sump Pump Failure, Prevention and Backup Options](/guides/sump-pump-failure-sioux-falls) explains what to look for and what backup systems can prevent a repeat.
 
-## Step 3: Document Everything Before You Touch It
+## Step 3. Document Everything Before You Touch It
 
 Insurance adjusters work from evidence. Your phone is your most important tool right now.
 
@@ -68,7 +68,7 @@ Do this before you move anything. Once you start clearing items or running a wet
 
 The South Dakota Division of Insurance advises homeowners to photograph all damage and keep a written log of every contact with their insurer, including dates, names, and what was said. Keep all of that in one place, whether it is a folder on your phone or a notes app.
 
-## Step 4: Protect What You Can Move Quickly
+## Step 4. Protect What You Can Move Quickly
 
 After documenting, move salvageable belongings out of the water.
 
@@ -83,7 +83,7 @@ Do not throw anything away yet. Your insurer may need to see damaged items in pe
 
 Temporary protective actions, like pulling a wet rug off the floor or placing wood blocks under furniture legs, are fine and expected. Keep any receipts for materials you buy.
 
-## Step 5: Call Your Insurance Company
+## Step 5. Call Your Insurance Company
 
 Call as soon as the scene is safe and documented. Do not wait until the next business day if it is a weekend.
 
@@ -94,9 +94,9 @@ A few things to know before you call:
 - Ask whether your policy covers water backup from a drain or sump, which is a separate endorsement many Sioux Falls homeowners carry but do not realize they have.
 - Insurers are required to respond to claim communications within 30 days under South Dakota rules.
 
-For a full breakdown of how to navigate the claim process, see [Water Damage Insurance Claims, What Homeowners Should Know](/guides/water-damage-insurance-claim).
+For a full breakdown of how to handle the claim process, see [Water Damage Insurance Claims, What Homeowners Should Know](/guides/water-damage-insurance-claim).
 
-## Step 6: Start Drying as Fast as Possible
+## Step 6. Start Drying as Fast as Possible
 
 Mold can begin to develop within 24 to 48 hours in the right conditions. A Sioux Falls basement in summer is exactly those conditions: warm, humid, and dark.
 

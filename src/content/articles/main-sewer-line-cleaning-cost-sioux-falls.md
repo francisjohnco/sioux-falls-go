@@ -49,7 +49,7 @@ Nationally, professional main sewer line cleaning typically runs somewhere in th
 
 Several local factors can move your number higher:
 
-**Tree roots.** Sioux Falls neighborhoods like McKennan Park and All Saints are full of mature elms and cottonwoods with aggressive root systems. Roots are one of the most common reasons a main line clogs here, and they take longer to clear than grease or debris. If the technician hits roots, expect the job to take more time and cost more. See [Tree Roots in Sioux Falls Sewer Lines](/guides/tree-roots-in-sioux-falls-sewer-lines) for a full breakdown of what that repair path looks like.
+**Tree roots.** the older central neighborhoods are full of mature elms and cottonwoods with aggressive root systems. Roots are one of the most common reasons a main line clogs here, and they take longer to clear than grease or debris. If the technician hits roots, expect the job to take more time and cost more. See [Tree Roots in Sioux Falls Sewer Lines](/guides/tree-roots-in-sioux-falls-sewer-lines) for a full breakdown of what that repair path looks like.
 
 **Expansive clay soil.** Much of Sioux Falls sits on clay-heavy ground that swells when wet and shrinks when dry. That movement stresses pipe joints over decades, creating low spots, cracks, and partial collapses. A partial collapse can't be fixed with a cable or a jet. It needs repair.
 
@@ -63,7 +63,7 @@ Several local factors can move your number higher:
 
 Many plumbers will offer a camera inspection alongside main line cleaning, or recommend one after the cable or jet runs through.
 
-This is not upselling. It is genuinely useful.
+This is not upselling. It is useful.
 
 A camera shows whether the clog cleared completely, whether roots have returned, whether pipe joints have shifted, and whether a spot repair is needed. Without a camera, the plumber is working blind and so are you.
 

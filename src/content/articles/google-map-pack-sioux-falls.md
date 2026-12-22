@@ -30,7 +30,7 @@ Sioux Falls is growing fast. Mayor Paul TenHaken reported in January 2026, as co
 
 ## How Google Decides Who Shows Up on Google Maps in Sioux Falls
 
-Google is transparent about this. According to Google Business Profile Help, local search results are based mainly on three factors: relevance, distance, and prominence.
+Google says this plainly. According to Google Business Profile Help, local search results are based mainly on three factors: relevance, distance, and prominence.
 
 **Relevance** is whether your business matches what someone searched for. A plumber who lists drain cleaning as a service is more relevant to "drain cleaning Sioux Falls" than a plumber who only lists their general category.
 
@@ -68,7 +68,7 @@ A common mistake is choosing a broad category when a more specific one exists. I
 
 Secondary categories give you additional relevance signals without taking anything away. A restaurant can list its primary category and add secondary ones for catering or specific cuisine types. A contractor can list their main trade and add secondary categories for related services they actually perform.
 
-Pick every category that honestly fits your business. Do not add categories for services you do not offer. Google can and does verify this through reviews and website content, and a mismatch can hurt you.
+Pick every category that fits your business. Do not add categories for services you do not offer. Google can and does verify this through reviews and website content, and a mismatch can hurt you.
 
 ## Reviews Are a Ranking Signal, Not Just a Trust Signal
 

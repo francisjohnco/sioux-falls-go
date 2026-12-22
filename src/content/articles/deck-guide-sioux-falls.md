@@ -72,7 +72,7 @@ Ask your contractor specifically how they will flash the ledger. The answer shou
 
 This is also one of the most important things to check on any existing deck. Read [The Ledger Board, Where Decks Fail](/guides/deck-ledger-flashing) for a full breakdown of what proper attachment looks like and how to spot hidden rot.
 
-## Wood or Composite: What Works in Sioux Falls
+## Wood or composite in Sioux Falls?
 
 Both wood and composite decking work in Sioux Falls. Neither is automatically the right choice for every home or every homeowner. The decision comes down to upkeep, appearance, budget, and how you use the deck.
 

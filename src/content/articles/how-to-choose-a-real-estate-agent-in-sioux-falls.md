@@ -28,7 +28,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Sioux Falls's real estate market has real neighborhood-level variation. Downtown, McKennan Park, and the fast-growing southeast side each have different pricing dynamics, which makes an agent's specific local experience genuinely relevant, not just a nice-to-have.
+Sioux Falls's real estate market has real neighborhood-level variation. Downtown, McKennan Park, and the fast-growing southeast side each have different pricing dynamics, which makes an agent's specific local experience relevant, not just a nice-to-have.
 
 ## What to check first
 
@@ -39,7 +39,7 @@ Sioux Falls's real estate market has real neighborhood-level variation. Downtown
 ## Questions worth asking
 
 1. **"How many homes have you sold or helped buy in this specific neighborhood recently?"** Specific, recent local experience beats general metro-wide experience.
-2. **"What's your marketing plan if I'm selling?"** Photography quality and listing promotion genuinely affect time on market and final price.
+2. **"What's your marketing plan if I'm selling?"** Photography quality and listing promotion affect time on market and final price.
 3. **"How do you communicate during the process, text, call, email, and how quickly should I expect a response?"** Mismatched expectations here cause real frustration later.
 4. **"Can you walk me through your commission structure and what's included?"**
 

@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Small bathrooms are the rule in many Sioux Falls homes, especially the bungalows and older two-stories in neighborhoods like McKennan Park and All Saints. The challenge is not just finding a vanity that fits, but choosing one that holds up to daily steam, hard water, and a family's worth of stuff, without making the room feel like a closet.
+Small bathrooms are the rule in many Sioux Falls homes, especially the bungalows and older two-stories in the older central neighborhoods. The challenge is not just finding a vanity that fits, but choosing one that holds up to daily steam, hard water, and a family's worth of stuff, without making the room feel like a closet.
 
 If you are still early in planning, start with [Remodeling a Bathroom in Sioux Falls, the Homeowner's Guide](/guides/bathroom-remodel-guide-sioux-falls) before you shop for anything. This article focuses on the specific decisions around the vanity, storage, and mirror lighting that most homeowners underestimate until they are standing in the showroom.
 

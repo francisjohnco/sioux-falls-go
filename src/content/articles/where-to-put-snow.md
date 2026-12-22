@@ -44,7 +44,7 @@ One of the most common complaints from Sioux Falls homeowners is that snow piles
 
 When deciding where to pile snow along a driveway apron or near a corner, stand where a driver backing out would sit and check whether the pile blocks your view of the sidewalk and street in both directions. If it does, the pile needs to move further into the yard.
 
-Corner lots require extra care. Sioux Falls has many older neighborhoods like McKennan Park and All Saints where corner lot setbacks are tight. A large pile at the corner of your property can block sightlines for other drivers and pedestrians crossing the street.
+Corner lots require extra care. Sioux Falls has many the neighborhoods south of downtown where corner lot setbacks are tight. A large pile at the corner of your property can block sightlines for other drivers and pedestrians crossing the street.
 
 A good working rule: keep piles at least 10 feet back from the driveway opening, and further from intersections if your lot sits on a corner. Err on the side of more distance, not less.
 

@@ -42,4 +42,4 @@ The city's immigrant-owned restaurants, Indian, and other regional cuisines, rep
 
 ## Building your own list
 
-The most useful approach for a new or longtime resident alike is trying a genuinely new-to-you restaurant every month or two, rather than defaulting to the same rotation. Sioux Falls's dining scene has real enough depth to reward that kind of exploration.
+The most useful approach for a new or longtime resident alike is trying a new-to-you restaurant every month or two, rather than defaulting to the same rotation. Sioux Falls's dining scene has real enough depth to reward that kind of exploration.

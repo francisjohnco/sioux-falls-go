@@ -28,7 +28,7 @@ Your Google Business Profile is often the first thing a potential customer sees 
 
 Google says local results are based mainly on relevance, distance, and prominence, and that businesses with complete and accurate information are more likely to show up. That means every blank field on your profile is a small signal telling Google you are less relevant than a competitor who filled it in. This checklist walks through every section, in order, so you can complete a full Google Business Profile optimization in one focused session and then keep it working with a simple monthly habit.
 
-## Start Here: Claim, Verify, and Own Your Profile
+## Start by claiming and verifying your profile
 
 Before anything else, confirm that you are the verified owner of your profile, not just a manager added by someone else.
 
@@ -36,7 +36,7 @@ Go to business.google.com and check the status. If the profile shows "Pending ve
 
 If you have never set up a profile and discover one already exists (Google sometimes auto-generates them), claim it rather than creating a duplicate. Two profiles for the same location confuse both Google and customers.
 
-Once verified, check who has access. Remove old employees or contractors who no longer work with you, and make sure at least two trusted people have owner or manager access so you are never locked out.
+Once verified, check who has access. Remove old employees or contractors who no longer work with you, and make sure at least two people you trust have owner or manager access so you are never locked out.
 
 ## Category, Services, and Business Description
 
@@ -44,7 +44,7 @@ Your primary category is the single most important field on your profile. It tel
 
 Choose the most specific category that accurately describes your main service. If you are a family dentist in the All Saints neighborhood, "Dentist" is better than "Health and Wellness." If Google offers "Family Practice Physician" and you are a family doctor, do not settle for the generic "Doctor."
 
-Add secondary categories for every other service you genuinely offer, but do not pad the list. Irrelevant categories can confuse Google's relevance signals.
+Add secondary categories for every other service you offer, but do not pad the list. Irrelevant categories can confuse Google's relevance signals.
 
 Under the Services section, list each individual service with a name and a short description. This is where Google Business Profile optimization earns its keep: a plumber who lists "water heater installation," "drain cleaning," and "sump pump repair" as separate services will match more searches than one who only writes "plumbing."
 
@@ -76,7 +76,7 @@ Add new photos regularly. A profile with 40 photos, the most recent from three y
 
 Attributes are the small checkboxes that describe your business: "wheelchair accessible," "free Wi-Fi," "women-owned," "outdoor seating," "accepts credit cards." These show up directly in search results and can be the detail that makes a customer choose you. Go through every attribute Google offers for your category and answer each one accurately.
 
-## Reviews: Requesting, Responding, and What Google Counts
+## Asking for reviews, answering them, and what Google counts
 
 Google says that more reviews and positive ratings can help local ranking, and that replying to reviews shows customers you value their feedback. Both of those things are true whether you have 12 reviews or 120.
 

@@ -28,7 +28,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Certain appliances face genuinely more strain during a Sioux Falls winter, which is worth understanding both to prevent breakdowns and to make sense of ones that happen.
+Certain appliances face more strain during a Sioux Falls winter, which is worth understanding both to prevent breakdowns and to make sense of ones that happen.
 
 ## Water heaters work harder in winter
 

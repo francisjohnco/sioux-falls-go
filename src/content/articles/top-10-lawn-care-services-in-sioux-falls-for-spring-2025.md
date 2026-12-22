@@ -24,7 +24,7 @@ heroImageCredit:
 
 Looking to refresh your lawn this spring? We’ve curated a list of **Sioux Falls’ top local lawn care providers** businesses that consistently deliver quality service and have earned the community’s trust. This isn’t about who paid for the top spot; it’s about who truly stands out.
 
-## The Top 10 Lawn Care Providers in Sioux Falls:
+## The top 10 lawn care providers in Sioux Falls
 
 ### 1\. Eagle Lawn & Landscape, 57104
 

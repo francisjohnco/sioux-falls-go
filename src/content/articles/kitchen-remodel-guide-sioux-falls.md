@@ -74,7 +74,7 @@ A peninsula or island can add prep space and seating, but it also narrows aisles
 
 For a detailed look at work zones, aisle flow, and storage decisions, see [kitchen layouts that work day to day](/guides/kitchen-layout-basics).
 
-## Cabinets: Refinish, Reface, or Replace?
+## Should you refinish, reface or replace cabinets?
 
 Cabinets are usually the biggest line on a kitchen remodel budget, and they do not always need to be replaced completely.
 
@@ -117,7 +117,7 @@ Recessed lights and new fixture circuits require an electrical permit in Sioux F
 
 Ventilation is just as important and often worse planned. A range hood that vents outside removes grease, moisture, and cooking odors. One that recirculates does not. The duct route matters, and in some kitchens it requires a permit. For the details, read [range hoods and kitchen ventilation](/guides/kitchen-ventilation), and for the full lighting picture, see [kitchen lighting that actually helps](/guides/kitchen-lighting).
 
-## Permits: What Sioux Falls Actually Requires
+## Permits Sioux Falls actually requires
 
 This is the part homeowners most often get wrong, and it can cause real problems at resale or during an insurance claim.
 

@@ -9,7 +9,7 @@ embeddedFaqs:
   - question: "How cold does it actually need to get before pipes are at risk?"
     answer: "Risk rises fast once temperatures stay below the mid-20s for multiple days in a row, especially overnight. It's sustained cold, not a single cold hour, that actually freezes a pipe."
   - question: "Is leaving a faucet dripping enough to prevent a freeze?"
-    answer: "It helps on faucets connected to exposed or exterior-wall piping, since moving water resists freezing better than standing water, but it's a supplement to insulation, not a replacement for it on a genuinely vulnerable line."
+    answer: "It helps on faucets connected to exposed or exterior-wall piping, since moving water resists freezing better than standing water, but it's a supplement to insulation, not a replacement for it on a vulnerable line."
   - question: "What's the very first thing I should do if a pipe has already burst?"
     answer: "Shut off the main water supply immediately, before you do anything else, including before you call a plumber. Stopping the water is what limits the damage; everything else can wait a few minutes."
 evergreen: true
@@ -29,7 +29,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Sioux Falls winters aren't just cold. They're the kind of cold that turns a minor plumbing oversight into a genuine emergency overnight. The National Weather Service's Sioux Falls office regularly logs January lows in the mid-teens, and a hard freeze that lasts multiple days is what actually causes pipes to fail, not a single cold night.
+Sioux Falls winters aren't just cold. They're the kind of cold that turns a minor plumbing oversight into a real emergency overnight. The National Weather Service's Sioux Falls office regularly logs January lows in the mid-teens, and a hard freeze that lasts multiple days is what actually causes pipes to fail, not a single cold night.
 
 ## Why the frost line matters more here than you'd think
 
@@ -45,6 +45,6 @@ The City of Sioux Falls requires water lines to be buried at least 42 inches dee
 
 Turn off the main water supply first, then apply gentle heat (a hair dryer or a space heater at a safe distance, never an open flame) to the suspected frozen section, working from the faucet end toward the blockage. If you can't find the frozen section or the pipe has already split, that's the point to call a plumber rather than keep troubleshooting. A burst pipe with the water still on can do thousands of dollars in damage in the time it takes to figure that out yourself.
 
-## The other side of winter: spring thaw
+## The other side of winter is the spring thaw
 
 The same freeze-thaw cycle that threatens pipes in January can also stress older sewer lines and foundations as the ground shifts through repeated freezing and thawing. Expansive clay soil around Sioux Falls swells when wet and contracts when dry, and a sewer line that was fine in November can develop a new problem by March. If you notice slow drains or unusual sounds from your plumbing right around thaw season, it's worth having it looked at before it becomes a bigger job.

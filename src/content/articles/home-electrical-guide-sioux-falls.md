@@ -54,7 +54,7 @@ For a detailed breakdown of what each symptom likely means and how urgently to a
 
 Homeowners ask this more than almost anything else.
 
-The honest answer is that the line is narrower than most people expect.
+The real answer is that the line is narrower than most people expect.
 
 **Generally safe for a handy homeowner:**
 
@@ -90,7 +90,7 @@ For the full walkthrough of what Sioux Falls requires, when a homeowner can pull
 
 ## Panel Upgrades, Heat Pumps, and Adding Capacity
 
-Older Sioux Falls homes, especially in neighborhoods like McKennan Park or All Saints, often have 100-amp panels that made sense when they were built but strain under modern loads.
+Older Sioux Falls homes often have 100-amp panels that made sense when they were built but strain under modern loads.
 
 A panel that is already near capacity will not support a heat pump, an EV charger, or even a large window air conditioner without tripping breakers or running unsafe.
 

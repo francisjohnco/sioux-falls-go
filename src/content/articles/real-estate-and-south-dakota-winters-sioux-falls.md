@@ -32,13 +32,13 @@ The Sioux Falls real estate market doesn't stop in winter, but it does shift in 
 
 ## Selling in winter
 
-Winter typically brings a smaller pool of active buyers than spring, but also less competition from other sellers. Serious buyers shopping in January or February are often more motivated, having decided they need to move regardless of season. Homes that show well despite the weather can do genuinely well in this window.
+Winter typically brings a smaller pool of active buyers than spring, but also less competition from other sellers. Serious buyers shopping in January or February are often more motivated, having decided they need to move regardless of season. Homes that show well despite the weather can do well in this window.
 
 ## Winter showing preparation that actually matters
 
 - **Clear walkways and driveways of snow and ice** before every showing. Both for safety and first impression.
 - **Maximize interior lighting**, since shorter winter daylight hours mean natural light is scarcer during typical showing times.
-- **Keep the home genuinely warm.** A cold house reads as neglected, even if the actual issue is just someone forgetting to adjust the thermostat before a showing.
+- **Keep the home warm.** A cold house reads as neglected, even if the actual issue is just someone forgetting to adjust the thermostat before a showing.
 
 ## Buying in winter
 

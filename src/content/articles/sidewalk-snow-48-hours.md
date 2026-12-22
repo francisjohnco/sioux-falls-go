@@ -76,7 +76,7 @@ A few situations that trip up Sioux Falls homeowners every year:
 
 - A storm ends late Friday night and 48 hours lands on Sunday evening, when it's easy to lose track
 - A second storm drops more snow at hour 40, resetting parts of the walkway you already cleared
-- An older homeowner or someone with a health condition genuinely cannot shovel safely
+- An older homeowner or someone with a health condition cannot shovel safely
 
 For older homeowners or anyone who physically cannot shovel, this rule isn't just inconvenient, it's a real worry. If that describes you or someone on your block, the article on [helping neighbors who cannot shovel](/guides/helping-neighbors-snow) has practical options including community snow angel programs.
 
@@ -84,7 +84,7 @@ If you hire a snow removal service, confirm in writing that sidewalks are includ
 
 ## Corner Lots, Curb Ramps, and a Few Things Worth Double-Checking
 
-Corner lots in older Sioux Falls neighborhoods like McKennan Park or All Saints can have long stretches of sidewalk along two street frontages, plus one or more curb ramps at the intersection. That's a significant amount of area, and all of it falls under Ordinance 96.100.
+Corner lots in older neighborhoods near downtown can have long stretches of sidewalk along two street frontages, plus one or more curb ramps at the intersection. That's a significant amount of area, and all of it falls under Ordinance 96.100.
 
 Before the first big storm, walk the perimeter of your property and identify:
 
@@ -92,7 +92,7 @@ Before the first big storm, walk the perimeter of your property and identify:
 - The location of every curb ramp your lot includes
 - Any spots where ice tends to build up, low spots, areas in shade, downspout drainage paths
 
-Curb ramps are especially important because they affect wheelchair and stroller access. Leaving them packed or icy is both an ordinance issue and a genuine hazard for your neighbors.
+Curb ramps are especially important because they affect wheelchair and stroller access. Leaving them packed or icy is both an ordinance issue and a real hazard for your neighbors.
 
 If you are shoveling by hand and want to protect your back during heavy clearing, the guide on [shoveling without hurting yourself](/guides/shoveling-safely) covers warm-up, lifting technique, and when to stop.
 

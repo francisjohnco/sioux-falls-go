@@ -42,7 +42,7 @@ Different sounds point to different parts. Learning to tell them apart saves you
 
 **Slapping or flapping** at the bottom of the door, especially in wind, usually means the bottom seal is worn. This is more of a draft and weather issue than a mechanical one, but it matters a lot here given Sioux Falls prairie winds and blowing snow.
 
-## Rollers and Hinges: The Most Common Source of a Squeaky Garage Door
+## Rollers and hinges cause most squeaky garage doors
 
 Rollers are the small wheels that run along the track on each side of the door. Most residential doors come with nylon or steel rollers. Steel rollers are louder by nature. Nylon rollers are quieter and do not need lubrication as often, but they still wear out.
 
@@ -52,7 +52,7 @@ Hinges connect the door sections together and flex every time the door opens or 
 
 Apply lubricant to the roller stems and the hinge pivot points, not the track itself. The track should stay clean. Wipe off any excess so it does not drip onto the floor or the bottom seal.
 
-## Chain Drive vs. Belt Drive: When the Opener Is the Problem
+## Chain drive or belt drive when the opener is the problem
 
 If the noise is coming from above the door rather than from the door itself, the opener is probably the source. Chain drive openers are very common in Sioux Falls homes and are known for being loud. The chain slaps against the rail as it moves, which produces that familiar rattling clatter. This is normal for a chain drive, but it should not be a grinding or metal-on-metal sound.
 
@@ -62,7 +62,7 @@ If you want a quieter opener, belt drive openers use a rubber belt instead of a 
 
 Lubricating the chain or screw drive (if you have a screw drive opener) with a product approved for openers can reduce noise. Avoid grease on belts. If the opener is making a grinding or straining sound, that is a motor or gear issue, not a lubrication problem, and it needs a technician.
 
-## Springs and Hardware: When Noise Is a Warning Sign
+## When spring and hardware noise is a warning sign
 
 Springs are under enormous tension and do most of the heavy lifting every time the door moves. A well-balanced door should feel nearly weightless when lifted by hand because the springs are carrying the load.
 

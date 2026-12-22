@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Winter in Sioux Falls is not gentle on outdoor structures. Freeze-thaw cycles, heavy snow loads, and months of moisture sitting on wood or composite surfaces can quietly do real damage to a deck before you notice anything obvious in spring.
+Freeze-thaw cycles, heavy snow loads, and months of moisture sitting on wood or composite surfaces can quietly do real damage to a deck before you notice anything obvious in spring.
 
 This guide focuses entirely on winter care, one season at a time. For the full picture of planning, building, and permitting, start with [Building a Deck in Sioux Falls, the Homeowner's Guide](/guides/deck-guide-sioux-falls).
 
@@ -45,7 +45,7 @@ A few things to keep in mind:
 - Clear around posts and stair stringers too, not just the main deck field
 - If snow is drifting against the house wall where the ledger is, clear that area first
 
-## Ice Melt on a Deck: What Actually Works
+## What ice melt actually works on a deck
 
 Ice melt is where a lot of homeowners accidentally damage their decks. The wrong product can bleach composite boards, corrode fasteners, or strip a wood stain faster than a full season of sun.
 

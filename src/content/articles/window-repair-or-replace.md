@@ -83,7 +83,7 @@ Small surface rot (less than a quarter of the frame, dry to the probe, not reach
 
 Rot that has reached the sill pan, the rough sill underneath, or the structural framing around the opening is a different situation. At that point you are looking at a full-frame replacement and likely some carpentry on the wall framing itself. That is structural work, and according to the City of Sioux Falls Building Permit FAQs, structural changes require a building permit and a licensed Residential Building Contractor, not just a window and door license. You can verify current license types at siouxfalls.gov/licensed-contractors.
 
-Sioux Falls homes with wood windows that date to the 1950s and 1960s, particularly in older neighborhoods like McKennan Park and All Saints, often have multiple layers of paint and long deferred maintenance. Getting a contractor to probe the frame with a sharp tool at the corners and sill before you decide anything is worth the time.
+Sioux Falls homes with wood windows that date to the 1950s and 1960s, particularly in the neighborhoods south of downtown, often have multiple layers of paint and long deferred maintenance. Getting a contractor to probe the frame with a sharp tool at the corners and sill before you decide anything is worth the time.
 
 ## When Replacement Is Simply the Better Money
 

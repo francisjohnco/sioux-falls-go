@@ -43,4 +43,4 @@ Signs like extensive dead branches, visible trunk damage, fungal growth at the b
 
 ## Is tree removal ever a DIY job?
 
-For anything beyond small branches you can safely reach from the ground, professional removal is strongly recommended. Large tree work carries genuine safety risk, especially near structures or power lines.
+For anything beyond small branches you can safely reach from the ground, professional removal is strongly recommended. Large tree work carries real safety risk, especially near structures or power lines.

@@ -26,7 +26,7 @@ heroImageCredit:
 
 A broken overhead door at a commercial property is not the same problem as a stuck residential garage door. When a loading dock goes down, shipments stop. When a shop door fails in a Sioux Falls February, the whole building loses heat fast. This article covers what commercial operators need to know about door and operator types, service contracts, parts that wear out first, and how to plan around winter so a failure does not catch you off guard. For the broader picture on how doors work and what repairs typically involve, see [Garage Door Repair in Sioux Falls, the Complete Guide](/guides/garage-door-repair-sioux-falls).
 
-## Commercial Overhead Doors in Sioux Falls: What You Are Actually Working With
+## What you are working with on a commercial overhead door
 
 Not all commercial overhead doors are the same, and the type you have determines what breaks, how fast, and what a repair costs.
 
@@ -59,7 +59,7 @@ A few things matter most on dock doors:
 
 If your dock door has a truck restraint or dock leveler, those are separate systems but they affect door function. A leveler that does not seat properly puts mechanical stress on the door every time a forklift crosses the threshold.
 
-## Preventive Maintenance Contracts: What to Ask and What to Expect
+## What to ask about a preventive maintenance contract
 
 A preventive maintenance contract (sometimes called a PM agreement or service contract) is the standard way commercial properties avoid unplanned downtime. The basic idea is that a commercial door company comes out on a scheduled basis to inspect, adjust, and lubricate the system before something fails.
 

@@ -22,7 +22,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-That sickening crack followed by a thunderous crash is something no Sioux Falls homeowner ever wants to hear. When a tree falls on your house in Sioux Falls, the next few hours matter immensely. Whether it happened during one of our notorious summer thunderstorms rolling across the prairie, an ice-laden February morning when branches finally gave way, or a derecho that swept through Minnehaha County, knowing exactly what to do can protect your family, minimize property damage, and help you navigate insurance claims successfully. This emergency guide walks you through every critical step.
+That sickening crack followed by a thunderous crash is something no Sioux Falls homeowner ever wants to hear. When a tree falls on your house in Sioux Falls, the next few hours matter immensely. Whether it happened during one of our notorious summer thunderstorms rolling across the prairie, an ice-laden February morning when branches finally gave way, or a derecho that swept through Minnehaha County, knowing exactly what to do can protect your family, minimize property damage, and help you work through insurance claims successfully. This emergency guide walks you through every critical step.
 
 ## Immediate Safety Steps When a Tree Falls on Your House
 
@@ -88,7 +88,7 @@ When searching for [tree services in Sioux Falls](/local-tree-services), priorit
 
 **Insurance and licensing:** This is not the time to cut corners. Verify current liability insurance (minimum $1 million) and workers' compensation coverage. South Dakota doesn't require tree service licensing, which makes your verification even more important. Our guide on [how to choose a tree service company in Sioux Falls](/local-tree-services) covers this in detail.
 
-**Written estimates:** Even in emergencies, reputable companies provide written estimates before starting work. Emergency rates are legitimately higher than standard removal, often 50 to 100 percent more, but you should still know the number before authorizing work.
+**Written estimates:** Even in emergencies, good companies provide written estimates before starting work. Emergency rates are legitimately higher than standard removal, often 50 to 100 percent more, but you should still know the number before authorizing work.
 
 Understanding [tree removal costs in Sioux Falls](/local-tree-services) helps you recognize reasonable emergency pricing versus price gouging that unfortunately happens after major storms.
 

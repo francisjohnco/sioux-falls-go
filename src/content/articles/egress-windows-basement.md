@@ -90,4 +90,4 @@ Keep copies of the permit and the final inspection sign-off. Staple them to the 
 
 If you are in Minnehaha County outside city limits, contact Minnehaha County Planning and Zoning directly to confirm their inspection process, since it runs separately from the city.
 
-A well-done egress window project adds a legal bedroom, adds real resale value, and gives whoever sleeps down there a genuine way out. Done without permits or by a contractor without the right license, it does the opposite.
+A well-done egress window project adds a legal bedroom, adds real resale value, and gives whoever sleeps down there a real way out. Done without permits or by a contractor without the right license, it does the opposite.

@@ -60,7 +60,7 @@ The answer you want sounds like this: the contractor stops, tells you what they 
 
 If the answer is vague, or if the contractor says they will "just handle it and sort it out at the end," that is a warning sign. Get the change-order process in writing before the job starts, not after.
 
-## Holiday and After-Hours Pricing: Get It in Writing Too
+## Get holiday and after-hours pricing in writing too
 
 Emergency electrical work, like a panel that trips on a Saturday night or a storm that takes down your service mast, almost always comes with premium pricing. That is standard in the trades. The problem is when a homeowner finds out about the premium rate on the invoice rather than the quote.
 

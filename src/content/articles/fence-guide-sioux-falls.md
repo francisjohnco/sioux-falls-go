@@ -58,7 +58,7 @@ Covenants can require you to get written HOA approval before breaking ground. Bu
 
 Your covenants are usually recorded with Minnehaha or Lincoln County. If you are not sure whether your neighborhood has them, check your closing documents, ask your HOA management company, or search the county recorder's records online.
 
-Homeowners in neighborhoods like All Saints or the older blocks near McKennan Park often find covenants that require specific materials or styles that fit the neighborhood's character. Newer developments on the south or west edges of the city may have detailed HOA design standards as a condition of the original plat.
+Homeowners in the older neighborhoods near downtown often find covenants that require specific materials or styles that fit the neighborhood's character. Newer developments on the south or west edges of the city may have detailed HOA design standards as a condition of the original plat.
 
 For the approval process and what to do if you bought a home and are not sure what covenants exist, see [Fences, Covenants and HOA Approval](/guides/fence-and-hoa).
 

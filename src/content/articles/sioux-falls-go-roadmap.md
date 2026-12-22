@@ -48,6 +48,6 @@ We're building something unique. Get in on [the action](/for-local-businesses) a
 ## Phase 4, Future-Oriented Expansion
 
   * Add job board/gigs from featured businesses
-  *  Integrate a local deals feed (email exclusive)
+  * Integrate a local deals feed (email exclusive)
   * Launch a mobile or progressive web app
   * City ambassador program for outreach

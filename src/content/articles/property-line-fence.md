@@ -32,7 +32,7 @@ The most common assumption is that the fence everyone has always used marks the 
 
 Old fences drift. They get replaced and rebuilt slightly off. Lots get subdivided. Driveways and landscaping create visual cues that feel like boundaries but were never surveyed.
 
-In established neighborhoods like McKennan Park or All Saints, some lots date back decades and the original corner pins may be buried, rusted, or long gone. If you build on where you think the line is, and it turns out to be wrong, you may have to move or remove the fence at your own expense.
+In the neighborhoods south of downtown, some lots date back decades and the original corner pins may be buried, rusted, or long gone. If you build on where you think the line is, and it turns out to be wrong, you may have to move or remove the fence at your own expense.
 
 ## Finding Your Property Pins
 
@@ -81,7 +81,7 @@ Your property line is not automatically where your fence goes. City of Sioux Fal
 
 The City of Sioux Falls requires a permit for any new, moved, replaced, or repaired fence, with a $20 fee and a required final inspection (the Zoning Office number is 605-367-8254). Permits expire six months after issue, though extensions are available. See [Fence Permits in Sioux Falls, What to Know](/guides/fence-permit-sioux-falls) for the full permit process.
 
-Many Sioux Falls neighborhoods have HOA or covenant rules that go beyond City minimums on height, material, or placement. Those rules can require a fence to sit inside your property line by a set distance. Check your covenants before you plan the fence location, not after. The article [Fences, Covenants and HOA Approval](/guides/fence-and-hoa) covers exactly how to find and navigate those rules.
+Many Sioux Falls neighborhoods have HOA or covenant rules that go beyond City minimums on height, material, or placement. Those rules can require a fence to sit inside your property line by a set distance. Check your covenants before you plan the fence location, not after. The article [Fences, Covenants and HOA Approval](/guides/fence-and-hoa) covers exactly how to find and follow those rules.
 
 Utility easements are another common issue. Even if the survey confirms where your line is, a utility easement along that line may restrict what you can build there or require the fence to be removable. Your plat map will show recorded easements.
 

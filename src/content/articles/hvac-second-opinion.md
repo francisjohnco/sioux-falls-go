@@ -7,7 +7,7 @@ clusterRole: "support"
 relatedNeighborhoods: []
 relatedArticles: []
 relatedBusinesses: []
-embeddedFaqs: [{"question":"How much does an HVAC second opinion cost in Sioux Falls?","answer":"Most companies charge a diagnostic or trip fee to send a technician, which can range from roughly $75 to $150 or more depending on the company and the time of year. Get written quotes and ask upfront whether the diagnostic fee applies toward the repair if you approve the work with that company."},{"question":"Can I ask for a part number before approving a furnace repair?","answer":"Yes, and you should. A reputable technician can tell you the part name and model number. That information lets you understand what category of part is involved and allows a second company to quote the same repair accurately."},{"question":"Does a Sioux Falls HVAC company need a permit to replace a furnace part?","answer":"According to the City of Sioux Falls Building Permit FAQs, mechanical work requires a mechanical permit separate from a general building permit, and the contractor must hold a city mechanical license. For a full replacement this matters clearly, and for major component work it is worth asking your contractor whether a permit is required."},{"question":"What if two technicians diagnose the problem differently?","answer":"Different diagnoses mean you have two different repair recommendations, not two prices for the same fix. Ask each technician to explain their reasoning in plain terms, what they observed, and what they ruled out. If you are still unsure, a third opinion or a second look at the diagnostic findings is reasonable on a large repair."},{"question":"Is it rude to tell a company I am getting a second opinion?","answer":"No. A reputable company will not pressure you or withdraw their quote if you say you want to compare. If a company responds to that request with urgency tactics or tells you the offer expires immediately, that reaction is itself useful information about how they do business."}]
+embeddedFaqs: [{"question":"How much does an HVAC second opinion cost in Sioux Falls?","answer":"Most companies charge a diagnostic or trip fee to send a technician, which can range from roughly $75 to $150 or more depending on the company and the time of year. Get written quotes and ask upfront whether the diagnostic fee applies toward the repair if you approve the work with that company."},{"question":"Can I ask for a part number before approving a furnace repair?","answer":"Yes, and you should. A reputable technician can tell you the part name and model number. That information lets you understand what category of part is involved and allows a second company to quote the same repair accurately."},{"question":"Does a Sioux Falls HVAC company need a permit to replace a furnace part?","answer":"According to the City of Sioux Falls Building Permit FAQs, mechanical work requires a mechanical permit separate from a general building permit, and the contractor must hold a city mechanical license. For a full replacement this matters clearly, and for major component work it is worth asking your contractor whether a permit is required."},{"question":"What if two technicians diagnose the problem differently?","answer":"Different diagnoses mean you have two different repair recommendations, not two prices for the same fix. Ask each technician to explain their reasoning in plain terms, what they observed, and what they ruled out. If you are still unsure, a third opinion or a second look at the diagnostic findings is reasonable on a large repair."},{"question":"Is it rude to tell a company I am getting a second opinion?","answer":"No. A good company will not pressure you or withdraw their quote if you say you want to compare. If a company responds to that request with urgency tactics or tells you the offer expires immediately, that reaction is itself useful information about how they do business."}]
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Getting two very different quotes for the same furnace repair is not unusual in Sioux Falls, and it is not always about one company being dishonest. Parts are priced differently, labor rates vary, and one technician may have diagnosed a different root cause than another. Before you spend several hundred dollars or more on a repair, it is worth knowing when a second opinion is worth the time and how to compare quotes honestly. For a full picture of heating and cooling decisions in this climate, start with [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls).
+Getting two very different quotes for the same furnace repair is not unusual in Sioux Falls, and it is not always about one company being dishonest. Parts are priced differently, labor rates vary, and one technician may have diagnosed a different root cause than another. Before you spend several hundred dollars or more on a repair, it is worth knowing when a second opinion is worth the time and how to compare quotes. For a full picture of heating and cooling decisions in this climate, start with [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls).
 
 ## Signs Your HVAC Repair Quote Deserves a Second Look
 
@@ -40,7 +40,7 @@ Watch for these situations:
 
 None of these things mean the company is wrong. They mean the stakes are high enough to verify before you commit.
 
-A repair quote that feels too high is worth questioning even if you have used the same company for years. Pricing changes, technicians change, and an honest company will not be offended by a request for a written breakdown.
+A repair quote that feels too high is worth questioning even if you have used the same company for years. Pricing changes, technicians change, and a good company will not be offended by a request for a written breakdown.
 
 ## What to Ask For in Writing Before You Approve Anything
 
@@ -54,7 +54,7 @@ Ask for these items in writing:
 - Whether the quoted price is a flat rate or an estimate that could change
 - The warranty on both the part and the labor
 
-If a company cannot or will not provide a part number, that makes honest comparison almost impossible. A part number lets you look up the part yourself and understand what category of cost you are dealing with.
+If a company cannot or will not provide a part number, that makes fair comparison almost impossible. A part number lets you look up the part yourself and understand what category of cost you are dealing with.
 
 The diagnostic fee question matters too. Some companies charge a trip fee that is credited toward the repair if you approve it with them. If you go get a second opinion elsewhere, you may pay two diagnostic fees. That is a real cost, but on a large repair it is usually worth it.
 
@@ -84,7 +84,7 @@ The calculus changes when any of these apply:
 - The quote involves work you cannot easily verify was done (duct repairs, internal components)
 - You are told the system is unsafe and must be shut down immediately
 
-That last point deserves its own note. A cracked heat exchanger is a real safety concern, and a reputable company may shut a system down. But it is also one of the most commonly misdiagnosed or over-diagnosed conditions in the industry. If you are told your heat exchanger is cracked and the furnace must be replaced, a second opinion is worth getting before you spend thousands of dollars. If you are in that situation, the article [Repair or Replace Your Furnace? A Sioux Falls Guide](/guides/furnace-repair-or-replace-sioux-falls) walks through how to think about that decision.
+That last point deserves its own note. A cracked heat exchanger is a real safety concern, and a good company may shut a system down. But it is also one of the most commonly misdiagnosed or over-diagnosed conditions in the industry. If you are told your heat exchanger is cracked and the furnace must be replaced, a second opinion is worth getting before you spend thousands of dollars. If you are in that situation, the article [Repair or Replace Your Furnace? A Sioux Falls Guide](/guides/furnace-repair-or-replace-sioux-falls) walks through how to think about that decision.
 
 ## What a Second Opinion Cannot Fix
 

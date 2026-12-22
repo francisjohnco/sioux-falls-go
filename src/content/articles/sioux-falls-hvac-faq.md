@@ -83,7 +83,7 @@ If the furnace has a blinking light on the front panel, count the flashes. The p
 
 **Is it worth repairing my furnace or should I replace it?**
 
-The honest answer depends on the age of the furnace, what the repair costs, and what has already been spent on it. A furnace over 15 to 18 years old with a major repair quote deserves a hard look.
+The straight answer depends on the age of the furnace, what the repair costs, and what has already been spent on it. A furnace over 15 to 18 years old with a major repair quote deserves a hard look.
 
 A rough rule some technicians use: if the repair costs more than half the price of a new furnace and the unit is over 15 years old, replacement often makes more sense. But run the numbers for your specific situation.
 
@@ -156,7 +156,7 @@ Ask any contractor doing a heat pump estimate to assess your panel capacity in w
 
 ## Getting Work Done
 
-**How do I compare HVAC quotes honestly?**
+**How do I compare HVAC quotes?**
 
 Get at least two or three written quotes for any major job. Make sure each quote includes:
 

@@ -28,7 +28,7 @@ Buying a snow blower is one of those decisions that feels simple until you're st
 
 The good news is that a well-matched snow blower handles the work faster than a shovel with far less physical strain, and it gives you control over timing that a hired service cannot always guarantee.
 
-## Single-Stage or Two-Stage: The Most Important Choice
+## Single-stage or two-stage, the most important choice
 
 This is the question that shapes everything else, so it deserves a real answer rather than a quick bullet point.
 
@@ -38,7 +38,7 @@ A two-stage machine separates the jobs. The auger breaks up and gathers snow, th
 
 For most Sioux Falls homeowners with a standard attached-garage home and a concrete driveway, a two-stage machine is worth the extra size. The city gets wet, heavy storms that can sit and refreeze, and a single-stage machine struggles with that kind of snow.
 
-## Driveway Length and Width: Size the Machine to the Job
+## Size the machine to your driveway
 
 Snow blower manufacturers list clearing widths, and that number matters more than most buyers realize.
 
@@ -49,7 +49,7 @@ Think about these factors when matching machine size to your driveway:
 - **Length:** A short single-car driveway is very different from a long two-car driveway that runs back to a detached garage.
 - **Width:** Measure the actual paved surface, not just the garage opening.
 - **Obstacles:** Curves, pillars, and tight turns near the garage door can make a very wide machine awkward.
-- **Grade:** A sloped driveway in an older neighborhood like McKennan Park or All Saints can make a non-self-propelled machine exhausting.
+- **Grade:** A sloped driveway in an the older central neighborhoods can make a non-self-propelled machine exhausting.
 
 A machine that is too small means more time outside and more physical effort. A machine that is too large becomes hard to store and maneuver.
 

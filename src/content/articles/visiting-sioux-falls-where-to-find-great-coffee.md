@@ -17,7 +17,7 @@ embeddedFaqs:
   - question: "Is it easy to find good coffee near Falls Park?"
     answer: "Downtown Sioux Falls, within easy walking or short driving distance of Falls Park, holds a real concentration of independent coffee shops, making it convenient to combine a coffee stop with sightseeing."
   - question: "Are Sioux Falls coffee shops tourist-friendly, or more locals-only?"
-    answer: "Most are genuinely welcoming to visitors. Sioux Falls's coffee culture doesn't have the kind of exclusive, locals-only feel some larger cities' scenes can have."
+    answer: "Most are welcoming to visitors. Sioux Falls's coffee culture doesn't have the kind of exclusive, locals-only feel some larger cities' scenes can have."
   - question: "Should I skip chain coffee shops while visiting?"
     answer: "That's a personal call, but if you're looking for something that feels distinctly Sioux Falls rather than identical to home, the independent shops downtown are where that character actually lives."
 heroImage: "https://images.pexels.com/photos/302901/pexels-photo-302901.jpeg"
@@ -32,7 +32,7 @@ If you're in Sioux Falls for a day of exploring Falls Park, downtown, and the Sc
 
 ## Downtown is your best bet
 
-The area around Phillips Avenue and downtown Sioux Falls holds a genuine concentration of independent coffee shops within easy walking distance of Falls Park and the SculptureWalk. Convenient to combine with a morning or afternoon of sightseeing without a special trip.
+The area around Phillips Avenue and downtown Sioux Falls holds a real concentration of independent coffee shops within easy walking distance of Falls Park and the SculptureWalk. Convenient to combine with a morning or afternoon of sightseeing without a special trip.
 
 ## What makes it worth skipping the familiar chain
 
@@ -44,4 +44,4 @@ Start with coffee downtown before heading to Falls Park (a short walk or drive f
 
 ## No need to seek out a "locals only" spot
 
-Unlike some larger cities where the best coffee spots can feel exclusive or hard to find as an outsider, Sioux Falls's coffee culture is genuinely welcoming to visitors. You don't need insider knowledge to have a good experience, just a willingness to walk a block or two off the main tourist path.
+Unlike some larger cities where the best coffee spots can feel exclusive or hard to find as an outsider, Sioux Falls's coffee culture is welcoming to visitors. You don't need insider knowledge to have a good experience, just a willingness to walk a block or two off the main tourist path.

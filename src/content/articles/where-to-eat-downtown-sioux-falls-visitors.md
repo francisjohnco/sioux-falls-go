@@ -17,7 +17,7 @@ embeddedFaqs:
   - question: "Is downtown Sioux Falls walkable for a day of eating and sightseeing?"
     answer: "Yes, downtown, Falls Park, and the SculptureWalk are all within reasonable walking distance of each other, making it practical to combine dining with sightseeing without needing to drive between stops."
   - question: "Should I try something other than a chain while visiting?"
-    answer: "Downtown's independent restaurants, including some genuinely distinctive regional cuisine options, are worth prioritizing if you want a meal that feels specifically Sioux Falls rather than identical to home."
+    answer: "Downtown's independent restaurants, including some distinctive regional cuisine options, are worth prioritizing if you want a meal that feels specifically Sioux Falls rather than identical to home."
 heroImage: "https://images.pexels.com/photos/18336834/pexels-photo-18336834.jpeg"
 heroImageAlt: "Empty outdoor dining tables and chairs line a narrow brick alley beside a restaurant with large windows."
 heroImageCredit:
@@ -30,11 +30,11 @@ If you're in Sioux Falls for a short visit and staying near downtown for Falls P
 
 ## Why downtown works for visitors
 
-Downtown Sioux Falls is genuinely walkable, with Falls Park and the SculptureWalk both within easy reach of a concentration of restaurants. Practical for structuring a day around sightseeing without constant driving and parking.
+Downtown Sioux Falls is walkable, with Falls Park and the SculptureWalk both within easy reach of a concentration of restaurants. Practical for structuring a day around sightseeing without constant driving and parking.
 
 ## What to prioritize
 
-Downtown's independent restaurants, including real regional and international options, are worth seeking out over anything you could get identically at home. This is where Sioux Falls's genuine dining character actually shows up, more than at a predictable chain.
+Downtown's independent restaurants, including real regional and international options, are worth seeking out over anything you could get identically at home. This is where Sioux Falls's real dining character actually shows up, more than at a predictable chain.
 
 ## A simple visitor day
 

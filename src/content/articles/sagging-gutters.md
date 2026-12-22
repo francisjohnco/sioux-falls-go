@@ -28,7 +28,7 @@ Sagging gutters and gutters pulling away from the house are two of the most comm
 
 This article focuses on what causes sagging gutters and gutter pulling away from the fascia, how to tell whether repair or replacement makes sense, and what to check before you call anyone.
 
-## Why Gutters Sag: The Real Causes
+## Why gutters sag
 
 The gutter itself is rarely the first thing that fails. What fails is whatever is holding it up.
 
@@ -56,7 +56,7 @@ If you go up a ladder, have someone hold it and do not lean out past your hips. 
 
 Also look at the top inside surface of the gutter. Standing water that never drains indicates a slope problem. Gutters should drop about a quarter inch for every ten feet of run toward the downspout. A sagging section creates a low point that holds water, which speeds up rust on steel gutters and contributes to more ice buildup in winter.
 
-## Repair or Replace: How to Think Through It
+## Repair or replace?
 
 Not every sagging gutter needs to be replaced. Here is a simple way to frame the decision.
 
@@ -90,7 +90,7 @@ For a gutter that has pulled away from the house along a longer run, a contracto
 
 According to the City of Sioux Falls, gutters and fascia do not require a building permit, so this work can move quickly once you have scheduled a contractor. That said, if the fascia repair is part of a larger project involving re-siding or significant structural work, different licensing may apply.
 
-## Hiring Someone to Fix It: What to Ask
+## What to ask when you hire someone to fix it
 
 The City of Sioux Falls requires a Residential Building Contractor's License for all contractors working on residential homes within city limits, and the City does not accept licenses from other states. You can verify any contractor at siouxfalls.gov/licensed-contractors before signing anything.
 

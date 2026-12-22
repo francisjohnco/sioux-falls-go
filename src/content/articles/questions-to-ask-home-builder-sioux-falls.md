@@ -30,7 +30,7 @@ These 25 questions are grouped by topic so you can work through them in a logica
 
 ## Company Background and Licensing
 
-The first thing to establish is whether the builder is properly licensed and genuinely experienced in this market. Sioux Falls licenses residential contractors separately from electricians, plumbers, and mechanical contractors, and you can verify any of those licenses by calling Building Services at 605-367-8672 or checking the city's Currently Licensed Contractors list, according to the City of Sioux Falls Building Permit FAQs. Do not skip this step.
+The first thing to establish is whether the builder is properly licensed and experienced in this market. Sioux Falls licenses residential contractors separately from electricians, plumbers, and mechanical contractors, and you can verify any of those licenses by calling Building Services at 605-367-8672 or checking the city's Currently Licensed Contractors list, according to the City of Sioux Falls Building Permit FAQs. Do not skip this step.
 
 **1. Are you licensed as a residential contractor in Sioux Falls, and can I verify that myself?**
 A good answer is yes, here is my license number, and you can confirm it on the city's Currently Licensed Contractors list or by calling 605-367-8672.
@@ -39,7 +39,7 @@ A good answer is yes, here is my license number, and you can confirm it on the c
 A good answer names specific neighborhoods or developments, not just years in business, because experience in another state or even another metro does not automatically translate to South Dakota soil conditions and building codes.
 
 **3. How many custom homes do you typically build per year, and how many do you have under construction right now?**
-A good answer is specific and honest; a builder stretched across too many projects at once is a warning sign for communication delays and scheduling problems.
+A good answer is specific and direct; a builder stretched across too many projects at once is a warning sign for communication delays and scheduling problems.
 
 **4. Who will be my primary point of contact throughout the build, and how accessible are they?**
 A good answer names a specific person and describes their communication process, including how quickly they typically return calls or messages and how decisions get documented.
@@ -51,7 +51,7 @@ For a thorough walkthrough of how to evaluate builders beyond just this conversa
 
 ## Price and Contract
 
-Money questions make some people uncomfortable, but a reputable builder expects them and answers them clearly. The contract structure matters as much as the bottom-line number, and understanding allowances before you sign can save you from a genuinely painful surprise mid-build.
+Money questions make some people uncomfortable, but a good builder expects them and answers them clearly. The contract structure matters as much as the bottom-line number, and understanding allowances before you sign can save you from a painful surprise mid-build.
 
 **6. Is your contract fixed price or cost plus, and can you walk me through exactly how each type works?**
 A good answer explains the structure clearly and without defensiveness; if the builder brushes past this question, that is a red flag. The [Fixed Price or Cost Plus, Home Builder Contracts Explained](/guides/fixed-price-vs-cost-plus-home-contract) guide explains both in detail if you want to prepare before this conversation.
@@ -60,7 +60,7 @@ A good answer explains the structure clearly and without defensiveness; if the b
 A good answer lists specific line items and gives realistic allowance figures based on what their recent buyers have actually spent, not the minimum number that fits on a marketing sheet.
 
 **8. How do you handle change orders, and what does a change order cost me in both dollars and schedule time?**
-A good answer acknowledges that changes happen, explains the written approval process, and gives an honest sense of typical markup and timeline impact.
+A good answer acknowledges that changes happen, explains the written approval process, and gives an clear sense of typical markup and timeline impact.
 
 **9. What does your payment draw schedule look like, and does it align with construction milestones?**
 A good answer ties draws to verifiable progress points, like foundation pour, framing complete, rough-in complete, drywall hung, and final, rather than arbitrary calendar dates.
@@ -79,10 +79,10 @@ Building timelines in Sioux Falls have real local constraints. The ground freeze
 A good answer gives a range tied to specific phases, not a single number, and accounts for the permit approval timeline through City of Sioux Falls Building Services (located at 231 N. Dakota Avenue) and any seasonal factors.
 
 **13. What time of year do you plan to break ground, and how does that affect the schedule?**
-A good answer explains the relationship between start date and foundation work, particularly around frozen ground in late fall and early winter, and gives an honest assessment of whether your target move-in date is realistic.
+A good answer explains the relationship between start date and foundation work, particularly around frozen ground in late fall and early winter, and gives an straight assessment of whether your target move-in date is realistic.
 
 **14. What has caused the most schedule delays on your recent projects, and how did you handle them?**
-A good answer is honest, mentions things like subcontractor availability, inspection scheduling, or buyer selections made late, and describes what they do to protect the schedule when those things happen.
+A good answer mentions things like subcontractor availability, inspection scheduling, or buyer selections made late, and describes what they do to protect the schedule when those things happen.
 
 **15. How do you handle subcontractors? Do you use the same ones consistently, and are they also licensed in Sioux Falls?**
 A good answer confirms that their electrical, plumbing, and mechanical subs hold current city licenses, which you can verify independently on the city's contractor list.
@@ -123,6 +123,6 @@ A good answer lists exclusions clearly and without vagueness; common exclusions 
 A good answer describes a specific process, names who handles warranty calls, and gives a realistic response time commitment in writing, not just a verbal promise.
 
 **25. After the warranty period ends, what is your track record for helping past clients with issues that fall outside coverage?**
-A good answer acknowledges that goodwill matters and either describes specific instances where they helped beyond their contractual obligation, or is honest that the relationship is governed by the written warranty, so you know exactly what to expect.
+A good answer acknowledges that goodwill matters and either describes specific instances where they helped beyond their contractual obligation, or says plainly that the relationship is governed by the written warranty, so you know exactly what to expect.
 
 The [New Home Warranties in South Dakota, What to Expect](/guides/new-home-warranty-south-dakota) guide covers what a solid warranty structure looks like and what to have reviewed before you sign.

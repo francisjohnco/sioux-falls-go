@@ -7,7 +7,7 @@ clusterRole: "support"
 relatedNeighborhoods: []
 relatedArticles: []
 relatedBusinesses: []
-embeddedFaqs: [{"question":"How do I check if an HVAC company is licensed in Sioux Falls?","answer":"Call the City of Sioux Falls at 605-367-8672 or look up the company on the city's Currently Licensed Contractors list online. This verifies their mechanical contractor license, which is separate from a general business license."},{"question":"Does an HVAC replacement in Sioux Falls require a permit?","answer":"Yes. According to the City of Sioux Falls Building Permit FAQs, heating and air conditioning work requires a mechanical permit pulled by a licensed mechanical contractor. Ask your company to confirm they will pull the permit before work starts."},{"question":"What is a Manual J load calculation and do I really need one?","answer":"A Manual J is a formal calculation that determines the right furnace and AC size for your specific home based on its insulation, windows, square footage, and local climate data. Without it, companies often just match the old unit's size, which may have been wrong to begin with."},{"question":"What should a written HVAC quote include?","answer":"It should list the specific equipment model and efficiency rating, labor, permit costs, any ductwork changes, add-ons priced separately, and warranty terms on both parts and labor. A single bundled number is not enough to compare bids honestly."},{"question":"What if multiple companies are booked out and I need heat soon?","answer":"Ask directly about emergency or priority scheduling when you call. Some companies maintain after-hours lines and can respond faster for no-heat situations. Getting on more than one company's calendar at once is reasonable, and you can cancel once someone is confirmed."}]
+embeddedFaqs: [{"question":"How do I check if an HVAC company is licensed in Sioux Falls?","answer":"Call the City of Sioux Falls at 605-367-8672 or look up the company on the city's Currently Licensed Contractors list online. This verifies their mechanical contractor license, which is separate from a general business license."},{"question":"Does an HVAC replacement in Sioux Falls require a permit?","answer":"Yes. According to the City of Sioux Falls Building Permit FAQs, heating and air conditioning work requires a mechanical permit pulled by a licensed mechanical contractor. Ask your company to confirm they will pull the permit before work starts."},{"question":"What is a Manual J load calculation and do I really need one?","answer":"A Manual J is a formal calculation that determines the right furnace and AC size for your specific home based on its insulation, windows, square footage, and local climate data. Without it, companies often just match the old unit's size, which may have been wrong to begin with."},{"question":"What should a written HVAC quote include?","answer":"It should list the specific equipment model and efficiency rating, labor, permit costs, any ductwork changes, add-ons priced separately, and warranty terms on both parts and labor. A single bundled number is not enough to compare bids."},{"question":"What if multiple companies are booked out and I need heat soon?","answer":"Ask directly about emergency or priority scheduling when you call. Some companies maintain after-hours lines and can respond faster for no-heat situations. Getting on more than one company's calendar at once is reasonable, and you can cancel once someone is confirmed."}]
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
@@ -56,7 +56,7 @@ A written quote should spell out:
 - Add-ons like a thermostat, humidifier, or air cleaner, priced separately
 - Warranty terms on both parts and labor
 
-If a quote just says "furnace replacement, installed" with one number, you cannot compare it honestly to another quote. Ask the company to break it down.
+If a quote just says "furnace replacement, installed" with one number, you cannot compare it to another quote. Ask the company to break it down.
 
 Also ask whether the quoted price is good through the install date. Equipment prices can shift with supply, and you want that in writing.
 
@@ -68,7 +68,7 @@ One of the most common mistakes in HVAC replacement is sizing new equipment to m
 
 A proper load calculation (called a Manual J calculation) measures your home's actual heating and cooling needs based on square footage, insulation levels, window area, orientation, and local climate data.
 
-Sioux Falls winters are serious. The city sits in a humid continental climate and the design temperatures used for load calculations reflect genuine extremes, not mild averages. A furnace sized too small will run constantly on a minus-20 night. One sized too large will short-cycle and wear out faster.
+Sioux Falls winters are serious. The design temperatures used for load calculations reflect real extremes, not mild averages. A furnace sized too small will run constantly on a minus-20 night. One sized too large will short-cycle and wear out faster.
 
 Ask every company this directly: "Will you do a Manual J load calculation before recommending equipment size?" If they say they will just match the old unit, that is a reason to be cautious.
 
@@ -85,7 +85,7 @@ On the first call or visit, pay attention to whether the technician or salespers
 
 If a company makes you feel rushed, confused, or pressured, that feeling usually does not go away after the sale.
 
-Also pay attention to scheduling honesty. Some Sioux Falls homeowners have reported difficulty getting appointments with several companies, especially in peak season. Ask upfront: how far out are you booking, and what happens if my furnace fails in a cold snap while I am on the waitlist? A company worth hiring will answer that honestly. For what to do if your furnace actually quits mid-winter, [What to Do When Your Furnace Quits in a Sioux Falls Cold Snap](/guides/frozen-pipes-and-furnace-failure-cold-snap) covers the emergency steps.
+Also pay attention to scheduling honesty. Some Sioux Falls homeowners have reported difficulty getting appointments with several companies, especially in peak season. Ask upfront: how far out are you booking, and what happens if my furnace fails in a cold snap while I am on the waitlist? A company worth hiring will answer that. For what to do if your furnace actually quits mid-winter, [What to Do When Your Furnace Quits in a Sioux Falls Cold Snap](/guides/frozen-pipes-and-furnace-failure-cold-snap) covers the emergency steps.
 
 ## Floor Protection, Cleanup, and What to Inspect When They Finish
 

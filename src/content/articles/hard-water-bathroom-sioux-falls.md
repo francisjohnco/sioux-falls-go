@@ -44,7 +44,7 @@ The effects show up in a few different ways depending on the surface:
 
 None of these are catastrophic, but they all mean your brand-new bathroom will start showing its age faster unless you plan for them.
 
-## Shower Glass: The Most Visible Hard Water Problem
+## Shower glass shows hard water first
 
 The hard water shower glass problem is one of the most common complaints from Sioux Falls homeowners after a remodel. A frameless glass enclosure looks beautiful on day one. By the end of the first winter, the etching starts.
 
@@ -107,7 +107,7 @@ A water softener treats the problem at the source rather than at the surface. It
 
 Installing a softener during a bathroom remodel is worth discussing with your plumber, especially if the project involves opening walls anyway. Routing a softened water line is simpler when things are already open.
 
-A few honest notes on softeners:
+A few plain notes on softeners:
 
 - They require a drain line and a salt supply, so placement matters.
 - Softened water has a noticeably slippery feel that some people dislike.

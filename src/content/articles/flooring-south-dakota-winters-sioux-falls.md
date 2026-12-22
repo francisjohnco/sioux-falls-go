@@ -32,7 +32,7 @@ Sioux Falls homes go through a real humidity swing every year, dry winter air fr
 
 ## Why solid hardwood shows seasonal changes here
 
-Solid hardwood expands when humidity is higher and contracts when air is dry, and Sioux Falls's winter heating season creates genuinely low indoor humidity for months at a time. Small gaps appearing between hardwood boards in January or February are a normal seasonal response, not usually a sign of a problem. Most gaps close back up as summer humidity returns.
+Solid hardwood expands when humidity is higher and contracts when air is dry, and Sioux Falls's winter heating season creates low indoor humidity for months at a time. Small gaps appearing between hardwood boards in January or February are a normal seasonal response, not usually a sign of a problem. Most gaps close back up as summer humidity returns.
 
 ## What actually helps
 

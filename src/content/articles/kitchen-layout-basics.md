@@ -72,7 +72,7 @@ Before committing to an island, ask:
 
 A peninsula is often overlooked in kitchen design ideas, but it delivers most of what an island does while keeping one side anchored to a wall. That anchor can mean better storage and a simpler electrical rough-in.
 
-## Storage: Where Kitchens Go Wrong
+## Storage is where kitchens go wrong
 
 Storage problems in a remodeled kitchen almost always trace back to the same set of planning gaps.
 

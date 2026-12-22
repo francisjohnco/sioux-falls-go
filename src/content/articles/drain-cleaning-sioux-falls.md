@@ -35,9 +35,9 @@ That difference decides almost everything else: whether a homeowner can fix it, 
 
 ## What You Can Safely Handle Yourself
 
-A single slow fixture is fair game for one honest attempt. A plunger that fits the fixture, a cheap plastic drain snake for hair, and hot water for soap buildup solve a large share of everyday clogs. Our guides on [clearing a hair clog from a bathroom sink or shower](/guides/clear-hair-clogged-bathroom-drain) and [kitchen sink clogs](/guides/kitchen-sink-clogs-sioux-falls-homes) walk through the safe steps.
+A single slow fixture is fair game for one careful attempt. A plunger that fits the fixture, a cheap plastic drain snake for hair, and hot water for soap buildup solve a large share of everyday clogs. Our guides on [clearing a hair clog from a bathroom sink or shower](/guides/clear-hair-clogged-bathroom-drain) and [kitchen sink clogs](/guides/kitchen-sink-clogs-sioux-falls-homes) walk through the safe steps.
 
-The shortcut to skip is the bottle of chemical drain opener. It rarely clears a real blockage, can be hard on older pipe, and leaves caustic water for the next person who opens the line. Our comparison of [chemical drain cleaners and a plumbing snake](/guides/drain-cleaner-chemicals-vs-plumbing-snake) explains why plumbers steer people away from them. If one honest attempt does not work, stop there. Whether it is time to call someone is covered in [is professional drain cleaning worth it](/guides/is-professional-drain-cleaning-worth-it-sioux-falls).
+The shortcut to skip is the bottle of chemical drain opener. It rarely clears a real blockage, can be hard on older pipe, and leaves caustic water for the next person who opens the line. Our comparison of [chemical drain cleaners and a plumbing snake](/guides/drain-cleaner-chemicals-vs-plumbing-snake) explains why plumbers steer people away from them. If one careful attempt does not work, stop there. Whether it is time to call someone is covered in [is professional drain cleaning worth it](/guides/is-professional-drain-cleaning-worth-it-sioux-falls).
 
 ## How Professionals Clear a Drain
 

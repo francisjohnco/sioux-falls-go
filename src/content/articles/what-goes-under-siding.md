@@ -26,7 +26,7 @@ heroImageCredit:
 
 Most of what protects a Sioux Falls home from moisture and cold is never visible once the job is finished. It lives between the wall sheathing and the siding itself, and if any part of it is skipped or done wrong, you won't know until water shows up inside a wall or your heating bill climbs for no obvious reason. Before you start any project, it's worth reading [New Siding in Sioux Falls, the Homeowner's Guide](/guides/siding-guide-sioux-falls) for the full picture. This article goes deeper on one specific question: what exactly goes on the wall before the first panel, and why each layer earns its place.
 
-## House Wrap: The Layer That Does the Most Work
+## House wrap does the most work
 
 House wrap is a synthetic sheet material that covers the wall sheathing from top to bottom before siding goes on. Its job is to block wind-driven rain and moisture from getting into the wall assembly while still letting water vapor escape from inside the house outward.
 
@@ -57,7 +57,7 @@ This is an area where hail jobs get rushed. After a big storm, when siding, wind
 
 Flashing is also required at the top of any horizontal trim band, at roof-to-wall intersections, and wherever two wall surfaces meet at a change in direction. If your contract doesn't mention flashing as a line item or a described step, ask why.
 
-## Insulation Board: Optional Layer, Real Benefit
+## Insulation board is optional but worth it
 
 Rigid foam insulation board sits between the house wrap and the siding itself in some installations. It is not required, but it adds continuous insulation across the wall face and eliminates the thermal bridging that happens through wood studs.
 

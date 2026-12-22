@@ -29,7 +29,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Electricians are state-licensed in South Dakota, which makes verification the easiest and most important first step. More so than with almost any other home service, since electrical work done wrong is a genuine safety risk, not just a quality-of-work issue.
+Electricians are state-licensed in South Dakota, which makes verification the easiest and most important first step. More so than with almost any other home service, since electrical work done wrong is a real safety risk, not just a quality-of-work issue.
 
 ## Start with verification, not price
 

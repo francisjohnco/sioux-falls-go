@@ -42,7 +42,7 @@ Before any matching work begins, ask the flooring professional to bring sample b
 
 Do this in the room where the work will happen, not at the store. Store lighting is designed to make floors look their best, not to show you how a color reads next to your 15-year-old oak.
 
-Look at the sample at different times of day. Morning light and afternoon light in a south-facing room in Sioux Falls can shift how a stain reads significantly, especially in older homes in neighborhoods like McKennan Park where large windows are common.
+Look at the sample at different times of day. Morning light and afternoon light in a south-facing room in Sioux Falls can shift how a stain reads significantly, especially in older homes in the neighborhoods south of downtown where large windows are common.
 
 Ask the professional to leave the sample board with you for at least 24 hours. Sioux Falls homeowners have noted in their reviews of local flooring stores that taking samples home and sleeping on the decision is often what prevented a costly mistake.
 
@@ -52,7 +52,7 @@ Things to compare when you place the sample:
 - Color in natural versus artificial light
 - How the edge meets the existing floor
 
-## Transitions: When a Match Is Not Possible
+## Transitions when a match is not possible
 
 Sometimes a reasonable visual match exists but the floors still need a transition strip between them. This is not a failure. It is often the most honest solution.
 

@@ -38,7 +38,7 @@ There are three distinct situations, and they have three different causes and th
 
 **Outside condensation** forms on the outer surface of the glass on cool mornings. It is actually a sign the window is doing its job, keeping heat inside so efficiently that the outer pane stays cold. No action needed.
 
-## Inside Condensation and Frost: What to Adjust First
+## What to adjust first for inside condensation and frost
 
 Indoor humidity is the first dial to turn. The rule of thumb for a Sioux Falls winter is to keep relative humidity lower as outdoor temperatures fall:
 
@@ -64,7 +64,7 @@ If your windows are older and you have never seen a label or rating on them, [Wi
 
 Frost concentrated at the corners and edges of a pane, rather than spread across the whole glass, can also point to a thermal bridge in the frame or spacer bar between panes. This is worth noting and mentioning to an installer when you get an assessment.
 
-## Fog Between the Panes: A Failed Seal
+## Fog between the panes means a failed seal
 
 Fog or haze trapped inside the glass unit is a different problem entirely. The sealed airspace between panes contains either dry air or an inert gas like argon. When the perimeter seal fails, that gas escapes and humid outside air moves in. Heat and cold cycle the moisture in and out until the inside surfaces become permanently cloudy or streaked.
 

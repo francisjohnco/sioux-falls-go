@@ -44,7 +44,7 @@ None of these guarantees a leak on its own. But Sioux Falls homeowners who have 
 
 The musty smell is worth taking seriously. In a climate that gets plenty of snow every winter and sees hard freeze-thaw cycles, moisture that gets into a wall cavity during winter can stay trapped there long after the temperature warms back up. Mold can establish itself faster than most people expect.
 
-## The Meter Test: A Step You Can Do Right Now
+## A meter test you can do right now
 
 Before you call anyone, run this test. It costs nothing and takes about 15 minutes.
 

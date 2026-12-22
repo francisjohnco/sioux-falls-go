@@ -42,9 +42,9 @@ A few other things to handle the day before:
 - Move pets to a room that is not being worked on, or arrange for them to be out of the house
 - Make sure the crew has a clear path from your front door (or garage) to the work area
 
-If you have a newer home in a neighborhood like All Saints or the southeast growth corridor, also confirm where the crew plans to stage materials. Tight driveways and HOA rules on street parking can complicate morning logistics more than people expect.
+If you have a newer home in a the older central neighborhoods or the southeast growth corridor, also confirm where the crew plans to stage materials. Tight driveways and HOA rules on street parking can complicate morning logistics more than people expect.
 
-## Acclimation: Why the Floor May Arrive Before the Crew Does
+## Why the floor may arrive before the crew does
 
 Many flooring materials need to acclimate to your home's temperature and humidity before installation. Hardwood typically needs 3 to 7 days sitting inside the house. LVP products vary by manufacturer, so ask specifically for your product.
 
@@ -58,7 +58,7 @@ Ask your installer:
 
 A reasonable general target for most installs is between 65 and 75 degrees Fahrenheit, but confirm the range for your specific product.
 
-## Dust, Fumes, and VOCs: Plan for Real Disruption
+## Plan for dust, fumes and VOCs
 
 Every flooring install creates some disruption. The type depends on the material.
 
@@ -90,7 +90,7 @@ Some things to know:
 
 If installers are working in a finished basement, the tight stairwells and low clearances typical in Sioux Falls homes from the 1960s to 1990s make wall damage more likely. Pad corners yourself with cardboard or foam if you are concerned.
 
-## Timelines: What a Day (or Two) Actually Looks Like
+## What a day or two of work actually looks like
 
 Homeowners sometimes plan for two days and the crew finishes in one. Sometimes it goes the other direction. Sioux Falls homeowners have noted in public reviews that finishing a whole basement, stairs, and multiple bathrooms in a single day was not what they expected.
 
@@ -103,7 +103,7 @@ A realistic way to think about it:
 
 Ask your installer before the job starts what the planned schedule looks like and what could push it into an additional day. That way you can plan childcare, work from home arrangements, or pet care accordingly.
 
-## The Final Walkthrough: What to Check Before the Crew Leaves
+## What to check before the crew leaves
 
 Do not skip this step. Walk every inch of the installed floor before you sign off or make a final payment.
 

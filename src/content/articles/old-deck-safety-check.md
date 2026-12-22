@@ -24,13 +24,13 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Spring in Sioux Falls has a way of revealing what winter quietly destroyed. After months of freeze-thaw cycles and snow sitting on decking boards, an aging deck can look fine from across the yard and be genuinely dangerous up close.
+Spring in Sioux Falls has a way of revealing what winter quietly destroyed. After months of freeze-thaw cycles and snow sitting on decking boards, an aging deck can look fine from across the yard and be dangerous up close.
 
 If your deck is 15 to 20 years old, this is the right time to do a real inspection before anyone puts a chair on it. Many Sioux Falls homeowners reach this point and wonder the same thing: does this need repair, or is it time to rebuild? For the full picture on planning a new deck, start with [Building a Deck in Sioux Falls, the Homeowner's Guide](/guides/deck-guide-sioux-falls).
 
 This checklist walks through every part of the structure, what to look for, and what each problem usually means.
 
-## Start With What You Can See: Boards and Surface Condition
+## Start with the boards and surface you can see
 
 Walk the entire deck surface slowly, pressing down with your foot on every board. What you feel tells you as much as what you see.
 
@@ -46,7 +46,7 @@ Surface rot on individual boards is often repairable. But if you find soft spots
 
 If the deck has never been stained or sealed, or not in the last several years, the surface wood has taken a lot of abuse. [Staining and Sealing a Wood Deck](/guides/deck-stain-seal) explains what a treated deck should look like and how often it needs attention.
 
-## The Frame Underneath: Joists, Beams, and Posts
+## The frame underneath, joists, beams and posts
 
 This is where old deck repair gets serious. The frame carries the load, and rot here is a structural problem, not a cosmetic one.
 
@@ -64,7 +64,7 @@ The hardware is easy to overlook. Galvanized fasteners and joist hangers have a 
 
 If a post shows rot at grade level, the footing below it needs attention as well. Footings that were not set deep enough to clear the frost line can heave over years, tilting the whole structure. [Deck Footings and Frost Heave](/guides/deck-footings-frost) covers what to look for and when it becomes a rebuild decision.
 
-## The Ledger Board: The One Place You Cannot Afford to Miss
+## The ledger board is the one place you cannot miss
 
 The ledger is the board attached to your house that anchors the deck to the structure. It is the most common failure point on older decks, and it is the place most homeowners skip because it is hard to see.
 
@@ -80,7 +80,7 @@ Look for:
 
 If the ledger has rotted, it is not a patch job. It is a significant repair, and depending on how far the damage has spread into the house rim joist, it can affect the cost and scope of any rebuild considerably. [The Ledger Board, Where Decks Fail](/guides/deck-ledger-flashing) goes into more detail on how attachment and flashing work and what a proper inspection should include.
 
-## Railings and Stairs: What Actually Injures People
+## Railings and stairs are what actually injure people
 
 A lot of deck injuries happen on railings and stairs, not on the decking surface. By the time a railing wiggles noticeably, it has often been loose for years.
 

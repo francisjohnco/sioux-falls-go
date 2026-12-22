@@ -22,7 +22,7 @@ Gutters do their job quietly until they don't, and in Sioux Falls the margin for
 
 ## Why Sioux Falls Homes Need a Real Cleaning Schedule
 
-The trees here are the first reason. Many older neighborhoods like McKennan Park and All Saints are lined with mature elms, oaks, and cottonwoods that drop debris in waves, not all at once.
+The trees here are the first reason. Many older Sioux Falls neighborhoods are lined with mature elms, oaks, and cottonwoods that drop debris in waves, not all at once.
 
 Spring brings seeds and fluff. Summer brings leaf litter after storms. Fall brings the heaviest drop of all, and it often comes fast.
 
@@ -44,7 +44,7 @@ If your home sits under a heavy tree canopy, one cleaning is not enough in fall.
 
 For everything that comes after that fall cleaning, [Getting Gutters Ready for Winter](/guides/winter-gutter-prep) walks through the slope, hanger, and downspout checks worth doing at the same time.
 
-## After Big Storms: When to Add an Extra Cleaning
+## When to add an extra cleaning after a big storm
 
 Sioux Falls gets its share of severe summer thunderstorms, and those storms don't just bring rain. They knock branches, seed pods, and shingle grit into gutters all at once.
 
@@ -54,7 +54,7 @@ A single clogged downspout during a heavy summer downpour can send water sheetin
 
 You don't need to schedule a full cleaning after every storm. A quick visual check and clearing any obvious blockages at the downspout opening is usually enough between your two main cleanings.
 
-## Ladder Safety: What to Know Before You Climb
+## Ladder safety before you climb
 
 Gutter cleaning puts you on a ladder at roof height, often on soft or uneven ground. Rushing it is how people get hurt.
 
@@ -66,7 +66,7 @@ A few basics that matter here:
 - Wear rubber-soled shoes. Wet gutters splash, and a rung that is wet is a slip hazard.
 - Have someone nearby if possible. Not to hold the ladder (which does not actually help much), but so someone knows you are up there.
 
-If your home is two stories, the risk goes up considerably. A fall from a single-story roofline is serious. A fall from two stories is frequently catastrophic. Many two-story homeowners find the math of hiring it out very simple once they think it through honestly.
+If your home is two stories, the risk goes up considerably. A fall from a single-story roofline is serious. A fall from two stories is frequently catastrophic. Many two-story homeowners find the math of hiring it out very simple once they think it through.
 
 ## When to Hire It Out Instead
 
@@ -75,7 +75,7 @@ Hiring a gutter cleaner is not a sign that something is wrong. It is a reasonabl
 - The home is two stories or has steep roof sections near the gutters.
 - You don't own a proper ladder or don't feel steady on one.
 - The gutters run along a section of roof where there is no good place to set up safely.
-- You are dealing with a physical limitation that makes ladder work genuinely risky.
+- You are dealing with a physical limitation that makes ladder work risky.
 
 When you hire someone, check that they hold a Residential Building Contractor's License from the City of Sioux Falls. According to the City, that license is required of all contractors working on residential one and two family homes within city limits, and the City does not accept licenses from other states. The City publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors, so you can verify before anyone shows up.
 

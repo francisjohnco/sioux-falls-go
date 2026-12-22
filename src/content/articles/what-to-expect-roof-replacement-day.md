@@ -40,11 +40,11 @@ Bring in everything on the patio and deck:
 - Potted plants close to the house
 - Welcome mats and doormats
 
-Pets and young kids need a plan for the full day. The noise level during tear-off is genuinely loud, and open gates or propped doors create a risk. Arrange for them to be somewhere else, or at minimum, keep pets crated inside a room away from the action.
+Pets and young kids need a plan for the full day. The noise level during tear-off is loud, and open gates or propped doors create a risk. Arrange for them to be somewhere else, or at minimum, keep pets crated inside a room away from the action.
 
-Talk to any neighbor whose property abuts your work zone. A quick heads-up about noise and the dumpster goes a long way, especially in tighter neighborhoods like McKennan Park or All Saints where houses sit close together.
+Talk to any neighbor whose property abuts your work zone. A quick heads-up about noise and the dumpster goes a long way, especially in tighter the older central neighborhoods where houses sit close together.
 
-## The Morning: Dumpster, Delivery, and Setup
+## The morning brings the dumpster, delivery and setup
 
 Expect the crew earlier than you think. Many roofing crews aim to start tear-off by 7 or 8 a.m. to maximize daylight, especially in spring and fall when days are shorter or weather is unpredictable.
 
@@ -58,7 +58,7 @@ Before work starts, walk the perimeter with your crew lead and point out anythin
 
 Reputable crews lay tarps along the drip line of the house to catch falling shingles and nails. Ask if you do not see this happening within the first half hour.
 
-## Tear-Off and Installation: The Noisy Middle of the Day
+## Tear-off and installation, the noisy middle of the day
 
 Tear-off is the loudest part. Workers use flat shovels and pry bars to strip shingles and underlayment down to the decking. On an average house, this phase takes two to four hours, though larger or more complex roofs take longer.
 

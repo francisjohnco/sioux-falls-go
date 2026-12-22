@@ -40,7 +40,7 @@ The right jobs look like these:
 - Routine main line cleaning as preventive maintenance
 - Tree root intrusion in the sewer line, when the pipe itself is still intact
 
-Sioux Falls homeowners with mature trees near the sewer lateral, common in older neighborhoods like McKennan Park and All Saints, deal with root intrusion more often than newer-build owners do. A drain company with a good auger or hydro-jet can clear that line without any pipe work at all.
+Sioux Falls homeowners with mature trees near the sewer lateral, common in the older central neighborhoods, deal with root intrusion more often than newer-build owners do. A drain company with a good auger or hydro-jet can clear that line without any pipe work at all.
 
 The [Drain Cleaning in Sioux Falls](/guides/drain-cleaning-sioux-falls) guide covers what to expect from that service, including what a camera inspection adds and when to ask for one.
 

@@ -98,7 +98,7 @@ Narrow it to two or three agencies. Compare them on four things:
 - **Fit.** Do they focus on your biggest gap?
 - **Proof.** Did they show real, specific results?
 - **Clarity.** Do you understand exactly what you get and what it costs?
-- **Trust.** Did they answer honestly, including about what they cannot promise?
+- **Trust.** Did they answer, including about what they cannot promise?
 
 Choose the one that scores well on all four, not just the cheapest or the slickest pitch. Then agree on what success looks like in 90 days, and check in on it together.
 

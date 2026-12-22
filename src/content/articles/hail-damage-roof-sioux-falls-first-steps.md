@@ -28,7 +28,7 @@ A hailstorm rolls through Sioux Falls and by morning your neighbors are already 
 
 Knowing what to do in the first 48 hours protects both your home and your money. For the full picture on repairs, costs, and picking a contractor, start with [Roof Repair and Replacement in Sioux Falls, the Complete Guide](/guides/roof-repair-replacement-sioux-falls). This article is specifically about those critical first two days.
 
-## Step 1: Stay Off the Roof and Stay Safe
+## Step 1. Stay Off the Roof and Stay Safe
 
 Your first instinct might be to climb up and look. Do not.
 
@@ -44,7 +44,7 @@ Walk the perimeter and look for:
 
 Hail damage on a car almost always means hail damage on the roof. Photograph the car before you move it, because adjusters use it as a reference point.
 
-## Step 2: Photograph Everything Before You Touch Anything
+## Step 2. Photograph Everything Before You Touch Anything
 
 Take photos and video before any cleanup or temporary repairs. This is the evidence your insurer needs and the record that protects you if there is a dispute later.
 
@@ -52,7 +52,7 @@ Shoot from every corner of the yard, zoom in on gutters, vents, and siding, and 
 
 The South Dakota Division of Insurance advises homeowners to photograph damage as one of the first steps after a storm, and to keep a log of every contact with their insurer. That log matters more than most people expect, so start it now. Date, time, who you spoke with, what was said.
 
-## Step 3: Make Temporary Repairs and Keep Every Receipt
+## Step 3. Make Temporary Repairs and Keep Every Receipt
 
 If water is actively getting in, you need to stop it before you can file and wait for an adjuster.
 
@@ -68,7 +68,7 @@ Do not let anyone make permanent repairs before your insurer has seen the damage
 
 If you are not sure whether something counts as a "permanent repair," ask your insurer before you do it.
 
-## Step 4: Read Your Policy and File Promptly
+## Step 4. Read Your Policy and File Promptly
 
 Pull out your homeowner's policy or log into your insurer's app and look for two things first: your deductible and your notice requirements.
 
@@ -84,7 +84,7 @@ If your insurer does not respond to your claim communications within 30 days, th
 
 For a detailed walk through the full claims process, including what to do if the payment comes up short, see [How a Roof Insurance Claim Works in South Dakota](/guides/roof-insurance-claim-south-dakota).
 
-## Step 5: Do Not Sign Anything at the Door
+## Step 5. Do Not Sign Anything at the Door
 
 After a significant hail event, contractors start canvassing Sioux Falls neighborhoods within hours. Some are legitimate locals. Some are not.
 
@@ -100,7 +100,7 @@ One specific thing to watch for: a contractor who asks you to sign an "assignmen
 
 For the full list of storm chaser warning signs and how to check a contractor's credentials on the spot, read [Storm Chasers After Sioux Falls Hail, How to Spot Them](/guides/storm-chasers-sioux-falls-roofing-scams).
 
-## Step 6: Get a Legitimate Inspection From a Licensed Contractor
+## Step 6. Get a Legitimate Inspection From a Licensed Contractor
 
 Once you have filed your claim, you want your own qualified roofer present when the adjuster comes, or at minimum an independent inspection before you accept a settlement.
 

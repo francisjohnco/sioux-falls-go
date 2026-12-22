@@ -40,7 +40,7 @@ There is no way to fully close this gap on the spot. What you can do is make sma
 
 ## The Discontinued Color Problem
 
-This is where things get genuinely difficult.
+This is where things get difficult.
 
 Manufacturers update their color lines regularly. If your siding is more than seven or eight years old, there is a real chance the original color has been renamed, reformulated, or dropped entirely.
 
@@ -68,7 +68,7 @@ Profile width matters as much as color. If the replacement panel is a slightly d
 
 ## Which Walls to Redo When a Match Is Not Possible
 
-Sometimes the honest answer is that a close match is not close enough, and you need to decide how much more work makes sense.
+Sometimes the real answer is that a close match is not close enough, and you need to decide how much more work makes sense.
 
 A common approach is to re-side entire wall planes rather than individual sections. If the damaged panels are on the north wall, re-doing the entire north wall gives you a clean break at the corners, where the eye naturally stops. The color difference between the north wall and the other walls becomes a non-issue because they never meet in the same visual field.
 

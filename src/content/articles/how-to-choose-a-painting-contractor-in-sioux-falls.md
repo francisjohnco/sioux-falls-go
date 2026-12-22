@@ -52,4 +52,4 @@ South Dakota doesn't require a state license for painting contractors, which shi
 
 ## The Sioux Falls timing factor
 
-Because the exterior painting season here is genuinely shorter than in milder climates, contractors with strong local reputations tend to book up early in the season. If you're planning exterior work, reaching out in early spring, even for a summer or fall booking, is worth doing rather than waiting until you need it done immediately.
+Because the exterior painting season here is shorter than in milder climates, contractors with strong local reputations tend to book up early in the season. If you're planning exterior work, reaching out in early spring, even for a summer or fall booking, is worth doing rather than waiting until you need it done immediately.

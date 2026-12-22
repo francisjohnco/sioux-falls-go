@@ -32,7 +32,7 @@ That one word does more work than almost anything else on your profile.
 
 ## The two listings side by side
 
-Here's the honest difference between a claimed, verified listing and one that's still sitting unclaimed.
+Here's the real difference between a claimed, verified listing and one that's still sitting unclaimed.
 
 **Unclaimed / Not Verified**
 - Shows a gray "Not Verified" badge on every card and profile page
@@ -46,7 +46,7 @@ Here's the honest difference between a claimed, verified listing and one that's 
 - A profile written from an actual conversation with you, not a generic template
 - Eligible for the homepage spotlight and priority placement across the site
 - Access to the RankAPro review app, so you can send review requests to happy customers yourself and keep your reputation growing
-- A business we can genuinely stand behind, because we've actually talked to you
+- A business we can stand behind, because we've actually talked to you
 
 ## Why "Verified" matters more than it looks
 

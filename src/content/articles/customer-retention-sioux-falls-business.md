@@ -69,7 +69,7 @@ Useful staying-in-touch looks like this:
 - A seasonal tip relevant to your trade or service (a lawn care business sharing advice before the first mow of the year, a dentist sharing a note about kids' back-to-school checkups)
 - A short note when your hours change for a holiday
 - A heads-up when you add a new service they might want
-- A genuine thank-you after a big job or a long relationship
+- A real thank-you after a big job or a long relationship
 
 What does not work is sending a promotional offer every two weeks with no other value. Customers unsubscribe, ignore, or quietly stop thinking warmly of you.
 

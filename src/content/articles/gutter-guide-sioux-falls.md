@@ -70,7 +70,7 @@ Signs that drainage is failing include water staining on basement walls, efflore
 
 ## Seamless Gutters, Sectional Gutters and Sizing
 
-Walk around most older Sioux Falls neighborhoods like McKennan Park or All Saints and you will see sectional gutters, the kind installed in pieces that connect at seams. They were the standard for decades and they work, but every seam is a potential leak point, especially after freeze-thaw cycles work on the sealant over years.
+Walk around most older neighborhoods near downtown and you will see sectional gutters, the kind installed in pieces that connect at seams. They were the standard for decades and they work, but every seam is a potential leak point, especially after freeze-thaw cycles work on the sealant over years.
 
 Seamless gutters are roll-formed on site from a single coil of aluminum, copper, or steel. With no seams along the run, there is nowhere for joints to separate. Most gutter installers in Sioux Falls work primarily with seamless aluminum because it handles our climate well and is easy to source.
 

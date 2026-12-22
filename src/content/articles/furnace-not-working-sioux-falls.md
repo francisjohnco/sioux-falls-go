@@ -28,7 +28,7 @@ When your furnace won't turn on in the middle of a Sioux Falls January, the inst
 
 This checklist walks you through every safe check you can do yourself, what the results mean, and exactly when to stop and call a professional. For the full picture of heating your home here, see [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls).
 
-## Start Here: The Thermostat
+## Start with the thermostat
 
 The thermostat is the most common reason a furnace won't turn on, and it takes about two minutes to check.
 
@@ -93,7 +93,7 @@ Find the condensate drain line, usually a white or gray PVC tube running to a fl
 
 This is more common in spring and fall when the furnace cycles on and off frequently, but it can happen in winter too. If you have ever noticed water pooling near your furnace, a clogged condensate line is worth checking every year.
 
-## Carbon Monoxide Warning Signs: Stop and Get Out
+## Carbon monoxide warning signs mean get out now
 
 A furnace that is malfunctioning can produce carbon monoxide (CO). CO is colorless and odorless, and it is dangerous fast.
 
@@ -117,4 +117,4 @@ Stop the DIY checks and call a professional if any of these are true:
 
 When you call, tell the technician exactly what you checked and what you found. Mention the fault code if you have one. Tell them when the problem started and whether anything unusual happened before it stopped working (a power outage, a very cold night, recent filter change). That information helps them diagnose faster and may mean they arrive with the right part on the first visit.
 
-If the technician quotes a large repair, it is completely reasonable to ask for the specific part number, the labor breakdown, and time to get a second opinion. Sioux Falls homeowners have saved significant money by doing exactly that. [When to Get a Second Opinion on an HVAC Repair](/guides/hvac-second-opinion) explains what to ask for in writing and how to compare quotes honestly.
+If the technician quotes a large repair, it is completely reasonable to ask for the specific part number, the labor breakdown, and time to get a second opinion. Sioux Falls homeowners have saved significant money by doing exactly that. [When to Get a Second Opinion on an HVAC Repair](/guides/hvac-second-opinion) explains what to ask for in writing and how to compare quotes.

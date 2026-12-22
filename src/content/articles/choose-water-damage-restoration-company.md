@@ -38,7 +38,7 @@ Questions to ask before you sign anything:
 - Will you handle the insurance paperwork directly with my adjuster?
 - What does your contract say about scope changes and supplemental billing?
 
-Do not let urgency pressure you into skipping these questions. A reputable company will answer them without hesitation.
+Do not let urgency pressure you into skipping these questions. A good company will answer them without hesitation.
 
 ## Response Time and What "24/7" Actually Means
 
@@ -81,7 +81,7 @@ This documentation matters for more than the current claim. If you sell your hom
 
 For a detailed explanation of what the drying process looks like inside your walls and floors, [How Professional Drying Works After Water Damage](/guides/drying-process-explained) covers the equipment, the timeline, and what good versus insufficient drying looks like.
 
-## Communication: What Good Looks Like and What to Watch For
+## What good communication looks like
 
 Sioux Falls homeowners who had good experiences consistently described one thing: they were kept informed at every stage. They knew what was happening, why, and what came next. Homeowners who had bad experiences described the opposite: not knowing who was in their house, finding out about scope changes after the fact, and struggling to get anyone on the phone.
 

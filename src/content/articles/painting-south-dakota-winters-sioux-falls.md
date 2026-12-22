@@ -28,7 +28,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Sioux Falls's exterior painting season is genuinely narrower than in milder parts of the country, and understanding why helps explain both scheduling and pricing patterns you'll run into when hiring.
+Sioux Falls's exterior painting season is narrower than in milder parts of the country, and understanding why helps explain both scheduling and pricing patterns you'll run into when hiring.
 
 ## The real weather window
 

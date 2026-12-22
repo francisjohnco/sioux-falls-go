@@ -44,4 +44,4 @@ Often yes, especially right around spring thaw. The freeze-thaw cycle shifts soi
 
 ## How fast can someone actually get to an emergency?
 
-This varies by company and by season. Winter is genuinely the busiest time for plumbing emergencies here, so response times can stretch during a hard freeze. It's worth asking any plumber you're considering what their real emergency response time looks like before you need it, not after.
+This varies by company and by season. Winter is the busiest time for plumbing emergencies here, so response times can stretch during a hard freeze. It's worth asking any plumber you're considering what their real emergency response time looks like before you need it, not after.

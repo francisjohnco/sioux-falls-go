@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-A furnace that quits on a calm October afternoon is an inconvenience. A furnace out in winter during a Sioux Falls cold snap, when overnight lows can drop below zero and wind chills push further, is a genuine no heat emergency. The good news is that if you move through a short checklist in the right order, you can protect your home and your family while you wait for a technician. For a broader look at how heating and cooling works here year-round, see [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls).
+A furnace that quits on a calm October afternoon is an inconvenience. A furnace out in winter during a Sioux Falls cold snap, when overnight lows can drop below zero and wind chills push further, is a real no heat emergency. The good news is that if you move through a short checklist in the right order, you can protect your home and your family while you wait for a technician. For a broader look at how heating and cooling works here year-round, see [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls).
 
 ## First, Rule Out the Simple Stuff Before You Call
 
@@ -42,14 +42,14 @@ For a step-by-step walkthrough of each of these checks, including what the blink
 
 ## Protect Your Pipes While You Wait
 
-Sioux Falls sits on expansive clay soil and the city's frost line runs 42 inches deep. That means water supply and drain lines inside exterior walls and in crawl spaces are genuinely vulnerable when a house gets cold.
+Sioux Falls sits on expansive clay soil and the city's frost line runs 42 inches deep. That means water supply and drain lines inside exterior walls and in crawl spaces are vulnerable when a house gets cold.
 
 If the furnace is not running and outdoor temps are at or near freezing, protecting your pipes is the first practical job while you wait for a technician.
 
 - Open cabinet doors under sinks on exterior walls so warmer interior air can reach the pipes.
 - Let cold-water faucets drip slowly, especially on the side of the house facing the wind.
 - Know where your main water shutoff is. If a pipe bursts, you want to find that valve in five seconds, not five minutes.
-- If the house will be unoccupied for more than a few hours in genuinely cold conditions, consider shutting off the main and draining the lines.
+- If the house will be unoccupied for more than a few hours in cold conditions, consider shutting off the main and draining the lines.
 
 The indoor temperature that triggers real pipe risk depends on how well your walls are insulated and where the pipes run, but a generally cited threshold is around 55 degrees Fahrenheit inside. If the house is approaching that, treating pipe protection as urgent is not an overreaction.
 
@@ -68,7 +68,7 @@ For electric heaters:
 
 One room strategy: pick the room with the best insulation, close the door, and heat only that space. Trying to warm a whole house with space heaters overloads circuits and creates a false sense of safety that leads to risky shortcuts.
 
-## Carbon Monoxide: The Risk You Cannot See
+## Carbon monoxide, the risk you cannot see
 
 A cracked heat exchanger is one of the more common reasons a furnace suddenly quits, and it is also a carbon monoxide risk. CO is colorless and odorless. The symptoms, headache, dizziness, nausea, and confusion, feel like the flu.
 

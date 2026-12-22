@@ -28,11 +28,11 @@ Concrete in Sioux Falls takes a beating that homeowners in milder climates never
 
 ## Why Sioux Falls Is Hard on Concrete
 
-The climate here is genuinely punishing for concrete. Sioux Falls gets plenty of snow every winter, and temperatures swing well below zero before climbing back above freezing, sometimes multiple times in a single week.
+The climate here is punishing for concrete. Sioux Falls gets plenty of snow every winter, and temperatures swing well below zero before climbing back above freezing, sometimes multiple times in a single week.
 
 That freeze-thaw cycle is the main enemy. Water seeps into small pores and cracks, freezes, expands, and breaks the surface from the inside. Scaling, spalling, and widening cracks are the visible result.
 
-The soil makes it worse. Much of Sioux Falls sits on expansive clay that swells when wet and shrinks when dry. That movement puts stress on a slab from underneath, especially in older neighborhoods like McKennan Park or All Saints where the soil has decades of history with shifting.
+The soil makes it worse. Much of Sioux Falls sits on expansive clay that swells when wet and shrinks when dry. That movement puts stress on a slab from underneath, especially in older Sioux Falls neighborhoods where the soil has decades of history with shifting.
 
 Drainage ties all of this together. Water that pools against a slab or under it accelerates every other problem. A driveway or patio graded to drain away from the house, with downspouts directed well clear of the slab, lasts measurably longer than one that collects water.
 
@@ -40,7 +40,7 @@ For a deeper look at how slope, soil, and downspout placement protect your concr
 
 ## Repair or Replace? How to Tell the Difference
 
-One of the most common questions from Sioux Falls homeowners is whether a cracked driveway needs a full replacement or just some targeted repair. The honest answer depends on what kind of damage you have.
+One of the most common questions from Sioux Falls homeowners is whether a cracked driveway needs a full replacement or just some targeted repair. The straight answer depends on what kind of damage you have.
 
 Hairline cracks at the surface are usually cosmetic. They happen as concrete cures and they don't signal structural failure. A thin crack filler or sealant applied before water gets deeper is often enough.
 

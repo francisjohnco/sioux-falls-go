@@ -57,7 +57,7 @@ This is where the two options differ the most and where the most expensive surpr
 
 Prefabricated systems vary widely in what goes behind the panels. Some installers apply waterproofing membrane behind the panels, others do not. If you ever get a leak at a seam or behind the base, it can travel into the wall or the floor before you notice anything. Sioux Falls homeowners have found rot and damaged subfloor after a repair that started as cracked grout or a loose caulk line.
 
-With custom tile, a reputable remodeler applies a continuous waterproofing membrane to the walls and floor before any tile goes in. That membrane is what keeps water where it belongs. Ask any remodeler, prefab or tile, to show you in writing what waterproofing method they use, and what they will do if they find damaged subfloor or framing once the tub is out.
+With custom tile, a good remodeler applies a continuous waterproofing membrane to the walls and floor before any tile goes in. That membrane is what keeps water where it belongs. Ask any remodeler, prefab or tile, to show you in writing what waterproofing method they use, and what they will do if they find damaged subfloor or framing once the tub is out.
 
 If a shower leaks into the basement or the ceiling of the room below, the damage spreads fast. The article [What Remodelers Find Under Old Bathroom Tile](/guides/hidden-water-damage-bathroom) covers the warning signs and what to expect if hidden damage turns up during demo.
 
@@ -72,13 +72,13 @@ Key waterproofing questions to ask any installer:
 
 A lot of Sioux Falls homes from the 1990s and early 2000s have a large whirlpool or jetted tub in the master bath that has not been used in years. It takes up most of the room, it costs money to heat the water for a full fill, and the jets need to be cleaned regularly to prevent mold growth inside the lines.
 
-Replacing an unused whirlpool with a walk-in shower is one of the most common reasons homeowners call a remodeler. The tub footprint is usually large enough to build a genuinely spacious shower, often with a bench and a niche.
+Replacing an unused whirlpool with a walk-in shower is one of the most common reasons homeowners call a remodeler. The tub footprint is usually large enough to build a spacious shower, often with a bench and a niche.
 
-The resale question is worth thinking through honestly. The old advice was that every home needed at least one tub to appeal to buyers with young children. That is still a factor in some markets, but it is less absolute than it used to be. If your home has a second full bath with a tub, converting the master whirlpool to a shower is generally considered a reasonable trade. If the master bath is the only bathing option in the house, talk to a local real estate agent before you remove the only tub.
+The resale question is worth thinking through. The old advice was that every home needed at least one tub to appeal to buyers with young children. That is still a factor in some markets, but it is less absolute than it used to be. If your home has a second full bath with a tub, converting the master whirlpool to a shower is generally considered a reasonable trade. If the master bath is the only bathing option in the house, talk to a local real estate agent before you remove the only tub.
 
 If resale is a concern:
 
-- Ask a local real estate agent how comparable homes in your neighborhood (McKennan Park, All Saints, or wherever you are) have sold with or without a master tub.
+- Ask a local real estate agent how comparable homes in your neighborhood have sold with or without a master tub.
 - Look at whether a shower-only master bath has affected days on market in your price range.
 - Consider whether a freestanding soaking tub in the same space gives you the best of both.
 

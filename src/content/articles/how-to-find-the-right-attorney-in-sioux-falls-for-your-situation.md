@@ -65,7 +65,7 @@ Bring to your first meeting:
 - A list of names and dates involved
 - Your questions, written down in advance
 
-Ask the attorney directly how they bill (hourly, flat fee, or contingency), who else at the firm might work on your case, and what a realistic timeline looks like. A good attorney will give you honest answers on all three, including if the timeline is uncertain.
+Ask the attorney directly how they bill (hourly, flat fee, or contingency), who else at the firm might work on your case, and what a realistic timeline looks like. A good attorney will give you straight answers on all three, including if the timeline is uncertain.
 
 ## Navigating the Local Legal Market in Sioux Falls
 
@@ -73,7 +73,7 @@ Sioux Falls has a range of firm sizes, from solo practitioners to regional firms
 
 Larger regional firms tend to have deeper bench strength for complex business litigation or multi-party real estate deals. If you are a business owner doing a commercial build-out near downtown on Phillips Avenue, a firm with dedicated real estate and construction law attorneys may serve you better.
 
-Smaller firms and solo practitioners often provide more direct access to the attorney you actually hire, which matters in family law or estate planning where the relationship and continuity are part of the value. In neighborhoods like McKennan Park or All Saints, where many homeowners are navigating estate transfers across generations, a solo estate planning attorney who has worked with local families for years can be a real asset.
+Smaller firms and solo practitioners often provide more direct access to the attorney you actually hire, which matters in family law or estate planning where the relationship and continuity are part of the value. In the older central neighborhoods, where many homeowners are navigating estate transfers across generations, a solo estate planning attorney who has worked with local families for years can be a real asset.
 
 Referrals still carry weight in a city this size. Ask your accountant, your real estate agent, or a business owner you trust. The State Bar of South Dakota also runs a Lawyer Referral Service, which can help you identify attorneys by practice area if you have no other starting point.
 

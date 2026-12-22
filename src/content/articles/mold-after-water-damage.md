@@ -90,7 +90,7 @@ While mold is present and before containment is established, limit time in the a
 
 Don't attempt to clean large areas of mold yourself. The EPA generally defines anything larger than roughly 10 square feet as a job for a professional, because DIY attempts on larger areas often disturb more spores than they remove. That 10-square-foot figure is a widely cited guideline, not a local code requirement, but it's a reasonable line to use.
 
-After professional remediation, ask specifically when it is safe to return to that part of the house. A reputable contractor will give you a clear answer tied to air quality readings, not just an estimate.
+After professional remediation, ask specifically when it is safe to return to that part of the house. A good contractor will give you a clear answer tied to air quality readings, not just an estimate.
 
 ## Mold, Insurance, and What to Document
 
@@ -105,4 +105,4 @@ The South Dakota Division of Insurance advises homeowners to read their policy c
 - Keep any lab results or moisture readings the contractor provides
 - Save all invoices and receipts for temporary protective measures
 
-Mold that developed from a sudden event like a burst pipe is handled differently than mold from a long-term slow leak. Your insurer will ask about the timeline, so being accurate matters. For more on how to navigate that conversation, [Water Damage Insurance Claims, What Homeowners Should Know](/guides/water-damage-insurance-claim) covers the documentation process in detail.
+Mold that developed from a sudden event like a burst pipe is handled differently than mold from a long-term slow leak. Your insurer will ask about the timeline, so being accurate matters. For more on how to handle that conversation, [Water Damage Insurance Claims, What Homeowners Should Know](/guides/water-damage-insurance-claim) covers the documentation process in detail.

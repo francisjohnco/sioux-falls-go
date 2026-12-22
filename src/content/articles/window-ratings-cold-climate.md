@@ -42,7 +42,7 @@ A window rated 0.27 might look fine on paper and might even be marketed as energ
 
 SHGC stands for Solar Heat Gain Coefficient. It measures how much of the sun's heat passes through the glass into your home, on a scale of 0 to 1.
 
-A higher SHGC lets in more solar warmth. A lower SHGC blocks more of it, which is useful in a hot climate but can work against you in South Dakota, where free solar heat in winter is genuinely valuable.
+A higher SHGC lets in more solar warmth. A lower SHGC blocks more of it, which is useful in a hot climate but can work against you in South Dakota, where free solar heat in winter is valuable.
 
 ENERGY STAR Version 7.0 sets the Northern zone floor at an SHGC of 0.17 or higher. That lower limit exists precisely because windows that block too much solar gain are a poor trade for a cold climate. The spec also allows what ENERGY STAR calls equivalent-performance options, where a slightly higher U-factor may qualify if the SHGC is higher, capturing more passive solar heat to offset the modest difference in conduction loss.
 

@@ -38,7 +38,7 @@ The more useful question is not just how old the furnace is, but how hard those 
 
 Use age as one factor, not the whole answer.
 
-## The 5,000 Rule: A Simple Way to Frame the Math
+## The 5,000 rule, a simple way to frame the math
 
 The 5,000 rule is a rough but useful tool. Multiply the furnace's age in years by the quoted repair cost in dollars. If the result is over 5,000, replacement is usually worth serious consideration.
 
@@ -62,7 +62,7 @@ Heat exchanger cracks are a separate category. A cracked heat exchanger is a car
 
 Control board and inducer motor failures on a furnace over 15 years old often signal that other components are approaching the end of their service life too. Paying to fix one may just move the problem to the next part.
 
-## Efficiency and Comfort: What the Numbers Actually Mean
+## What the efficiency numbers actually mean
 
 Older furnaces often run at 80 percent AFUE or below. Modern high-efficiency furnaces run at 95 percent AFUE or higher. The difference shows up on your Xcel Energy bill every month from October through April.
 
@@ -89,9 +89,9 @@ When you get a large repair quote, ask the technician to give you in writing:
 
 Then call one other company and describe the same part and situation. You are not trying to catch anyone in a lie, you are getting enough information to make a confident decision. For a fuller guide on this process, see [When to Get a Second Opinion on an HVAC Repair](/guides/hvac-second-opinion).
 
-If the repair quote is close to or above the cost of a new unit, ask what a replacement would include and get that in writing too. The City of Sioux Falls requires a mechanical permit for furnace replacement work. According to the City of Sioux Falls Building Permit FAQs, you can verify a contractor's license at 605-367-8672 or on the city's Currently Licensed Contractors list. A legitimate company will pull that permit without you having to ask.
+If the repair quote is close to or above the cost of a new unit, ask what a replacement would include and get that in writing too. The City of Sioux Falls requires a mechanical permit for furnace replacement work. According to the City of Sioux Falls Building Permit FAQs, you can verify a contractor's license at 605-367-8672 or on the city's Currently Licensed Contractors list. A established company will pull that permit without you having to ask.
 
-## Making the Call: A Quick Decision Framework
+## A quick way to make the call
 
 When you are standing in front of a decision, run through these questions:
 

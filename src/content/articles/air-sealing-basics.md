@@ -44,7 +44,7 @@ The most common locations in Sioux Falls homes include:
 - **Plumbing and gas pipe penetrations** through floors and walls
 - **Bath and kitchen exhaust fan housings** in the ceiling
 
-Older homes in neighborhoods like McKennan Park or All Saints often have balloon framing, where the stud bays run continuously from the basement to the attic without a plate to stop airflow. That framing style can turn an entire wall cavity into a chimney for cold air.
+Older homes in older neighborhoods near downtown often have balloon framing, where the stud bays run continuously from the basement to the attic without a plate to stop airflow. That framing style can turn an entire wall cavity into a chimney for cold air.
 
 If your home has an attached garage, the ceiling above it and the wall it shares with the house are almost always under-sealed and under-insulated. That explains why rooms over garages stay cold even when the thermostat is cranked up. The article on [warming a room over the garage](/guides/room-over-garage) goes deeper on that specific problem.
 
@@ -64,7 +64,7 @@ Rim joists get a similar treatment from inside the basement. Each bay between fl
 
 The attic hatch is easy to overlook but important. An unsealed, uninsulated pull-down stair is essentially a hole in your ceiling. Weatherstripping the frame and adding a rigid foam cover over the top is a half-hour project that pays off every winter.
 
-## How Contractors Test for Air Leaks: The Blower Door
+## How a blower door test finds air leaks
 
 You cannot reliably find all your air leaks by walking around with a candle. The professional method is a blower door test, where a calibrated fan is mounted in an exterior door and pulls air out of the house until a measured negative pressure is reached.
 

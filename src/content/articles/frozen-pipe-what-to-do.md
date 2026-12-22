@@ -24,11 +24,11 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Sioux Falls winters are not gentle. With heavy snow and temperatures that routinely drop below zero, frozen pipes are one of the most common calls local plumbers get from December through February. The good news is that if you catch a frozen pipe before it splits, you can often handle it yourself without calling anyone. For a broader look at how South Dakota winters affect your whole plumbing system, see [Plumbing and South Dakota Winter: What Every Sioux Falls Homeowner Should Know](/guides/plumbing-south-dakota-winters-sioux-falls-homeowners), and the [Plumbing in a Sioux Falls Home, the Homeowner's Guide](/guides/plumbing-guide-sioux-falls) covers the full picture of what local homes face year-round.
+With heavy snow and temperatures that routinely drop below zero, frozen pipes are one of the most common calls local plumbers get from December through February. The good news is that if you catch a frozen pipe before it splits, you can often handle it yourself without calling anyone. For a broader look at how South Dakota winters affect your whole plumbing system, see [Plumbing and South Dakota Winter: What Every Sioux Falls Homeowner Should Know](/guides/plumbing-south-dakota-winters-sioux-falls-homeowners), and the [Plumbing in a Sioux Falls Home, the Homeowner's Guide](/guides/plumbing-guide-sioux-falls) covers the full picture of what local homes face year-round.
 
 The order of these steps matters. Do not skip ahead.
 
-## Step 1: Find Your Main Water Shutoff Before You Do Anything Else
+## Step 1. Find Your Main Water Shutoff Before You Do Anything Else
 
 The first thing to do is not thaw the pipe. It is find the shutoff valve so you can reach it in seconds if the pipe bursts when it thaws.
 
@@ -38,7 +38,7 @@ If you have never located your shutoff, do it now, before the pipe thaws. Turn i
 
 Also identify which fixtures are downstream of the frozen section. That tells you where water will flow if the pipe has already cracked.
 
-## Step 2: Open the Faucet on the Affected Line
+## Step 2. Open the Faucet on the Affected Line
 
 Before you apply any heat, open the faucet that the frozen pipe feeds. Leave it open.
 
@@ -46,7 +46,7 @@ As the ice melts, water and steam need somewhere to go. A closed faucet traps pr
 
 If multiple faucets on that line are not running, open all of them.
 
-## Step 3: Safe Ways to Thaw a Frozen Pipe (and What Never to Use)
+## Step 3. Safe Ways to Thaw a Frozen Pipe (and What Never to Use)
 
 Work from the faucet end of the pipe toward the frozen section, not from the middle outward. This lets melting water and steam escape toward the open faucet instead of building pressure in a trapped section.
 
@@ -67,7 +67,7 @@ If the pipe is inside a wall and you cannot reach it directly, warming the room 
 
 Work slowly. A pipe that froze over several hours may take an hour or more to clear.
 
-## Step 4: If the Pipe Has Already Split
+## Step 4. If the Pipe Has Already Split
 
 Sometimes you open the cabinet under the sink and find water already running. That means the pipe burst while frozen, and the ice was holding the crack shut until it thawed.
 
@@ -98,7 +98,7 @@ Once this one is thawed and repaired, the goal is making sure it does not happen
 
 **High-risk locations in local homes:**
 
-- Exterior walls in older homes in neighborhoods like McKennan Park or All Saints, where pipe placement does not always account for modern insulation standards
+- Exterior walls in older homes in older neighborhoods near downtown, where pipe placement does not always account for modern insulation standards
 - Crawl spaces and unheated garages
 - Cabinets on exterior walls (under kitchen or bathroom sinks)
 - Hose bibs and the pipes feeding them

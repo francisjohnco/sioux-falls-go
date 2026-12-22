@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Hardwood floors in older Sioux Falls neighborhoods like McKennan Park and All Saints have often been down for 50 years or more, and many of them still have decades of life left. The real question most homeowners face is not whether the wood is good, but whether refinishing it makes more sense than pulling it out. This article focuses entirely on that decision, so if you are still figuring out what floor to put down in the first place, start with the [New Floors in Sioux Falls, the Homeowner's Guide](/guides/flooring-guide-sioux-falls) and come back here when you know you have hardwood worth saving.
+Hardwood floors in the neighborhoods south of downtown have often been down for 50 years or more, and many of them still have decades of life left. The real question most homeowners face is not whether the wood is good, but whether refinishing it makes more sense than pulling it out. This article focuses entirely on that decision, so if you are still figuring out what floor to put down in the first place, start with the [New Floors in Sioux Falls, the Homeowner's Guide](/guides/flooring-guide-sioux-falls) and come back here when you know you have hardwood worth saving.
 
 ## When Hardwood Refinishing Actually Makes Sense
 

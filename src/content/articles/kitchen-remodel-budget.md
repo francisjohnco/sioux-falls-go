@@ -88,7 +88,7 @@ Common surprises in Sioux Falls homes include:
 - Water damage or mold behind the existing sink cabinet
 - Outdated wiring that cannot support modern appliances and needs upgrading
 - Subfloor damage that only appears after old flooring is removed
-- Cabinets that are not square to the walls (older homes in neighborhoods like McKennan Park and All Saints often have walls that have shifted over decades)
+- Cabinets that are not square to the walls (older homes in the neighborhoods south of downtown often have walls that have shifted over decades)
 
 An itemized bid is your main protection against vague surprise costs. A good bid breaks out materials from labor, lists each trade separately, and specifies what is and is not included. If a bid just gives you one total number, ask for the line items. If a contractor refuses, that tells you something important. See [How to Compare Kitchen Remodel Quotes](/guides/kitchen-remodel-quotes) for exactly what to look for and what questions to ask.
 

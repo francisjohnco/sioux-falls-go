@@ -107,4 +107,4 @@ A well-graded project should be obvious the first time it rains. Watch the water
 
 If you see water pooling against the house or running back toward the foundation, raise that with the contractor before the job is considered complete. Fixing grade is far easier before the forms come down and the site is cleaned up than six months later.
 
-Homeowners in older Sioux Falls neighborhoods like McKennan Park or All Saints sometimes discover that a replaced driveway or new patio has changed the drainage pattern for the whole yard. If your lot is small or the grade is subtle, it is worth asking the contractor to walk you through the drainage plan before work begins, not after.
+Homeowners in older Sioux Falls neighborhoods sometimes discover that a replaced driveway or new patio has changed the drainage pattern for the whole yard. If your lot is small or the grade is subtle, it is worth asking the contractor to walk you through the drainage plan before work begins, not after.

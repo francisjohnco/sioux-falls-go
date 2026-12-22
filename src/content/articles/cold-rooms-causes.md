@@ -38,7 +38,7 @@ Rooms without returns create pressure imbalances. The conditioned air gets pushe
 
 If the register has strong airflow and the room still stays cold, the problem is almost certainly the building envelope, and you keep going down the checklist.
 
-## Rooms Colder Than Others: Check What Is Above and Below
+## Rooms colder than others? Check above and below
 
 The room's location in the house tells you where to look first.
 

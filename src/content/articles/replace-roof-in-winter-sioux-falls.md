@@ -20,7 +20,7 @@ seo:
 
 Winter comes fast in Sioux Falls, and if your roof is failing in October or November, you are suddenly facing a question most homeowners never expected to have: can a roofer even do this job right now? The answer is yes, with real caveats, and the caveats matter. For the full picture of how roof work gets planned and paid for here, start with [Roof Repair and Replacement in Sioux Falls, the Complete Guide](/guides/roof-repair-replacement-sioux-falls).
 
-This article focuses specifically on what changes when temperatures drop, when waiting is genuinely fine, and when it is not.
+This article focuses specifically on what changes when temperatures drop, when waiting is fine, and when it is not.
 
 ## What Cold Weather Does to Shingles and Adhesives
 
@@ -38,13 +38,13 @@ Winter roofing in South Dakota is slower and more expensive for contractors to e
 
 Frozen decking is slippery. Crews work shorter daylight windows, since Sioux Falls sees roughly nine hours of daylight in December compared to fifteen in June. Cold affects tools, caulk, and sealants. All of this means a job that takes two days in August might take three or four in January.
 
-This is not an excuse to avoid winter work. It is just an honest reason why some roofers prefer not to take it, and why the ones who do deserve clear communication about their process.
+This is not an excuse to avoid winter work. It is just a plain reason why some roofers prefer not to take it, and why the ones who do deserve clear communication about their process.
 
 If you are getting the run-around from multiple contractors as winter approaches, you are not imagining it. Some roofers simply will not schedule new replacement jobs after a certain date. That is their call. What you should not do is sign with whoever shows up willing, without checking their credentials first.
 
 The City of Sioux Falls requires a building permit for shingle work, and any contractor doing that work must hold a city Residential Roofing and Repair Contractor license, backed by a $20,000 compliance bond and at least $300,000 in general liability insurance, according to the City of Sioux Falls Residential Roofing and Repair Contractor page. You can verify a contractor's license by calling Building Services at 605-367-8670. Season does not change that requirement.
 
-## Emergency Repairs and Tarps: When You Cannot Wait
+## Emergency repairs and tarps when you cannot wait
 
 Sometimes waiting until spring is not a choice. A leak into a finished room, or shingles peeling off in a November windstorm, is an emergency that needs an answer now.
 
@@ -66,7 +66,7 @@ Waiting is NOT fine in these situations:
 - Ice dams formed last winter and you have never addressed the underlying ventilation issue (see [Ice Dams on Sioux Falls Roofs, Prevention and Safe Fixes](/guides/ice-dams-sioux-falls-roof) for what causes them and how to fix it properly).
 - Your insurer has set a repair or replacement deadline tied to your claim.
 
-If you are unsure whether your situation is urgent, ask two roofers to look at it and give you an honest assessment in writing. Not a quote, an assessment. Any contractor worth hiring will tell you plainly whether something needs to happen now or whether spring is fine.
+If you are unsure whether your situation is urgent, ask two roofers to look at it and give you an straight assessment in writing. Not a quote, an assessment. Any contractor worth hiring will tell you plainly whether something needs to happen now or whether spring is fine.
 
 ## What to Ask a Roofer Taking a Winter Job
 

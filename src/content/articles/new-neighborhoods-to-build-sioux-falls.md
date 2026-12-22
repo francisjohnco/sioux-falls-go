@@ -28,7 +28,7 @@ If you are ready to build a custom home in Sioux Falls, one of the first real de
 
 One important caveat before you read any price or availability detail below: lots sell. What was available in spring 2026 may already be spoken for by the time you read this. Every figure in this article comes from reporting by SiouxFalls.Business in April 2026, and you should confirm current lot availability, pricing, and any neighborhood covenants directly with the developer before you make any decisions.
 
-## The Sanctuary: Northeast Sioux Falls's Most Active Premium Development
+## The Sanctuary in northeast Sioux Falls
 
 If you have been watching the Sioux Falls lot market at all, you have probably heard The Sanctuary come up. According to SiouxFalls.Business reporting from April 2026, this Deffenbaugh Homes development sits on roughly 200 acres in northeast Sioux Falls and includes 160 lots. The average lot list price was around $333,000 in spring 2026, and the development accounted for somewhere between 70 and 75 percent of all Sioux Falls lot sales above $200,000 during that period. Those numbers tell you something important: if you are shopping in the upper tier of the Sioux Falls lot market, there is a real chance your search starts and ends here.
 
@@ -46,7 +46,7 @@ Van Buskirk also has several other active developments worth knowing about. West
 
 For families with school-age kids, Willow Ridge near Fred Assam Elementary has an obvious draw. Confirm current school boundary assignments with the Sioux Falls School District before assuming a specific lot feeds a specific school, since boundaries do get adjusted as neighborhoods grow.
 
-## Empire Companies: Mixed-Use Options in SouthLoop and 57th Street
+## Empire Companies mixed-use options in SouthLoop and on 57th Street
 
 Empire Companies announced two distinct projects that are worth understanding if your lifestyle fits something other than a traditional single-family suburban lot. According to SiouxFalls.Business (April 2026), Empire is developing a 75-acre project off 57th Street between Highway 11 and Six Mile Road. The plan includes single-family homes, villas, townhomes, and twin homes, so there is a range of product types within a single development rather than one uniform lot style.
 
@@ -54,7 +54,7 @@ Empire is also behind SouthLoop, located off 69th Street and Sycamore Avenue, wh
 
 As with any development, check whether Empire's projects require you to use a specific builder or select from an approved list. Some developers tie lot purchases to their own construction arm or a short roster of preferred builders, and that affects how much flexibility you have on design and price.
 
-## The Bigger Picture: What the 2026 Market Is Telling You
+## What the 2026 market is telling you
 
 The Sioux Falls lot market in spring 2026 is active but showing signs of cooling from the pace of a year earlier. SiouxFalls.Business reported in April 2026 that the city had 604 single-family homes and townhomes under construction as of April 1, down from 821 at the same point in 2025. New residential construction value in the first quarter of 2026 came in at $23.8 million, compared to $32.3 million in the first quarter of 2025. Those are meaningful shifts, and they suggest that buyers have more negotiating room than they did at the peak, though premium lots in established developments like The Sanctuary were still moving quickly.
 

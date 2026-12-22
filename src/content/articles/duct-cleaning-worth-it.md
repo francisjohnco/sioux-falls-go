@@ -7,7 +7,7 @@ clusterRole: "support"
 relatedNeighborhoods: []
 relatedArticles: []
 relatedBusinesses: []
-embeddedFaqs: [{"question":"How do I know if my ducts actually need cleaning?","answer":"Look for visible debris blowing from registers, confirmed pest activity inside the ductwork, or a recent major remodel that produced heavy dust. If none of those apply, routine cleaning is usually not necessary."},{"question":"How long should duct cleaning take in a typical Sioux Falls home?","answer":"A thorough job on a standard single-family home typically takes two to four hours. A crew that finishes in under an hour almost certainly did not clean every branch line, so ask what specifically was done."},{"question":"Can I ask for before and after photos during duct cleaning?","answer":"Yes, and a reputable company should be willing to provide them. Ask ahead of time whether they photograph register interiors before and after the work so you have documentation the job was completed."},{"question":"Is duct cleaning a licensed trade in South Dakota?","answer":"Duct cleaning itself is not a licensed trade in South Dakota the way mechanical, electrical, and plumbing work are. That makes it important to ask about NADCA membership, get a written scope of work, and check reviews that specifically mention duct cleaning."},{"question":"Will duct cleaning help with my allergies or air quality?","answer":"It may help if the ducts had visible mold, pest contamination, or heavy debris buildup. For most homes without those conditions, other factors like filtration, humidity, and outdoor allergens have a bigger impact on indoor air quality than duct cleaning."}]
+embeddedFaqs: [{"question":"How do I know if my ducts actually need cleaning?","answer":"Look for visible debris blowing from registers, confirmed pest activity inside the ductwork, or a recent major remodel that produced heavy dust. If none of those apply, routine cleaning is usually not necessary."},{"question":"How long should duct cleaning take in a typical Sioux Falls home?","answer":"A thorough job on a standard single-family home typically takes two to four hours. A crew that finishes in under an hour almost certainly did not clean every branch line, so ask what specifically was done."},{"question":"Can I ask for before and after photos during duct cleaning?","answer":"Yes, and a good company should be willing to provide them. Ask ahead of time whether they photograph register interiors before and after the work so you have documentation the job was completed."},{"question":"Is duct cleaning a licensed trade in South Dakota?","answer":"Duct cleaning itself is not a licensed trade in South Dakota the way mechanical, electrical, and plumbing work are. That makes it important to ask about NADCA membership, get a written scope of work, and check reviews that specifically mention duct cleaning."},{"question":"Will duct cleaning help with my allergies or air quality?","answer":"It may help if the ducts had visible mold, pest contamination, or heavy debris buildup. For most homes without those conditions, other factors like filtration, humidity, and outdoor allergens have a bigger impact on indoor air quality than duct cleaning."}]
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
@@ -26,13 +26,13 @@ heroImageCredit:
 
 If you have ever gotten a quote for duct cleaning and wondered whether you actually need it, you are not alone. Sioux Falls homeowners have raised exactly that concern in reviews of local HVAC companies, describing situations where they paid for duct cleaning and the work did not seem to have been done at all. That is the kind of thing worth understanding before you hire anyone.
 
-For the broader picture on keeping your heating and cooling system in good shape, start with the [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls). This article focuses specifically on duct cleaning: when it is worth doing, what a legitimate job actually looks like, and how to protect yourself from paying for work that never happened.
+For the broader picture on keeping your heating and cooling system in good shape, start with the [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls). This article focuses specifically on duct cleaning: when it is worth doing, what a proper job looks like, and how to protect yourself from paying for work that never happened.
 
 ## When Air Duct Cleaning in Sioux Falls Actually Makes Sense
 
 Duct cleaning is not something most homes need on a regular schedule. The EPA has stated that duct cleaning has not been shown to prevent health problems and is not recommended as a routine service unless specific conditions exist. So the first question is whether your home actually has one of those conditions.
 
-Situations where cleaning is genuinely warranted include:
+Situations where cleaning is warranted include:
 
 - A recent major remodel that produced drywall dust, wood dust, or insulation debris
 - Visible mold growth inside the ducts or on other components of the HVAC system
@@ -40,7 +40,7 @@ Situations where cleaning is genuinely warranted include:
 - Visible debris blowing from supply registers when the fan runs
 - A new home purchase where the previous owners' habits are unknown and the ducts have never been cleaned
 
-Sioux Falls homes that sit on expansive clay soil also experience more settling and shifting over time, which can loosen duct connections in crawl spaces or basements. If a pest problem got into those gaps before they were sealed, that is a legitimate reason to clean and then seal.
+Sioux Falls homes that sit on expansive clay soil also experience more settling and shifting over time, which can loosen duct connections in crawl spaces or basements. If a pest problem got into those gaps before they were sealed, that is a real reason to clean and then seal.
 
 What is not a good reason: a salesperson calling with a low-priced special, or a technician suggesting it during a routine tune-up without pointing to something specific. If someone cannot show you why your ducts need cleaning, that is a signal to slow down.
 
@@ -55,13 +55,13 @@ Here is what a thorough job includes:
 - Cleaning of supply registers, return air grilles, and the air handler itself (blower, coil, and drain pan) if that is included in the scope
 - Inspection of duct connections and sealing of any obvious leaks found during the job
 
-The before-and-after photos that some Sioux Falls homeowners have specifically requested are a reasonable ask. A reputable company should be willing to photograph inside a few registers with a camera or phone before cleaning and again after, so you can see the difference. If a technician resists that request, ask yourself why.
+The before-and-after photos that some Sioux Falls homeowners have specifically requested are a reasonable ask. A good company should be willing to photograph inside a few registers with a camera or phone before cleaning and again after, so you can see the difference. If a technician resists that request, ask yourself why.
 
 You should also be able to see the debris collected. Truck-mounted systems collect everything in a canister on the vehicle, and a technician who is proud of their work will typically show you what came out.
 
 ## Red Flags That the Work Was Not Actually Done
 
-The concern that comes up most often in local homeowner reviews is paying for duct cleaning and having nothing look or feel different afterward. Sometimes that reflects a home with genuinely clean ducts that did not need the service. But sometimes it reflects a job that was not done.
+The concern that comes up most often in local homeowner reviews is paying for duct cleaning and having nothing look or feel different afterward. Sometimes that reflects a home with clean ducts that did not need the service. But sometimes it reflects a job that was not done.
 
 Signs the work may not have been completed properly:
 
@@ -92,7 +92,7 @@ For more on evaluating HVAC companies generally, [How to Choose an HVAC Company 
 
 ## What Duct Cleaning Will and Will Not Do for Your Home
 
-Homeowners sometimes expect duct cleaning to fix cold rooms, reduce allergy symptoms, or noticeably lower energy bills. It is worth being honest about what it can and cannot deliver.
+Homeowners sometimes expect duct cleaning to fix cold rooms, reduce allergy symptoms, or noticeably lower energy bills. It is worth being clear about what it can and cannot deliver.
 
 Duct cleaning can remove accumulated debris, improve airflow at registers that were partially blocked, and eliminate odors caused by mold or pest contamination. If your ducts had visible contamination from one of the situations listed above, a good cleaning is worth doing.
 

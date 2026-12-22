@@ -7,7 +7,7 @@ clusterRole: "support"
 relatedNeighborhoods: []
 relatedArticles: []
 relatedBusinesses: []
-embeddedFaqs: [{"question":"Can I add grab bars to my Sioux Falls bathroom without redoing the whole shower?","answer":"If your walls already have blocking or the bars can hit studs, yes. If not, adding them properly means opening the wall to install backing first. A contractor can probe the wall to find out what is there before you decide."},{"question":"Does widening a bathroom doorway in Sioux Falls require a permit?","answer":"Most likely yes. According to the City of Sioux Falls, structural work requires a building permit, and a licensed Residential Building Contractor must do the work within city limits. Confirm the specifics with City Building Services before starting."},{"question":"What is a curbless shower and is it hard to keep water contained?","answer":"A curbless or zero-threshold shower has no step or curb at the entry. Water is kept in by a correctly sloped floor and drain placement. When built with proper waterproofing and slope, they contain water reliably and are easier to enter safely."},{"question":"Should I talk to a doctor before planning an aging in place bathroom remodel?","answer":"Talking to both a doctor and an occupational therapist is worthwhile, especially if you or your partner have specific mobility, balance, or joint concerns. An occupational therapist can give you precise recommendations on grab bar heights, seat depth, and clearance before your contractor locks in the layout."},{"question":"Is a fold-down shower seat as sturdy as a built-in tiled bench?","answer":"A quality fold-down seat rated for the right weight load is sturdy for most users, but a built-in tiled bench is generally more robust and permanent. Both need to be anchored into blocking or framing, not just tile or drywall. Ask your contractor about weight ratings and anchoring before choosing."}]
+embeddedFaqs: [{"question":"Can I add grab bars to my Sioux Falls bathroom without redoing the whole shower?","answer":"If your walls already have blocking or the bars can hit studs, yes. If not, adding them properly means opening the wall to install backing first. A contractor can probe the wall to find out what is there before you decide."},{"question":"Does widening a bathroom doorway in Sioux Falls require a permit?","answer":"Most likely yes. According to the City of Sioux Falls, structural work requires a building permit, and a licensed Residential Building Contractor must do the work within city limits. Confirm the specifics with City Building Services before starting."},{"question":"What is a curbless shower and is it hard to keep water contained?","answer":"A curbless or zero-threshold shower has no step or curb at the entry. Water is kept in by a correctly sloped floor and drain placement. When built with proper waterproofing and slope, they contain water reliably and are easier to enter safely."},{"question":"Should I talk to a doctor before planning an aging in place bathroom remodel?","answer":"Talking to both a doctor and an occupational therapist is worthwhile, especially if you or your partner have specific mobility, balance, or joint concerns. An occupational therapist can give you precise recommendations on grab bar heights, seat depth, and clearance before your contractor locks in the layout."},{"question":"Is a fold-down shower seat as sturdy as a built-in tiled bench?","answer":"A quality fold-down seat rated for the right weight load is sturdy for most users, but a built-in tiled bench is generally heavier and permanent. Both need to be anchored into blocking or framing, not just tile or drywall. Ask your contractor about weight ratings and anchoring before choosing."}]
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-A bathroom that felt perfectly fine at 55 can become genuinely difficult at 70, often before you expect it. The good news is that most of the changes that make a bathroom safer and easier to use every day can be built into a remodel without making the room feel like a hospital wing. If you are already thinking about a remodel, [Remodeling a Bathroom in Sioux Falls, the Homeowner's Guide](/guides/bathroom-remodel-guide-sioux-falls) is the right place to start before you dig into this article.
+A bathroom that felt perfectly fine at 55 can become difficult at 70, often before you expect it. The good news is that most of the changes that make a bathroom safer and easier to use every day can be built into a remodel without making the room feel like a hospital wing. If you are already thinking about a remodel, [Remodeling a Bathroom in Sioux Falls, the Homeowner's Guide](/guides/bathroom-remodel-guide-sioux-falls) is the right place to start before you dig into this article.
 
 The couples who push through an aging in place bathroom remodel most successfully are the ones who plan for where they want to be in 15 to 20 years, not just where they are today. That mindset shapes every decision, from the floor tile you pick to whether the doorway gets a little wider.
 
@@ -34,7 +34,7 @@ For most older couples, the shower is the single highest-priority item in an acc
 
 A low-threshold or zero-threshold (curbless) shower eliminates that step entirely. Water is controlled through a slight floor pitch toward the drain and sometimes a small linear drain along one edge, rather than a curb you have to step over.
 
-These showers can be built with custom tile or with prefabricated systems. If you want to understand that trade-off in more detail, the [Tub to Shower Conversion, One Day Install or Custom Tile?](/guides/tub-to-shower-conversion) guide walks through both options honestly.
+These showers can be built with custom tile or with prefabricated systems. If you want to understand that trade-off in more detail, the [Tub to Shower Conversion, One Day Install or Custom Tile?](/guides/tub-to-shower-conversion) guide walks through both options.
 
 A few things worth discussing with your remodeler:
 
@@ -91,7 +91,7 @@ Sioux Falls goes through significant freeze-thaw cycles each winter, and the fro
 
 ## Wider Doorways and What It Actually Takes to Change One
 
-A standard interior door is 24 to 28 inches wide. A wheelchair requires a minimum of 32 inches of clear opening, and 36 is more comfortable. Even if neither of you uses a wheelchair now, a wider doorway is easier to navigate with a walker, a cane, or just carrying laundry.
+A standard interior door is 24 to 28 inches wide. A wheelchair requires a minimum of 32 inches of clear opening, and 36 is more comfortable. Even if neither of you uses a wheelchair now, a wider doorway is easier to get around with a walker, a cane, or just carrying laundry.
 
 Widening a doorway is a structural project. It may or may not involve a load-bearing wall, and that determination matters for how the opening is framed.
 

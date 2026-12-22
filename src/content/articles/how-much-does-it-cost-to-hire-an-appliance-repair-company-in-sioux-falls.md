@@ -50,4 +50,4 @@ Sioux Falls water runs hard, commonly in the 12.8-15 grains per gallon range, dr
 
 ## Getting a fair quote
 
-Ask whether the technician recommends repair or replacement and why. A good technician will be honest if a repair doesn't make financial sense given the appliance's age and the cost of replacement parts, rather than just completing whatever repair you initially asked for.
+Ask whether the technician recommends repair or replacement and why. A good technician will tell you if a repair doesn't make financial sense given the appliance's age and the cost of replacement parts, rather than just completing whatever repair you initially asked for.

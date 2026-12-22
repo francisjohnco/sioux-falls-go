@@ -55,4 +55,4 @@ Electrical service calls actually spike in Sioux Falls winters, and it's rarely 
 
 ## Getting a fair quote
 
-Ask whether the estimate assumes the panel is in good working condition or whether it could change once they open it up. An electrician who flags "this could run higher if the panel needs replacing too" upfront is giving you a more honest number than one who quotes a flat price with no caveats on an older home.
+Ask whether the estimate assumes the panel is in good working condition or whether it could change once they open it up. An electrician who flags "this could run higher if the panel needs replacing too" upfront is giving you a more realistic number than one who quotes a flat price with no caveats on an older home.

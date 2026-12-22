@@ -28,11 +28,11 @@ If one bedroom feels like a walk-in cooler while the living room is perfectly co
 
 ## Why Uneven Heating Is So Common in Sioux Falls
 
-Sioux Falls sits squarely in a humid continental climate, which means the same house faces both brutal winters and hot, humid summers. That temperature swing puts real stress on the building envelope, and comfort problems tend to get noticed most when it is 10 degrees outside and one room just will not warm up.
+The same Sioux Falls house faces bitter winters and hot, sticky summers. That temperature swing puts real stress on the building envelope, and comfort problems tend to get noticed most when it is 10 degrees outside and one room just will not warm up.
 
 A lot of uneven heating comes down to one of three things: the duct system is not delivering enough air to the right places, the room itself is leaking heat faster than the furnace can replace it, or the system was never properly sized and balanced to begin with.
 
-Older homes in neighborhoods like McKennan Park and All Saints often have duct systems that were designed decades ago, sometimes extended or modified by previous owners without a plan. Rooms at the end of long duct runs, rooms above a garage, and rooms with north-facing exposures tend to be the worst offenders.
+Older homes in older Sioux Falls neighborhoods often have duct systems that were designed decades ago, sometimes extended or modified by previous owners without a plan. Rooms at the end of long duct runs, rooms above a garage, and rooms with north-facing exposures tend to be the worst offenders.
 
 ## Start With the Ductwork and Registers
 
@@ -80,7 +80,7 @@ A good technician should do the following before recommending replacement:
 
 If a technician walks through the problem room, nods, and then immediately recommends a new furnace or a larger unit, that is a reason to pause. A bigger furnace does not fix a duct problem. It often makes uneven heating worse by short-cycling, heating some rooms too fast while leaving others behind.
 
-This is exactly the situation where getting a second opinion makes sense. The [When to Get a Second Opinion on an HVAC Repair](/guides/hvac-second-opinion) article explains what to ask for in writing and how to compare two quotes honestly.
+This is exactly the situation where getting a second opinion makes sense. The [When to Get a Second Opinion on an HVAC Repair](/guides/hvac-second-opinion) article explains what to ask for in writing and how to compare two quotes.
 
 If a technician cannot explain which specific part of the system is causing the cold room fix you need, ask them to walk you through their diagnosis step by step. A good explanation should make sense even if you have never touched a furnace.
 

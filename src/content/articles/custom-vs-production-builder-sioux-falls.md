@@ -76,7 +76,7 @@ You can also verify that a builder is licensed through the City of Sioux Falls. 
 
 The Sioux Empire Parade of Homes, which runs twice a year with homes open 1 to 5 PM on parade weekends, is one of the best ways to see multiple builders' work in a single weekend. Details are at siouxempireparadeofhomes.com. Walking through homes under construction, not just finished showpieces, tells you a lot about how a builder actually works. For tips on making the most of that experience, see [How to Use the Parade of Homes to Pick a Builder](/guides/parade-of-homes-sioux-falls-tips).
 
-## Semi-Custom Homes in Sioux Falls: The Middle Ground in Practice
+## Semi-custom homes in Sioux Falls, the middle ground
 
 Semi-custom homes in Sioux Falls dominate the new construction market because they balance efficiency with personalization. Most builders active in the city's growing subdivisions operate in this space.
 

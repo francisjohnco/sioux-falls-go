@@ -54,9 +54,9 @@ Ask your electrician or contractor upfront:
 
 If the answer to that last question is vague, that is worth pressing on before work starts.
 
-## Recessed Lighting: Placement Matters More Than Count
+## Recessed lighting placement matters more than count
 
-Homeowners often ask how many recessed lights they need. The honest answer is that placement matters more than quantity.
+Homeowners often ask how many recessed lights they need. The real answer is that placement matters more than quantity.
 
 Lights placed too close to the cabinets cast harsh shadows on the counter. Lights placed too far toward the center of the room light the floor well but miss the work surfaces entirely. A good rule of thumb is to position recessed cans so they aim at the front edge of the counter, not the middle of the room.
 
@@ -66,7 +66,7 @@ Adding recessed lights to an existing ceiling almost always involves new wiring,
 
 ## Pendants and Decorative Fixtures
 
-Pendants over an island or peninsula look great in every kitchen photo, and they can be genuinely useful over a breakfast bar or prep area. But they are task lighting only for the surface directly below them. They do not replace ambient or under-cabinet light.
+Pendants over an island or peninsula look great in every kitchen photo, and they can be useful over a breakfast bar or prep area. But they are task lighting only for the surface directly below them. They do not replace ambient or under-cabinet light.
 
 A few things to get right with pendants:
 
@@ -78,7 +78,7 @@ If new wiring is needed to place pendants where you want them, that is an electr
 
 ## Natural Light and What to Do When You Don't Have Much
 
-Sioux Falls kitchens in older neighborhoods like McKennan Park or All Saints sometimes have small windows above the sink and not much else. Dark kitchens feel smaller and push people toward too much artificial light that still doesn't feel right.
+Kitchens in older Sioux Falls neighborhoods sometimes have small windows above the sink and not much else. Dark kitchens feel smaller and push people toward too much artificial light that still doesn't feel right.
 
 If your remodel budget includes structural work, adding a window or enlarging an existing one makes a real difference. That is a building permit project according to the City of Sioux Falls. If structural changes are not in the budget, focus on maximizing what you have:
 

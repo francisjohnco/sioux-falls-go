@@ -36,9 +36,9 @@ Composite boards also expand and contract, but they're engineered to handle mois
 
 Both materials can get slippery in winter. Ask any contractor you're considering how they handle that, specifically whether the decking profile has a textured surface grip.
 
-## Wood Decking: What It Actually Takes to Maintain It
+## What wood decking takes to maintain
 
-Wood is the material most Sioux Falls homeowners grew up with, and it's genuinely beautiful when it's cared for. The honest answer is that it needs regular attention to stay that way.
+Wood is the material most Sioux Falls homeowners grew up with, and it's beautiful when it's cared for. The real answer is that it needs regular attention to stay that way.
 
 A wood deck needs to be cleaned, then stained or sealed on a regular cycle. Skipping even one cycle lets moisture in, and once moisture gets into end grain or a fastener hole, rot can follow. For more detail on that process, [Staining and Sealing a Wood Deck](/guides/deck-stain-seal) walks through timing, prep, and what to ask about products.
 
@@ -51,7 +51,7 @@ What maintenance looks like in practice:
 
 The payoff for that work is a natural look that's hard to replicate, and wood is repairable in a way composite isn't. A single bad board on a wood deck can be pulled and replaced without a color-match puzzle.
 
-## Composite Decking: Lower Upkeep, Different Trade-Offs
+## Composite decking has lower upkeep and different trade-offs
 
 Composite decking is not maintenance-free, but it is significantly lower maintenance than wood. You won't stain it, seal it, or sand it. Most homeowners clean composite with soap and water in the spring and call it done.
 

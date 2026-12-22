@@ -31,7 +31,7 @@ The diagnostic visit typically runs $75-$150, with total repair cost depending o
 
 ## Should I repair or replace an older appliance?
 
-A common guideline is that if repair costs exceed roughly half of replacement cost, or the appliance is near its typical lifespan, replacement often makes more financial sense. A trustworthy technician will tell you this honestly.
+A common guideline is that if repair costs exceed roughly half of replacement cost, or the appliance is near its typical lifespan, replacement often makes more financial sense. A trustworthy technician will tell you this.
 
 ## Does winter affect appliance performance?
 
@@ -43,4 +43,4 @@ Many Sioux Falls homeowners do, specifically to extend the lifespan of water hea
 
 ## Is a warranty on appliance repair work standard?
 
-Yes, most reputable companies warranty both parts and labor for a defined period. Ask specifically what's covered before agreeing to the repair.
+Yes, most good companies warranty both parts and labor for a defined period. Ask specifically what's covered before agreeing to the repair.

@@ -17,7 +17,7 @@ embeddedFaqs:
   - question: "Should tree services be ISA certified?"
     answer: "ISA (International Society of Arboriculture) certification indicates real training in proper tree care and is a meaningful signal, though experienced local companies without formal certification can also do excellent work."
   - question: "Is insurance more important for tree work than other home services?"
-    answer: "Given the genuine risk of property damage during large tree removal, falling limbs near a house, power lines, a neighbor's fence, verified insurance matters more here than for most home services."
+    answer: "Given the real risk of property damage during large tree removal, falling limbs near a house, power lines, a neighbor's fence, verified insurance matters more here than for most home services."
   - question: "Should I get multiple quotes for a large tree removal?"
     answer: "Yes, especially for anything involving trees near structures or power lines, since technique and equipment needs can vary significantly between companies and affect both safety and price."
 heroImage: "https://images.pexels.com/photos/7812847/pexels-photo-7812847.jpeg"

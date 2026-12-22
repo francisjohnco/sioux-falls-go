@@ -60,7 +60,7 @@ You cannot change where you are located, but you have real control over relevanc
 
 - Make your Google Business Profile complete: the right primary category, every service you offer, accurate hours (including holidays), real photos, and a clear description. Google says complete, accurate profiles are more likely to show up. Our [Google Business Profile Checklist](/guides/google-business-profile-checklist-sioux-falls) walks through it step by step.
 - Keep your name, address, and phone number identical everywhere they appear online.
-- Get listed and mentioned on trusted local sites, because those mentions feed prominence.
+- Get listed and mentioned on vetted local sites, because those mentions feed prominence.
 - Make sure your website states plainly what you do and where you do it, in the words customers use.
 
 The deep dive on this pillar is [Visibility, How Sioux Falls Customers Find Your Business](/guides/local-business-visibility-sioux-falls), and for the map results specifically, see [How to Show Up in the Google Map Pack in Sioux Falls](/guides/google-map-pack-sioux-falls).
@@ -78,7 +78,7 @@ Practical ways to build authority:
 - Display credentials clearly: licenses, certifications, years in business, associations.
 - Be part of the community in ways people can see, such as local events, sponsorships, and being quoted or featured by local media and guides.
 
-Authority also matters more than ever because of AI. When someone asks an AI assistant for a recommendation, it leans on what the web says about you: your site, your reviews, and what trusted local sources say. Clear, helpful content makes it easier for those tools to understand and recommend you. Read more in [Will ChatGPT and Google AI Recommend Your Business?](/guides/ai-search-local-business-recommendations) and [Authority, Why Customers Pick You Over the Next Name](/guides/local-business-authority-sioux-falls).
+Authority also matters more than ever because of AI. When someone asks an AI assistant for a recommendation, it leans on what the web says about you: your site, your reviews, and what vetted local sources say. Clear, helpful content makes it easier for those tools to understand and recommend you. Read more in [Will ChatGPT and Google AI Recommend Your Business?](/guides/ai-search-local-business-recommendations) and [Authority, Why Customers Pick You Over the Next Name](/guides/local-business-authority-sioux-falls).
 
 ## Pillar 3, Reputation Means Being Trusted
 
@@ -104,7 +104,7 @@ Retention turns a one-time job into a relationship, and a relationship into refe
 Simple ways to build retention:
 
 - Follow up after every job or visit to make sure everything is right.
-- Send reminders that are genuinely useful: a seasonal service, an annual checkup, a reorder.
+- Send reminders that are useful: a seasonal service, an annual checkup, a reorder.
 - Stay in touch with a short, helpful email or text a few times a year. [Email Marketing for Local Businesses That People Actually Open](/guides/email-marketing-for-local-businesses) shows how.
 - Ask for referrals directly, make it easy, and thank people who send them. See [How to Build a Referral Engine for a Local Business](/guides/referral-program-local-business).
 

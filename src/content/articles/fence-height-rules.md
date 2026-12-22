@@ -43,7 +43,7 @@ Questions worth asking when you call:
 
 Write down the name of the person you spoke with and the date. That note protects you if there is ever a dispute.
 
-## Front Yard Fence Height in Sioux Falls: Why Four Feet Matters
+## Why four feet matters for a front yard fence in Sioux Falls
 
 Four feet is shorter than most people picture when they think "fence." A four-foot fence is roughly chest height on an average adult, which means it provides a visual boundary without blocking sightlines the way a privacy panel would.
 
@@ -67,7 +67,7 @@ Mistakes corner-lot owners make:
 - Installing a fence and discovering after the fact that a sight-triangle setback applies
 - Skipping the survey and later finding the fence is on city right-of-way, not private property
 
-## Covenants: The Layer the City Does Not Tell You About
+## Neighborhood covenants the City does not tell you about
 
 City code is the floor, not the ceiling. Many Sioux Falls neighborhoods, including areas with active homeowners associations and older platted additions, have recorded covenants that set stricter rules than the City does.
 

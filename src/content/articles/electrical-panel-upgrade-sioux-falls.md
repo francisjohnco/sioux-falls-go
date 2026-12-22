@@ -66,7 +66,7 @@ Certain projects almost always prompt the question of whether the existing panel
 
 **Electric dryers or ranges.** Switching from gas to electric for either one means adding a 240-volt circuit and real load you weren't carrying before.
 
-None of these projects is unusual for Sioux Falls homeowners. All of them require an honest look at current panel capacity before the work starts.
+None of these projects is unusual for Sioux Falls homeowners. All of them require an hard look at current panel capacity before the work starts.
 
 ## Load Management as an Alternative (or a Delay)
 
@@ -78,7 +78,7 @@ Options worth asking about include:
 - **Subpanels** that distribute load without replacing the main service
 - **Removing unused or redundant circuits** to free up space
 
-These are not workarounds to skip a necessary upgrade. They are legitimate tools, and a good electrician will tell you whether they actually apply to your situation or whether a panel upgrade is genuinely the right path. Ask for the reasoning, not just the recommendation.
+These are not workarounds to skip a necessary upgrade. They are legitimate tools, and a good electrician will tell you whether they actually apply to your situation or whether a panel upgrade is the right path. Ask for the reasoning, not just the recommendation.
 
 ## Permits and What to Expect From the Process
 

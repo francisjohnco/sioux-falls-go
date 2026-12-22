@@ -81,7 +81,7 @@ If you work through all of these and still get water during major rain events, t
 
 If your window well is an egress well, meaning it serves a bedroom window that is sized as a code-required emergency exit, the stakes are higher in two ways.
 
-First, egress wells are bigger. A larger opening collects more water and needs a more robust drain system beneath it. A standard residential drain often undersizes these wells.
+First, egress wells are bigger. A larger opening collects more water and needs a heavier drain system beneath it. A standard residential drain often undersizes these wells.
 
 Second, the window itself is larger, which means more frame, more sealing surface, and more opportunity for water infiltration if the frame weathers or shifts.
 

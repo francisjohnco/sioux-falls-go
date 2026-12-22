@@ -25,7 +25,7 @@ Sioux Falls is one of the fastest-growing cities in the country, which means a l
 
 ## Get oriented downtown first
 
-Nearly everything in Sioux Falls radiates outward from Phillips Avenue and [Falls Park](/businesses/falls-park), the waterfall the city is named for. Spend an afternoon walking Phillips Avenue past the historic quartzite buildings, and you'll pass most of downtown's restaurants, the [SculptureWalk](/businesses/sculpturewalk) outdoor art exhibit, and a genuine sense of where things are relative to each other. It's the single best hour you can spend to stop feeling lost in a new city.
+Nearly everything in Sioux Falls radiates outward from Phillips Avenue and [Falls Park](/businesses/falls-park), the waterfall the city is named for. Spend an afternoon walking Phillips Avenue past the historic quartzite buildings, and you'll pass most of downtown's restaurants, the [SculptureWalk](/businesses/sculpturewalk) outdoor art exhibit, and a real sense of where things are relative to each other. It's the single best hour you can spend to stop feeling lost in a new city.
 
 ## Pick a neighborhood that fits how you live
 
@@ -33,7 +33,7 @@ If you're choosing where to live, our [neighborhood guides](/neighborhoods/downt
 
 ## Find local businesses you can actually trust
 
-The rest of this site exists for exactly this. Every business listed here has a real, checked rating, not just whoever paid for a listing. Start with our [restaurant](/restaurants-dining) and [home services](/home-services) directories when you need a place to eat or someone to fix something, and check the neighborhood pages for what's genuinely nearby before you commit to a gym, salon, or coffee shop three miles across town.
+The rest of this site exists for exactly this. Every business listed here has a real, checked rating, not just whoever paid for a listing. Start with our [restaurant](/restaurants-dining) and [home services](/home-services) directories when you need a place to eat or someone to fix something, and check the neighborhood pages for what's nearby before you commit to a gym, salon, or coffee shop three miles across town.
 
 ## Know what's coming up
 

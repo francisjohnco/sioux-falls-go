@@ -32,7 +32,7 @@ This article focuses specifically on bowing walls. For a broader look at keeping
 
 The clay-heavy soil common throughout Sioux Falls absorbs water and swells. When it dries out, it shrinks. That repeated cycle, season after season, builds lateral (sideways) pressure against your foundation walls.
 
-This is not abstract. Neighborhoods like McKennan Park and All Saints have older homes where clay soil has been cycling through wet and dry periods for decades. The cumulative pressure on those walls adds up over time.
+This is not abstract. the older central neighborhoods have older homes where clay soil has been cycling through wet and dry periods for decades. The cumulative pressure on those walls adds up over time.
 
 Poured concrete walls handle lateral loads differently than concrete block (CMU) walls. Block walls are more vulnerable because the mortar joints between blocks are weak points. Horizontal cracks in block walls are almost always a sign that the wall is bending at that joint, and they deserve immediate attention.
 

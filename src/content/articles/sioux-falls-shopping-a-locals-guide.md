@@ -15,7 +15,7 @@ seo:
   description: "Where Sioux Falls residents actually go for everyday needs, gifts, and specialty finds."
 embeddedFaqs:
   - question: "Are there good local options for gifts, or does everyone default to the mall?"
-    answer: "Sioux Falls has a genuine independent gift and specialty shop scene, particularly downtown, worth exploring before defaulting to mall-based options for gift shopping specifically."
+    answer: "Sioux Falls has a real independent gift and specialty shop scene, particularly downtown, worth exploring before defaulting to mall-based options for gift shopping specifically."
 heroImage: "https://images.pexels.com/photos/6540066/pexels-photo-6540066.jpeg"
 heroImageAlt: "A smiling woman in a pink jacket browses a cheerful shop window display on a sunny day."
 heroImageCredit:

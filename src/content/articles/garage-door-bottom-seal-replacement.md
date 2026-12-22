@@ -59,7 +59,7 @@ Before you buy anything, photograph your retainer from two angles and take that 
 
 ## Dealing With Uneven Floors
 
-An uneven garage floor is extremely common in older Sioux Falls homes, particularly in neighborhoods like McKennan Park and All Saints where foundations have shifted over decades of freeze-thaw cycling. A standard straight seal will bridge any gap in the middle or the edges without compressing evenly, leaving cold air channels that no seal replacement will fully fix.
+An uneven garage floor is extremely common in older Sioux Falls homes where foundations have shifted over decades of freeze-thaw cycling. A standard straight seal will bridge any gap in the middle or the edges without compressing evenly, leaving cold air channels that no seal replacement will fully fix.
 
 For floors that dip or rise by a quarter inch or more, consider these options:
 
@@ -91,7 +91,7 @@ Doing all three (bottom, sides, top) in one session rather than three separate t
 
 ## DIY vs. Calling a Pro in Sioux Falls
 
-Bottom seal replacement and weatherstripping are on the short list of garage door tasks that are genuinely safe for most homeowners. For a clear breakdown of what is safe to handle yourself and what is not, read [Garage Door Repairs You Should Never Do Yourself](/guides/garage-door-repairs-never-diy).
+Bottom seal replacement and weatherstripping are on the short list of garage door tasks that are safe for most homeowners. For a clear breakdown of what is safe to handle yourself and what is not, read [Garage Door Repairs You Should Never Do Yourself](/guides/garage-door-repairs-never-diy).
 
 For seal work specifically, here is how to decide:
 

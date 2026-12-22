@@ -42,7 +42,7 @@ Lateral groundwater and condensation require different answers. A contractor who
 
 For a full breakdown of what's happening in spring specifically, read [Why Your Basement Gets Wet in Spring](/guides/wet-basement-spring).
 
-## Start Outside: Grading, Gutters, and Downspouts
+## Start outside with grading, gutters and downspouts
 
 The most cost-effective basement waterproofing in Sioux Falls happens above ground.
 
@@ -60,7 +60,7 @@ These fixes cost little compared to any interior system and sometimes solve the 
 
 If water has already entered and caused damage to floors or contents, that's a separate problem that needs prompt attention. The [Water Damage in Your Sioux Falls Home, What to Do](/guides/water-damage-guide-sioux-falls) guide walks through the immediate steps.
 
-## Foundation Cracks: Which Ones Actually Need Attention
+## Which foundation cracks actually need attention
 
 Not every crack is a crisis, but some are.
 
@@ -121,7 +121,7 @@ Check your window wells for:
 
 For a complete look at window well drainage, covers, and egress requirements, see [Window Wells That Leak](/guides/window-wells).
 
-## Radon: What Sioux Falls Homeowners Need to Know
+## What Sioux Falls homeowners should know about radon
 
 This one is easy to skip because you can't see or smell radon. Don't skip it.
 

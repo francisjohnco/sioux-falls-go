@@ -45,7 +45,7 @@ What to skip:
 - **Boiling water poured directly into a porcelain sink.** Hot tap water is fine. Boiling water can crack older porcelain or loosen PVC glue joints.
 - **Wire coat hangers.** They scratch chrome finishes and can puncture older plastic drain arms.
 
-## Step-by-Step: Bathroom Sink Slow Drain Fix
+## Fixing a slow bathroom sink drain, step by step
 
 Work in this order. Stop when the clog clears rather than doing all of it unnecessarily.
 
@@ -67,7 +67,7 @@ Block the overflow hole (the small oval opening near the top of the sink basin) 
 **Step 6: Try a hand-crank snake.**
 If steps one through five have not worked, the clog is sitting further along the drain arm, past the P-trap. Feed the snake cable slowly into the drain until you feel resistance. Crank it clockwise, then pull back. Work patiently rather than forcing it.
 
-## Step-by-Step: Shower Drain Clogged with Hair
+## Clearing hair from a shower drain, step by step
 
 Shower drains collect hair fast because the drain cover sits flat at floor level, and there is no stopper to catch debris before it enters the pipe.
 
@@ -101,7 +101,7 @@ Call a plumber if you notice:
 - **A sulfur or sewage odor** coming up from the drain even when the fixture is not in use.
 - **A clog that returns within days** after you cleared it. Recurring clogs usually mean buildup on the pipe walls, a partial obstruction further down the line, or a venting issue. The article on [why drains keep clogging](/guides/why-do-my-drains-keep-clogging) covers the most common causes.
 
-In older Sioux Falls neighborhoods like McKennan Park and All Saints, homes with original cast-iron or galvanized drain lines often have rough interior surfaces that grab hair and mineral scale far more aggressively than modern PVC pipe. If your home is pre-1970 and clogs keep returning, the pipe condition itself may be the underlying issue.
+In the neighborhoods south of downtown, homes with original cast-iron or galvanized drain lines often have rough interior surfaces that grab hair and mineral scale far more aggressively than modern PVC pipe. If your home is pre-1970 and clogs keep returning, the pipe condition itself may be the underlying issue.
 
 ## How to Prevent Hair Clogs Going Forward
 

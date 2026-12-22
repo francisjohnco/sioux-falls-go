@@ -80,7 +80,7 @@ For a head-to-head comparison of LVP, laminate, and engineered hardwood, [LVP, L
 
 **Carpet directly on concrete** without a proper vapor barrier creates a mold situation. Many homeowners pull carpet out of a finished basement they just bought and find black mold underneath. If you want the warmth of carpet in a basement rec room, it needs a floating subfloor panel or at minimum a thick vapor barrier underneath, and you should understand that a wet event (a sump pump failure, a drain backup) means the carpet likely comes out.
 
-## Subfloor Panels: When They Make Sense
+## When subfloor panels make sense
 
 A floating subfloor panel, the kind with a plastic dimple mat on the bottom, lifts the finished floor off the concrete by about 3/4 inch. That air gap interrupts vapor drive and adds some warmth underfoot.
 

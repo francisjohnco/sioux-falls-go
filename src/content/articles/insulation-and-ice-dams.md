@@ -46,7 +46,7 @@ A contractor who does a thorough attic job should seal all of these before addin
 
 Sioux Falls homeowners have noted in reviews that the best attic crews explain what they found and show photos before and after. That is a reasonable thing to expect and ask for.
 
-## Attic Ventilation: The Second Half of the Fix
+## Attic ventilation is the second half of the fix
 
 Air sealing reduces how much heat gets into the attic. Attic ventilation removes whatever heat does get in, keeping the roof deck cold and even from ridge to eave.
 

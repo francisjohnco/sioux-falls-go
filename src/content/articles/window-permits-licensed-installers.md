@@ -37,7 +37,7 @@ The permit process exists so that an inspector can verify the work was done corr
 What to do before work starts:
 
 - Ask your contractor whether they will pull the permit, or whether they expect you to do it.
-- A reputable installer almost always pulls the permit themselves.
+- A good installer almost always pulls the permit themselves.
 - If a contractor suggests skipping the permit to save time or money, that is a reason to pause.
 
 Always confirm current permit requirements directly with City of Sioux Falls Building Services, since rules and processes can change.
@@ -78,7 +78,7 @@ A permit and inspection creates a checkpoint. An inspector is not evaluating you
 
 For more on what warranties actually promise and what to get in writing, see [Window Warranties, What They Really Cover](/guides/window-warranties). And if you are already noticing fog between panes or frost on glass after a replacement, [Window Condensation in Winter, When to Worry](/guides/window-condensation-winter) explains what each symptom typically means.
 
-## Egress Windows and Structural Work: A Special Case
+## Egress windows and structural work are a special case
 
 If your project involves a basement egress window, the permit and license picture is different from a standard replacement. Cutting or enlarging an opening in a foundation or exterior wall is structural work, and that is true whether the opening is in the basement or anywhere else in the house.
 

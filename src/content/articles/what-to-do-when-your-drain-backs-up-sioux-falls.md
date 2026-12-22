@@ -40,7 +40,7 @@ A drain backing up is stressful, and the first few minutes matter. The right mov
 
 Treat it as an emergency when sewage is coming up in a floor drain, tub, or toilet, when more than one fixture is affected, when water is spreading toward finished space or near electrical equipment, or when the house has no working toilet.
 
-A single slow sink or one clogged toilet can usually wait for a normal appointment, and a plunger may help in the meantime. When in doubt, call and describe what you see. A good dispatcher will tell you honestly which category it sounds like.
+A single slow sink or one clogged toilet can usually wait for a normal appointment, and a plunger may help in the meantime. When in doubt, call and describe what you see. A good dispatcher will tell you straight which category it sounds like.
 
 ## While You Wait for the Technician
 

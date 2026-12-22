@@ -45,7 +45,7 @@ MERV stands for Minimum Efficiency Reporting Value. The higher the number, the s
 
 The problem with chasing the highest MERV number is airflow. Your furnace blower is sized for a specific static pressure, and a dense MERV 13 or 16 filter in a system designed for a MERV 8 forces the blower to work harder. Over time that strains the motor and can cause the heat exchanger to run hotter than it should.
 
-For most homes in Sioux Falls, a pleated MERV 8 is the honest best answer. If you have pets or allergies, a MERV 11 is reasonable. If your system has a 4-inch or 5-inch media cabinet, those thicker filters are engineered to handle higher MERV ratings without hurting airflow, so a MERV 11 or MERV 13 in that cabinet is fine.
+For most homes in Sioux Falls, a pleated MERV 8 is the best answer. If you have pets or allergies, a MERV 11 is reasonable. If your system has a 4-inch or 5-inch media cabinet, those thicker filters are engineered to handle higher MERV ratings without hurting airflow, so a MERV 11 or MERV 13 in that cabinet is fine.
 
 ## How Often to Change Filters in Sioux Falls Seasons
 
@@ -58,7 +58,7 @@ A more realistic Sioux Falls schedule looks like this:
 - **1-inch pleated MERV 8, one person, no pets:** Every 60 days during heating season, every 90 days in summer when only the AC fan runs intermittently.
 - **1-inch pleated MERV 8, multiple people or one pet:** Every 30 to 45 days during heating season.
 - **1-inch pleated MERV 8, multiple pets or someone with allergies:** Every 20 to 30 days.
-- **4-inch or 5-inch media filter:** Every 6 to 12 months, depending on pets and dust load. These are genuinely designed to last longer.
+- **4-inch or 5-inch media filter:** Every 6 to 12 months, depending on pets and dust load. These are designed to last longer.
 
 Pull the filter out and hold it up to a light. If you can't see light through it, it needed to go last week. That is a faster check than any calendar.
 
@@ -68,7 +68,7 @@ A few local situations will shorten filter life noticeably and are worth knowing
 
 The Big Sioux Aquifer supplies Sioux Falls with hard water, measuring roughly 12 to 15 grains per gallon of hardness. That hardness does not directly hit your filter, but if you have a whole-home humidifier running in winter (common here because heated South Dakota air gets very dry), and the humidifier is not maintained, mineral dust can enter the air stream and load up your filter faster than normal.
 
-Clay soil is common in older Sioux Falls neighborhoods like McKennan Park and All Saints. If you have ever done any yard work, garden edging, or basement work in a clay-heavy yard, fine clay particles work their way in. During a remodel or any work that opens walls, change your filter the day the work is done and again 30 days later regardless of your normal schedule. The [Is Duct Cleaning Worth It? What to Expect](/guides/duct-cleaning-worth-it) article covers what else remodeling dust does to your system.
+Clay soil is common in older neighborhoods near downtown. If you have ever done any yard work, garden edging, or basement work in a clay-heavy yard, fine clay particles work their way in. During a remodel or any work that opens walls, change your filter the day the work is done and again 30 days later regardless of your normal schedule. The [Is Duct Cleaning Worth It? What to Expect](/guides/duct-cleaning-worth-it) article covers what else remodeling dust does to your system.
 
 Pets are the other big factor. Pet dander is light enough to stay airborne for hours, and in a home with two or more shedding animals, a 1-inch MERV 8 filter can look fully loaded in three weeks during winter when windows stay closed.
 
