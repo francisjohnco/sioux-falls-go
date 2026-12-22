@@ -15,7 +15,7 @@ seo:
   description: "Real price ranges for mowing, fertilization, and lawn treatment in Sioux Falls, and why our clay soil affects the math."
 embeddedFaqs:
   - question: "Is weekly mowing cheaper if I sign a season-long contract?"
-    answer: "Often yes — many Sioux Falls lawn care companies offer a modest discount for a full-season commitment compared to paying per visit, though it's worth confirming what happens if you need to cancel mid-season."
+    answer: "Often yes, many Sioux Falls lawn care companies offer a modest discount for a full-season commitment compared to paying per visit, though it's worth confirming what happens if you need to cancel mid-season."
   - question: "Does aeration cost extra, or is it usually bundled?"
     answer: "Aeration is typically a separate service from routine mowing, usually billed once or twice a year rather than as part of a weekly plan."
   - question: "Why do some quotes include soil testing and others don't?"
@@ -35,14 +35,14 @@ Weekly mowing for an average Sioux Falls residential lot typically runs $35-$60 
 
 ## Why Sioux Falls's clay soil affects the cost
 
-Much of the Sioux Falls area sits on expansive clay soil, which compacts more easily than sandy or loamy soil and drains less efficiently. That's part of why aeration is recommended more consistently here than in regions with naturally looser soil — compacted clay makes it harder for grass roots to access water and nutrients, which can mean more fertilization needed to get the same results.
+Much of the Sioux Falls area sits on expansive clay soil, which compacts more easily than sandy or loamy soil and drains less efficiently. That's part of why aeration is recommended more consistently here than in regions with naturally looser soil. Compacted clay makes it harder for grass roots to access water and nutrients, which can mean more fertilization needed to get the same results.
 
 ## What actually moves the price
 
 - **Lot size and lawn complexity.** More flower beds, slopes, and obstacles increase mowing time.
-- **Whether you want organic or synthetic treatment programs** — organic options often cost more per application.
+- **Whether you want organic or synthetic treatment programs** organic options often cost more per application.
 - **Contract length.** Season-long agreements sometimes come with modest per-visit savings versus one-off bookings.
 
 ## Getting a fair quote
 
-Ask whether the fertilization program is based on a soil test or a generic schedule. A company that tests your specific soil before recommending treatments is working from real data about your lawn, not a one-size-fits-all program — which matters more here given how variable clay soil conditions can be even within the same neighborhood.
+Ask whether the fertilization program is based on a soil test or a generic schedule. A company that tests your specific soil before recommending treatments is working from real data about your lawn, not a one-size-fits-all program, which matters more here given how variable clay soil conditions can be even within the same neighborhood.

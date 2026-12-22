@@ -24,9 +24,9 @@ heroImageCredit:
 
 **Introducing the Sioux Falls Spotlight Postcard: A Smarter Way to Reach Local Homes** **with Direct Mail**
 
-If you’re a local business owner in Sioux Falls, you know that standing out in a crowded market takes more than just a great product or service—it takes smart, strategic visibility. That’s where the Sioux Falls Spotlight Postcard comes in.
+If you’re a local business owner in Sioux Falls, you know that standing out in a crowded market takes more than just a great product or service. It takes smart, strategic visibility. That’s where the Sioux Falls Spotlight Postcard comes in.
 
-This isn’t your typical direct mail campaign. It’s a community-powered, cost-effective way to get your business into the hands—and homes—of 5,000 local residents, all while building trust and boosting your brand.
+This isn’t your typical direct mail campaign. It’s a community-powered, cost-effective way to get your business into the hands, and homes, of 5,000 local residents, all while building trust and boosting your brand.
 
 **What Is the Sioux Falls Spotlight Postcard?**
 
@@ -38,7 +38,7 @@ Each participating business gets a dedicated space on the postcard, complete wit
 
 Traditional direct mail campaigns can be expensive and time-consuming, often requiring significant investment in design, printing, and postage. The Sioux Falls Spotlight Postcard offers a smarter alternative:
 
-• **Cost-Effective:** By sharing the postcard with other local businesses, you benefit from economies of scale. Our participants typically pay 60–90% less than they would for a solo direct mail campaign. 
+• **Cost-Effective:** By sharing the postcard with other local businesses, you benefit from economies of scale. Our participants typically pay 60 to 90% less than they would for a solo direct mail campaign. 
 
 • **Built-In Credibility:** Being featured alongside other trusted local businesses enhances your brand’s credibility. It’s a form of social proof that can increase consumer trust and response rates.
 

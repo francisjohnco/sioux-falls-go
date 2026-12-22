@@ -15,7 +15,7 @@ seo:
   description: "Where Sioux Falls residents actually go for everyday needs, gifts, and specialty finds."
 embeddedFaqs:
   - question: "Are there good local options for gifts, or does everyone default to the mall?"
-    answer: "Sioux Falls has a genuine independent gift and specialty shop scene, particularly downtown — worth exploring before defaulting to mall-based options for gift shopping specifically."
+    answer: "Sioux Falls has a genuine independent gift and specialty shop scene, particularly downtown, worth exploring before defaulting to mall-based options for gift shopping specifically."
 heroImage: "https://images.pexels.com/photos/6540066/pexels-photo-6540066.jpeg"
 heroImageAlt: "A smiling woman in a pink jacket browses a cheerful shop window display on a sunny day."
 heroImageCredit:
@@ -28,15 +28,15 @@ For Sioux Falls residents, building a real mental map of where to shop for diffe
 
 ## Everyday needs
 
-The Empire Mall district covers most practical, everyday retail needs efficiently — the reasonable default for routine shopping.
+The Empire Mall district covers most practical, everyday retail needs efficiently. The reasonable default for routine shopping.
 
 ## Gifts and specialty finds
 
-Downtown's independent shops are where Sioux Falls's real retail character shows up — worth the extra stop when shopping for something with more personality than a standard mall find, especially for gifts.
+Downtown's independent shops are where Sioux Falls's real retail character shows up, worth the extra stop when shopping for something with more personality than a standard mall find, especially for gifts.
 
 ## Specialty and niche retailers
 
-Beyond general shopping, Sioux Falls supports a range of specialty retailers — pet supplies, local crafts, specific hobbies — often locally owned and worth seeking out directly rather than defaulting to online-only options.
+Beyond general shopping, Sioux Falls supports a range of specialty retailers, pet supplies, local crafts, specific hobbies, often locally owned and worth seeking out directly rather than defaulting to online-only options.
 
 ## A practical local approach
 

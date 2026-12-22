@@ -11,7 +11,7 @@ publishedAt: 2026-08-31
 updatedAt: 2026-08-31
 seo:
   title: "New to Sioux Falls? Here's Where to Start"
-  description: "A welcome guide for anyone new to Sioux Falls — neighborhoods to know, how to get oriented downtown, and where to start finding local businesses you can trust."
+  description: "A welcome guide for anyone new to Sioux Falls. Neighborhoods to know, how to get oriented downtown, and where to start finding local businesses you can trust."
 embeddedFaqs:
   - question: "What's the best way to get oriented in Sioux Falls quickly?"
     answer: "Start downtown along Phillips Avenue and Falls Park. Nearly everything else in the city radiates out from there, and it's the most walkable stretch to get a feel for the place."
@@ -37,8 +37,8 @@ The rest of this site exists for exactly this. Every business listed here has a 
 
 ## Know what's coming up
 
-Sioux Falls runs on a real seasonal rhythm — farmers markets and free outdoor concerts all summer, Oktoberfests and craft markets every fall. Our [events page](/events) tracks what's actually happening in the weeks ahead, not a stale list from last year.
+Sioux Falls runs on a real seasonal rhythm. Farmers markets and free outdoor concerts all summer, Oktoberfests and craft markets every fall. Our [events page](/events) tracks what's actually happening in the weeks ahead, not a stale list from last year.
 
 ## The short version
 
-Walk downtown first. Pick a neighborhood based on what you actually want, not just what shows up first in a search. And bookmark this site for anything you need done around the house or a place to eat — everything here has been checked, not just listed.
+Walk downtown first. Pick a neighborhood based on what you actually want, not just what shows up first in a search. And bookmark this site for anything you need done around the house or a place to eat. Everything here has been checked, not just listed.

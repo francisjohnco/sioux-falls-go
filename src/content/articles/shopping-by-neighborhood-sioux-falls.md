@@ -15,7 +15,7 @@ seo:
   description: "A neighborhood breakdown of Sioux Falls retail, beyond the Empire Mall and downtown."
 embeddedFaqs:
   - question: "Are there retail options growing outside the two main hubs?"
-    answer: "Yes — Sioux Falls's expanding southeast side in particular has seen real retail growth alongside its residential development, beyond the traditional Empire Mall and downtown hubs."
+    answer: "Yes, Sioux Falls's expanding southeast side in particular has seen real retail growth alongside its residential development, beyond the traditional Empire Mall and downtown hubs."
 heroImage: "https://images.pexels.com/photos/40842655/pexels-photo-40842655.jpeg"
 heroImageAlt: "Shoppers stroll past a brick-fronted bakery and boutiques on a tree-lined neighborhood street in autumn."
 heroImageCredit:
@@ -36,8 +36,8 @@ A genuinely distinct independent retail scene, benefiting from the same ongoing 
 
 ## The growing southeast side
 
-As one of Sioux Falls's fastest-growing areas, the southeast side has seen real retail development alongside its residential expansion — an increasingly practical option for residents in that part of the metro rather than always defaulting to the mall district or downtown.
+As one of Sioux Falls's fastest-growing areas, the southeast side has seen real retail development alongside its residential expansion. An increasingly practical option for residents in that part of the metro rather than always defaulting to the mall district or downtown.
 
 ## Why it's worth knowing your own area's options
 
-Sioux Falls's growth means retail options increasingly exist closer to home than they did even a few years ago — worth checking what's actually nearby before defaulting to a longer trip out of habit.
+Sioux Falls's growth means retail options increasingly exist closer to home than they did even a few years ago, worth checking what's actually nearby before defaulting to a longer trip out of habit.

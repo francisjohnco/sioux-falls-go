@@ -26,19 +26,19 @@ heroImageCredit:
 
 _Explore Big Fun on a Small Budget_
 
-Sioux Falls isn’t just a growing city—it’s a **hidden playground** for locals and visitors who know where to look. Whether you’re exploring for the first time or you’ve called this city home for decades, there’s something magical about discovering just how much **you can do for free**.
+Sioux Falls isn’t just a growing city. It’s a **hidden playground** for locals and visitors who know where to look, whether you’re exploring for the first time or you’ve called this city home for decades, there’s something magical about discovering just how much **you can do for free**.
 
 No tickets. No entry fees. No stress.
 
 Just fresh air, rich culture, and unforgettable moments.
 
-Below is your **ultimate guide** to the best free things to do in Sioux Falls—curated to **retire every generic “Top 10” list** out there. Bookmark this. Share it. Let’s explore like legends.
+Below is your **ultimate guide** to the best free things to do in Sioux Falls. Curated to **retire every generic “Top 10” list** out there. Bookmark this. Share it. Let’s explore like legends.
 
 ### **1\. Wander Through Falls Park**
 
 Let’s start with the crown jewel.
 
-Falls Park is the heartbeat of Sioux Falls—**123 acres** of scenic walking trails, observation towers, historic ruins, and the iconic triple waterfall that gave our city its name.
+Falls Park is the heartbeat of Sioux Falls. **123 acres** of scenic walking trails, observation towers, historic ruins, and the iconic triple waterfall that gave our city its name.
 
 • Bring a picnic and enjoy sunset by the falls
 
@@ -46,31 +46,31 @@ Falls Park is the heartbeat of Sioux Falls—**123 acres** of scenic walking tra
 
 • Snap Instagram-worthy shots from the five-story tower
 
-**Pro Tip:** Visit in winter for the **Falls Park Winter Wonderland** —a holiday light display that’s pure magic.
+**Pro Tip:** Visit in winter for the **Falls Park Winter Wonderland** a holiday light display that’s pure magic.
 
 ### **2\. Walk the SculptureWalk in Downtown**
 
-Art should be everywhere—and in Sioux Falls, it is.
+Art should be everywhere, and in Sioux Falls, it is.
 
 **SculptureWalk** is a rotating outdoor art exhibit that stretches through Downtown, featuring dozens of sculptures from local and international artists.
 
 • Family-friendly scavenger hunt opportunity
 
-• Changes every year—always something new
+• Changes every year, always something new
 
 • Bonus: Many shops downtown participate in Sioux Falls Go giveaways and deals. Look for “Gives Back” stickers!
 
 ### **3\. Tour the Historic Cathedral District**
 
-Step into history with a self-guided stroll through the **Cathedral Historic District** , where timeless architecture and storytelling meet.
+Step into history with a self-guided stroll through the **Cathedral Historic District**, where timeless architecture and storytelling meet.
 
-• Don’t miss **St. Joseph Cathedral** , one of the most stunning churches in the region
+• Don’t miss **St. Joseph Cathedral**, one of the most stunning churches in the region
 
 • Nearby, explore the **Old Courthouse Museum** (also free) for a deeper dive into Sioux Falls’ past
 
 ### **4\. Attend a Free Outdoor Concert or Movie**
 
-Keep an eye on community calendars—Sioux Falls is known for its **free entertainment under the stars**.
+Keep an eye on community calendars. Sioux Falls is known for its **free entertainment under the stars**.
 
 • **Levitt at the Falls** hosts dozens of free concerts all summer
 
@@ -80,13 +80,13 @@ Keep an eye on community calendars—Sioux Falls is known for its **free enterta
 
 ### **5\. Bike or Walk the Big Sioux River Greenway**
 
-Stretching over **34 miles** , the Greenway is the city’s best-kept secret for peaceful connection with nature.
+Stretching over **34 miles**, the Greenway is the city’s best-kept secret for peaceful connection with nature.
 
 • Start near Cherry Rock Park and make your way toward Falls Park
 
 • Great for bikes, rollerblades, or a leisurely afternoon walk
 
-• Keep your eyes peeled for local wildlife—it’s more active than you think
+• Keep your eyes peeled for local wildlife. It’s more active than you think
 
 ### **6\. Enjoy the Visual Arts Center (Inside Washington Pavilion)**
 
@@ -96,7 +96,7 @@ While some areas of the Pavilion require paid tickets, the **Visual Arts Center*
 
 • A perfect indoor activity for colder months
 
-• Bonus: Walk through the atrium—it often hosts pop-up events and local showcases
+• Bonus: Walk through the atrium. It often hosts pop-up events and local showcases
 
 ### **7\. Relax at Terrace Park’s Japanese Gardens**
 
@@ -106,7 +106,7 @@ Tucked away in the heart of the city, the **Japanese Gardens at Terrace Park** a
 
 • Perfect for engagement photos or quiet reflection
 
-• Don’t forget to explore the rest of Terrace Park—it’s a treasure trove of open space
+• Don’t forget to explore the rest of Terrace Park. It’s a treasure trove of open space
 
 ### **8\. Experience Art at the First Friday Art Walk**
 
@@ -122,11 +122,11 @@ Every first Friday of the month, Downtown Sioux Falls transforms into an art gal
 
 Learn something new at one of these **free museums** :
 
-• **Old Courthouse Museum** – Three floors of fascinating local history
+• **Old Courthouse Museum** Three floors of fascinating local history
 
-• **Pettigrew Home & Museum** – Step inside the 1889 home of South Dakota’s first senator
+• **Pettigrew Home & Museum** Step inside the 1889 home of South Dakota’s first senator
 
-• **The Veteran’s Memorial Park** – A moving outdoor space honoring local service members
+• **The Veteran’s Memorial Park** A moving outdoor space honoring local service members
 
 ### **10\. Discover Sioux Falls Murals and Hidden Alleys**
 
@@ -136,22 +136,22 @@ Downtown Sioux Falls is filled with colorful surprises.
 
 • Check out the alley behind CH Patisserie for creative gems
 
-• Many are created or sponsored by local artists and small businesses—support them when you can!
+• Many are created or sponsored by local artists and small businesses. Support them when you can!
 
 ## **Bonus: Tap into VIP Freebies with Sioux Falls Go**
 
-If you’re not signed up for the **Local Legends VIP list** , you’re missing out.
+If you’re not signed up for the **Local Legends VIP list**, you’re missing out.
 
-• Get exclusive invites to **giveaways, flash deals** , and local perks
+• Get exclusive invites to **giveaways, flash deals**, and local perks
 
 • Support Community Champion businesses that give back to Sioux Falls
 
-• Receive a free weekly update of things to do, explore, and win—all curated by locals
+• Receive a free weekly update of things to do, explore, and win, all curated by locals
 
 [[**Join the Local Legends VIP list here**]](/guides/local-legends-the-heartbeat-of-sioux-falls)
 
 It’s free. It’s fun. It’s how locals live like legends.
 
-**Sioux Falls is More Than a Place—It’s a Treasure Map**
+**Sioux Falls is More Than a Place, It’s a Treasure Map**
 
 And now, you have it.

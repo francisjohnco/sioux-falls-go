@@ -22,4 +22,4 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-_Content pending — this page relied on a dynamic shortcode not captured in the export. See migration report._
+_Content pending, this page relied on a dynamic shortcode not captured in the export. See migration report._

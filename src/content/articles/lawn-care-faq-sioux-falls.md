@@ -12,14 +12,14 @@ publishedAt: 2024-04-19
 updatedAt: 2024-04-19
 seo:
   title: "Sioux Falls Lawn Care FAQ | Sioux Falls Go"
-  description: "Answers to the lawn care questions Sioux Falls homeowners ask most — soil, seasonal timing, and cost."
+  description: "Answers to the lawn care questions Sioux Falls homeowners ask most. Soil, seasonal timing, and cost."
 heroImage: "/images/stock/lawn-mower.jpg"
 heroImageAlt: "A blue and white push lawn mower sits on freshly cut green grass beneath a partly cloudy sky."
 ---
 
 ## Why is Sioux Falls soil harder on lawns than other places?
 
-Much of the area sits on expansive clay soil, which compacts easily and drains less efficiently than sandy or loamy soil — that's why aeration and soil-aware fertilization programs matter more here than generic national lawn advice accounts for.
+Much of the area sits on expansive clay soil, which compacts easily and drains less efficiently than sandy or loamy soil. That's why aeration and soil-aware fertilization programs matter more here than generic national lawn advice accounts for.
 
 ## How much does weekly mowing cost?
 
@@ -35,7 +35,7 @@ Fall is generally considered the stronger window for cool-season grasses common 
 
 ## Do I need a licensed company for weed and pest treatments?
 
-The company should be properly licensed for chemical application under South Dakota regulations — worth confirming directly if their services include pesticide or herbicide treatments.
+The company should be properly licensed for chemical application under South Dakota regulations, worth confirming directly if their services include pesticide or herbicide treatments.
 
 ## Is a full-season contract worth it over paying per visit?
 

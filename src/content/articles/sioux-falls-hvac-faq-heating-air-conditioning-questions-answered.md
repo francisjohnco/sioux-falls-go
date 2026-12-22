@@ -45,8 +45,8 @@ Regular maintenance improves efficiency, prevents breakdowns, and extends system
 
 Most systems last:
 
-  * Furnaces: 15–20 years
-  * Air conditioners: 10–15 years
+  * Furnaces: 15 to 20 years
+  * Air conditioners: 10 to 15 years
 
 You may need replacement if your system:
 
@@ -73,8 +73,8 @@ An inspection can identify the issue and restore comfort.
 
 Costs vary based on the problem, but typical ranges include:
 
-  * Minor repairs: $100–$300
-  * Moderate repairs: $300–$700
+  * Minor repairs: $100 to $300
+  * Moderate repairs: $300 to $700
   * Major repairs: $700+
 
 Always request a written estimate before approving work.

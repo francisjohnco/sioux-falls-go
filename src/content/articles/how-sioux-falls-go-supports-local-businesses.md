@@ -26,7 +26,7 @@ Running a local business in Sioux Falls today isn’t simple.
 
 You’re competing against national brands with huge marketing budgets, online marketplaces built to dominate search results, and customers who expect instant answers before they ever walk through your door.
 
-Meanwhile, you’re handling scheduling, employees, inventory, service calls, and daily problems that can’t wait. Marketing often becomes something you know you should do — but rarely have the time or clarity to do consistently.
+Meanwhile, you’re handling scheduling, employees, inventory, service calls, and daily problems that can’t wait. Marketing often becomes something you know you should do, but rarely have the time or clarity to do consistently.
 
 **Sioux Falls Go exists to help solve the visibility problem first.**
 
@@ -36,7 +36,7 @@ We believe good businesses shouldn’t struggle just because they aren’t const
 
 Many platforms simply create a profile and wait for someone to search.
 
-But most customers don’t search for a business until they urgently need one — and by then, they choose whoever looks familiar.
+But most customers don’t search for a business until they urgently need one, and by then, they choose whoever looks familiar.
 
 Sioux Falls Go helps build that familiarity before the moment of need.
 
@@ -67,7 +67,7 @@ Sioux Falls Go helps your business become that choice.
 
 Online marketing often stays online.
 
-But local business success happens offline — in conversations, recommendations, and repeated exposure.
+But local business success happens offline. In conversations, recommendations, and repeated exposure.
 
 Our platform connects the digital introduction to real-world awareness. Residents discover businesses while engaging with their city, not while scrolling past ads.
 
@@ -93,7 +93,7 @@ What we provide is the foundation those efforts depend on: **local awareness and
 
 Once people recognize your business, every other form of marketing becomes more effective. Instead of convincing strangers, you’re reinforcing a name they already know.
 
-That’s why many businesses naturally strengthen their online presence after joining — the attention now has direction.
+That’s why many businesses naturally strengthen their online presence after joining. The attention now has direction.
 
 ## Built for Sioux Falls
 
@@ -107,7 +107,7 @@ By helping residents discover and remember these businesses, we help keep commer
   
 Claim Your Spot
 
-If you want more than random clicks — if you want local customers who already trust you before they contact you — Sioux Falls Go was built for that.
+If you want more than random clicks, if you want local customers who already trust you before they contact you, Sioux Falls Go was built for that.
 
 We introduce your business to the community, highlight what makes you different, and connect you with people actively choosing local first.
 

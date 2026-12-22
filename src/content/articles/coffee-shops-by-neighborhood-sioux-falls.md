@@ -15,9 +15,9 @@ seo:
   description: "A neighborhood-by-neighborhood look at where Sioux Falls locals actually get their coffee."
 embeddedFaqs:
   - question: "Is downtown really the only neighborhood with good coffee options?"
-    answer: "No — downtown has the highest concentration, but established neighborhoods throughout the metro have their own well-regarded local spots worth exploring."
+    answer: "No, downtown has the highest concentration, but established neighborhoods throughout the metro have their own well-regarded local spots worth exploring."
   - question: "Do neighborhood coffee shops differ much from downtown ones in character?"
-    answer: "Often yes — neighborhood shops tend to lean more into a true regulars' culture, while downtown shops see more mixed foot traffic from workers, visitors, and residents alike."
+    answer: "Often yes, neighborhood shops tend to lean more into a true regulars' culture, while downtown shops see more mixed foot traffic from workers, visitors, and residents alike."
 heroImage: "https://images.pexels.com/photos/39576775/pexels-photo-39576775.jpeg"
 heroImageAlt: "A latte with leaf foam art in a ceramic cup on a saucer, lit by warm natural sunlight."
 heroImageCredit:
@@ -34,7 +34,7 @@ The highest concentration of independent shops, drawing a mix of downtown worker
 
 ## McKennan Park and All Saints
 
-These established, walkable neighborhoods just south of downtown tend to have a genuine regulars' culture at their nearby coffee spots — the kind of place where staff know your order before you finish saying it.
+These established, walkable neighborhoods just south of downtown tend to have a genuine regulars' culture at their nearby coffee spots. The kind of place where staff know your order before you finish saying it.
 
 ## The growing southeast side
 
@@ -42,4 +42,4 @@ As newer development continues in Sioux Falls's southeast side, coffee shop opti
 
 ## Why this matters if you're new to the area
 
-If you've just moved to Sioux Falls, trying the coffee shop closest to your own neighborhood before assuming you need to drive downtown for a good option is worth doing — the local spot near you may become your regular precisely because it's close, not despite it.
+If you've just moved to Sioux Falls, trying the coffee shop closest to your own neighborhood before assuming you need to drive downtown for a good option is worth doing. The local spot near you may become your regular precisely because it's close, not despite it.

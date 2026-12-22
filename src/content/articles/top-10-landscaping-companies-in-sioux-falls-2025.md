@@ -24,7 +24,7 @@ heroImageCredit:
 
 Coming soon
 
-In Sioux Falls, vibrant yards and healthy green spaces mean more than curb appeal—they’re community pride in action. This list shines a light on the top local landscaping teams making a real difference through quality work, strong reputations, and ZIP-code representation. Each company is a hometown gem—chosen for genuine reviews and community connection.
+In Sioux Falls, vibrant yards and healthy green spaces mean more than curb appeal. They’re community pride in action. This list shines a light on the top local landscaping teams making a real difference through quality work, strong reputations, and ZIP-code representation. Each company is a hometown gem, chosen for genuine reviews and community connection.
 
 ## Top 10 Landscaping Companies
 
@@ -38,7 +38,7 @@ Description:** Custom hardscaping, patios, sod installation, water features & ou
 
   3. Oakridge Nursery & Landscaping | ZIP Code: 57005 (Brandon, but serves Sioux Falls)  
 **Description:** Garden center & landscape design/install; 700+ plant varieties.  
-**Why We Love It** : One-stop for expert design advice and installation—local roots run deep.  
+**Why We Love It** : One-stop for expert design advice and installation, local roots run deep.  
 
   4. Earthscapes Inc.  
 • ZIP Code: 57105  
@@ -47,8 +47,8 @@ Description:** Custom hardscaping, patios, sod installation, water features & ou
 • Check Latest Special • Visit Business Page
   5. MHM, LLC Tree Crew  
 • ZIP Code: 57103  
-• Description: Full-service tree & landscape maintenance—trimming, removal, cleanup.  
-• Why We Love It: Professional, clean, and communicative — keeps our city’s green canopy healthy.  
+• Description: Full-service tree & landscape maintenance, trimming, removal, cleanup.  
+• Why We Love It: Professional, clean, and communicative. Keeps our city’s green canopy healthy.  
 • Check Latest Special • Visit Business Page
   6. Prairiescapes, LLC  
 • ZIP Code: 57103  
@@ -86,7 +86,7 @@ Description:** Custom hardscaping, patios, sod installation, water features & ou
 
 **Why This List Matters**
 
-Choosing local landscapers means investing in Sioux Falls’ quality of life—stronger neighborhoods, job growth, and a greener city for families and visitors alike.
+Choosing local landscapers means investing in Sioux Falls’ quality of life. Stronger neighborhoods, job growth, and a greener city for families and visitors alike.
 
 **Local Legends CTA**
 

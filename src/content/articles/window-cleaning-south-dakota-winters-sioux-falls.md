@@ -17,9 +17,9 @@ embeddedFaqs:
   - question: "Why do windows get so dirty over a Sioux Falls winter?"
     answer: "Road salt spray, sand from de-icing, and general winter grime accumulate on exterior glass over months, often more heavily than typical seasonal dust in milder weather."
   - question: "Can windows be cleaned in freezing temperatures?"
-    answer: "It's possible but not ideal — cleaning solution can freeze on the glass before it's wiped away, leading to streaking. Most companies prefer temperatures consistently above freezing."
+    answer: "It's possible but not ideal. Cleaning solution can freeze on the glass before it's wiped away, leading to streaking. Most companies prefer temperatures consistently above freezing."
   - question: "Is spring or fall the better cleaning window?"
-    answer: "Both serve a purpose — spring addresses winter buildup, fall prepares windows for maximum light during shorter winter days. Many homeowners do both."
+    answer: "Both serve a purpose. Spring addresses winter buildup, fall prepares windows for maximum light during shorter winter days. Many homeowners do both."
 heroImage: "https://images.pexels.com/photos/14512087/pexels-photo-14512087.jpeg"
 heroImageAlt: "A snow-covered house surrounded by frost-laden trees under a bright blue winter sky."
 heroImageCredit:
@@ -41,7 +41,7 @@ Cleaning solution can freeze on glass surfaces before it's properly wiped away i
 ## The case for cleaning twice a year
 
 - **Spring cleaning** addresses the accumulated winter grime and salt residue, restoring clarity after the toughest season.
-- **Fall cleaning**, before the coldest months set in, maximizes natural light through your windows during Sioux Falls's shorter winter days — genuinely useful when daylight is already limited.
+- **Fall cleaning**, before the coldest months set in, maximizes natural light through your windows during Sioux Falls's shorter winter days. Genuinely useful when daylight is already limited.
 
 ## Maximizing winter daylight
 

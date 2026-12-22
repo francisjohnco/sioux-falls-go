@@ -23,7 +23,7 @@ heroImageCredit:
 
 ## How is home watch different from a house sitter?
 
-Home watch is a professional oversight service with structured, documented visits checking specific systems and conditions — not casual visits. It typically includes active management of things like mail flow, lighting, and exterior appearance, rather than just "checking in."
+Home watch is a professional oversight service with structured, documented visits checking specific systems and conditions, not casual visits. It typically includes active management of things like mail flow, lighting, and exterior appearance, rather than just "checking in."
 
 ## How often should my home be checked in winter?
 
@@ -35,7 +35,7 @@ Many professionals recommend no lower than 55-60°F, balancing freeze protection
 
 ## Does home watch include emergency response?
 
-Often to some degree, but confirm specifics — some companies include a certain amount of emergency response in standard pricing, others bill it separately.
+Often to some degree, but confirm specifics. Some companies include a certain amount of emergency response in standard pricing, others bill it separately.
 
 ## How much does home watch service cost?
 

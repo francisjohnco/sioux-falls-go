@@ -12,7 +12,7 @@ publishedAt: 2024-03-22
 updatedAt: 2024-03-22
 seo:
   title: "Sioux Falls Flooring FAQ | Sioux Falls Go"
-  description: "Answers to the flooring questions Sioux Falls homeowners ask most — material choice, cost, and basements."
+  description: "Answers to the flooring questions Sioux Falls homeowners ask most. Material choice, cost, and basements."
 heroImage: "https://images.pexels.com/photos/5502256/pexels-photo-5502256.jpeg"
 heroImageAlt: "Sunlit empty living room with rich hardwood floors, crown molding, and a decorative chandelier."
 heroImageCredit:
@@ -39,8 +39,8 @@ Many homeowners with solid hardwood do, targeting 30-50% relative humidity durin
 
 ## Does removing old flooring cost extra?
 
-Usually yes — tear-out and disposal is typically a separate line item from new installation, and can be significant with tile removal specifically.
+Usually yes, tear-out and disposal is typically a separate line item from new installation, and can be significant with tile removal specifically.
 
 ## Is engineered hardwood better than solid hardwood for Sioux Falls homes?
 
-For most spaces, yes, due to better dimensional stability against our seasonal humidity swings — solid hardwood still works well in climate-controlled main living areas, but engineered is often the safer choice overall.
+For most spaces, yes, due to better dimensional stability against our seasonal humidity swings. Solid hardwood still works well in climate-controlled main living areas, but engineered is often the safer choice overall.

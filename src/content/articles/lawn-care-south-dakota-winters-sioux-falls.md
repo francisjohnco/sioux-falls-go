@@ -32,13 +32,13 @@ Sioux Falls lawns go through a real seasonal cycle that's worth understanding be
 
 ## Fall prep that actually matters
 
-- **A final fertilizer application before the ground freezes** helps grass roots store energy through dormancy — commonly recommended in September or October here.
+- **A final fertilizer application before the ground freezes** helps grass roots store energy through dormancy. Commonly recommended in September or October here.
 - **Continuing to mow until growth actually stops**, rather than stopping early, keeps grass at a healthy height going into winter.
 - **Clearing leaves and debris before snow**, since matted leaves under snow cover can smother grass and encourage fungal issues by spring.
 
 ## Why spring patchiness is common here specifically
 
-Sioux Falls's clay-heavy soil holds more moisture through freeze-thaw cycles than sandy soil, and that repeated expansion and contraction stresses grass roots more than in regions with looser soil. Patchy spring growth after a hard winter is a common, largely normal pattern here — not necessarily a sign that anything was done wrong the previous fall.
+Sioux Falls's clay-heavy soil holds more moisture through freeze-thaw cycles than sandy soil, and that repeated expansion and contraction stresses grass roots more than in regions with looser soil. Patchy spring growth after a hard winter is a common, largely normal pattern here, not necessarily a sign that anything was done wrong the previous fall.
 
 ## What actually helps in spring
 
@@ -48,4 +48,4 @@ Sioux Falls's clay-heavy soil holds more moisture through freeze-thaw cycles tha
 
 ## The bottom line
 
-A lawn care plan that accounts for our clay soil and real freeze-thaw pattern — rather than following generic national lawn-care advice — tends to produce more consistent results than treating Sioux Falls like it has the same soil and climate as everywhere else.
+A lawn care plan that accounts for our clay soil and real freeze-thaw pattern, rather than following generic national lawn-care advice, tends to produce more consistent results than treating Sioux Falls like it has the same soil and climate as everywhere else.

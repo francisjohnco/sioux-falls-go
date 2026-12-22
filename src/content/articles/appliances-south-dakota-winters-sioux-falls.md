@@ -15,7 +15,7 @@ seo:
   description: "Why certain appliances see more strain during Sioux Falls winters, and how to reduce the risk of a mid-winter breakdown."
 embeddedFaqs:
   - question: "Does a water heater work harder in winter?"
-    answer: "Yes — incoming water temperature drops in winter, meaning your water heater works harder to reach the same output temperature, which is part of why water heater issues become more noticeable during the coldest months."
+    answer: "Yes, incoming water temperature drops in winter, meaning your water heater works harder to reach the same output temperature, which is part of why water heater issues become more noticeable during the coldest months."
   - question: "Why does my dishwasher or washing machine seem to struggle more in winter?"
     answer: "Combined with Sioux Falls's already-hard water, colder water temperatures can make detergents less effective and increase scale-related strain on these appliances during winter months."
   - question: "Should I have appliances checked before winter specifically?"
@@ -44,4 +44,4 @@ Extreme temperature differentials between a cold garage (if your fridge or a sec
 
 ## A reasonable pre-winter step
 
-Having your water heater checked before the coldest months, especially in an older home, is a reasonable preventive measure — a breakdown in July is an inconvenience; the same breakdown in January, especially if it leads to frozen pipes from lost heat, is a much bigger problem.
+Having your water heater checked before the coldest months, especially in an older home, is a reasonable preventive measure. A breakdown in July is an inconvenience; the same breakdown in January, especially if it leads to frozen pipes from lost heat, is a much bigger problem.

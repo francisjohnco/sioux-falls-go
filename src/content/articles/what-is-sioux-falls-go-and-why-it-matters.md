@@ -18,7 +18,7 @@ heroImage: "/images/scenic/downtown-2.jpg"
 heroImageAlt: "Aerial view of a Midwestern city skyline glowing under a dramatic orange and purple sunset sky."
 ---
 
-_A new way to support local—and build a stronger Sioux Falls._
+_A new way to support local, and build a stronger Sioux Falls._
 
 **What Is Sioux Falls Go and How It Works for Our Community**
 
@@ -63,7 +63,7 @@ Every choice supports local jobs, families, and dreams. When you support these b
 
 ## Join the movement
 
-We’re giving away **gift cards, prizes, and exclusive deals** from top local businesses in Sioux Falls! Join **Local Legend VIP** and be the first to know about our next big giveaway. **It’s 100% free—no strings attached!**
+We’re giving away **gift cards, prizes, and exclusive deals** from top local businesses in Sioux Falls! Join **Local Legend VIP** and be the first to know about our next big giveaway. **It’s 100% free, no strings attached!**
 
 _**Giveaways starting soon**_
 

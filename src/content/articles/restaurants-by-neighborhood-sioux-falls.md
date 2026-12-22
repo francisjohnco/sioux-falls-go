@@ -15,7 +15,7 @@ seo:
   description: "A neighborhood breakdown of where to eat across the Sioux Falls metro, beyond just downtown."
 embeddedFaqs:
   - question: "Do neighborhoods outside downtown have real dining options?"
-    answer: "Yes — Sioux Falls's growth has brought genuine restaurant variety to areas well beyond downtown, particularly the fast-growing southeast side of the metro."
+    answer: "Yes, Sioux Falls's growth has brought genuine restaurant variety to areas well beyond downtown, particularly the fast-growing southeast side of the metro."
 heroImage: "https://images.pexels.com/photos/8856561/pexels-photo-8856561.jpeg"
 heroImageAlt: "Two empty wine glasses on a wooden table in a warmly lit restaurant with diners in the background."
 heroImageCredit:
@@ -40,4 +40,4 @@ As one of Sioux Falls's fastest-growing areas, the southeast side has seen real 
 
 ## Why exploring beyond your own neighborhood is worth it
 
-Sioux Falls is compact enough that a twenty-minute drive can put you in a genuinely different part of the dining scene — worth doing periodically rather than only ever eating within your immediate area.
+Sioux Falls is compact enough that a twenty-minute drive can put you in a genuinely different part of the dining scene, worth doing periodically rather than only ever eating within your immediate area.
