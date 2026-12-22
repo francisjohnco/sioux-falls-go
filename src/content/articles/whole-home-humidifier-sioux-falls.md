@@ -24,13 +24,13 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Sioux Falls winters are genuinely dry, not just "a little low." When outdoor temps drop into the single digits and you run your furnace for weeks straight, indoor relative humidity can fall well below 20 percent. That does real damage over time, to woodwork, to your sinuses, and to your sleep. If you want the full picture on heating your home, start with [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls). This article focuses on one specific decision: whether a whole-home humidifier is worth the cost and upkeep.
+Run the furnace through a Sioux Falls January and the air inside gets drier than most people realize. When outdoor temps drop into the single digits, indoor relative humidity can fall well below 20 percent. That does real damage over time, to woodwork, to your sinuses, and to your sleep. If you want the full picture on heating your home, start with [Heating and Cooling in Sioux Falls, the Homeowner's Guide](/guides/hvac-guide-sioux-falls). This article focuses on one specific decision: whether a whole-home humidifier is worth the cost and upkeep.
 
 ## Why Sioux Falls Winter Air Gets So Dry
 
 Cold air holds very little moisture. When that air gets pulled into your furnace and heated to 70 degrees, its relative humidity drops sharply because you are spreading a small amount of moisture across a much larger volume of warm air.
 
-Sioux Falls sits in a humid continental climate, but "humid" describes the summer. Winters here bring plenty of snow, and the air during cold stretches is about as dry as a desert indoors once your furnace is working hard.
+Summers here can be sticky, which surprises people when January comes. During a cold stretch, the air inside a heated house can be as dry as a desert.
 
 The longer your furnace runs, the drier your house gets. A well-sealed, well-insulated home actually holds heat better but also traps that dry air with fewer natural air exchanges.
 
@@ -50,7 +50,7 @@ Common signs in your home:
 - Piano keys sticking or tuning drifting faster
 - Increased static damage to electronics
 
-Homes in older Sioux Falls neighborhoods like McKennan Park or All Saints often have original woodwork and hardwood floors that are especially sensitive to swings in humidity. That woodwork can shrink and crack when humidity stays low for months.
+Older Sioux Falls homes with original trim, built-ins and hardwood floors are especially sensitive to swings in humidity. That woodwork can shrink and crack when humidity stays low for months.
 
 ## Whole-Home Humidifier Versus a Portable Unit
 
@@ -63,15 +63,15 @@ The two most common whole-home types are:
 - **Bypass humidifiers**: Use your furnace blower to move air through a water panel. Lower cost, but the furnace fan must run even when not heating.
 - **Fan-powered (or powered) humidifiers**: Have their own small fan and can add moisture even when the furnace is in standby. Generally more output capacity.
 
-For most Sioux Falls homes, a powered unit keeps up better during extended cold stretches. The right size depends on your square footage and how tight your home is, so ask the contractor to show you the calculation, not just quote you a unit based on what they stock.
+For most Sioux Falls homes, a powered unit keeps up better during extended cold stretches. The right size depends on your square footage and how tight your home is, so ask the contractor to show you the calculation, instead of quoting whatever unit they have in stock.
 
-A whole-home system costs more to install. Without a verified Sioux Falls source for local pricing, the honest answer is to get a written quote. National ranges vary widely by unit type and installation complexity. Installation typically requires a mechanical permit in Sioux Falls, and because it involves a water connection, it may also require a plumbing permit. According to the City of Sioux Falls Building Permit FAQs, a building permit does not cover mechanical or plumbing work unless licensed contractors pull the right permits. You can verify any contractor at 605-367-8672 or through the city's Currently Licensed Contractors list.
+A whole-home system costs more to install. We have not found a reliable Sioux Falls price range for this, so the best answer is a written quote. National ranges vary widely by unit type and installation complexity. Installation typically requires a mechanical permit in Sioux Falls, and because it involves a water connection, it may also require a plumbing permit. According to the City of Sioux Falls Building Permit FAQs, a building permit does not cover mechanical or plumbing work unless licensed contractors pull the right permits. You can verify any contractor at 605-367-8672 or through the city's Currently Licensed Contractors list.
 
 ## Maintenance You Need to Plan For
 
 Whole-home humidifiers are not set-and-forget appliances. If you skip maintenance, they can grow mold, mineral scale, or bacteria that then circulate through your duct system.
 
-Sioux Falls water is notably hard, drawing from the Big Sioux Aquifer at roughly 12 to 15 grains per gallon. That mineral content leaves significant scale on water panels and in distribution trays faster than you might expect in a softer-water city.
+Hard water matters here. The minerals in Sioux Falls tap water leave significant scale on water panels and in distribution trays faster than you might expect in a softer-water city.
 
 Basic annual maintenance includes:
 - Replacing the water panel (evaporator pad) at least once per heating season, sometimes twice
@@ -92,13 +92,13 @@ A good rule of thumb for setting your humidistat:
 - Between 0 and 20 degrees F: drop to around 30 to 35 percent
 - Below 0 degrees F: 25 percent or lower to avoid condensation on average windows
 
-Older single-pane windows condense much faster than modern double or triple-pane units. If your home still has older windows, you will need to run a lower humidity setting or accept some condensation risk. Persistent window condensation can rot wood frames and feed mold in the surrounding wall cavity, so it is not just a cosmetic issue.
+Older single-pane windows condense much faster than modern double or triple-pane units. If your home still has older windows, you will need to run a lower humidity setting or accept some condensation risk. Persistent window condensation can rot wood frames and feed mold in the surrounding wall cavity, so treat it as more than a cosmetic problem.
 
 If you are also thinking about how humidity settings interact with your thermostat and overall winter comfort, [Thermostat Settings for a Sioux Falls Winter](/guides/thermostat-settings-winter-sioux-falls) covers the comfort and savings tradeoffs in more detail.
 
-## So Is It Worth It?
+## Is a whole-home humidifier worth it?
 
-For most Sioux Falls homeowners who heat with a forced-air furnace and spend real winters in their homes, yes. A whole-home humidifier solves a genuine problem that portables handle only partially.
+For most Sioux Falls homeowners who heat with a forced-air furnace and spend real winters in their homes, yes. A whole-home humidifier fixes a problem that portable units only partly solve.
 
 The case is strongest if you have hardwood floors, wood trim, or woodwork you want to protect, if someone in the house has chronic sinus or respiratory issues in winter, or if you already notice static and cracking wood.
 
