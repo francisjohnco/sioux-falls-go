@@ -15,7 +15,7 @@ const categories = await getCollection('categories');
 const category = categories.find((c) => c.id === trade.category);
 const businesses = await getCollection('businesses');
 const champion = businesses.find((b) => b.data.category.id === trade.category && b.data.partnershipTier === 'community-champion');
-const guides = (await getLiveArticles()).filter((a) => a.data.category.id === trade.category).slice(0, 6);
+const guides = (await getLiveArticles()).filter((a) => a.data.category.id === trade.category && !a.id.includes('hydro')).slice(0, 6);
 const canonicalPath = `/estimates/${trade.slug}`;
 const barMax = Math.max(...trade.bars.map((b) => b.high)) * 1.15;
 
