@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-28
-updatedAt: 2026-11-28
+updatedAt: 2026-12-22
 seo:
   title: "Water Damage Insurance Claims in Sioux Falls 2025"
   description: "Filing a water damage insurance claim in Sioux Falls? Learn what's covered, what isn't, how to document damage, and your rights under South Dakota law."

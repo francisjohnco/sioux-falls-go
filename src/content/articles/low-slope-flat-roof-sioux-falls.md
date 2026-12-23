@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-05
-updatedAt: 2026-12-05
+updatedAt: 2026-12-22
 seo:
   title: "Flat Roof Repair in Sioux Falls, Options and Fixes"
-  description: "Few roofers will quote a flat roof in Sioux Falls. Here's what tar and gravel, TPO, EPDM, and modified bitumen mean, and what to ask before you hire."
+  description: "Few roofers will quote a flat roof in Sioux Falls. What tar and gravel, TPO, EPDM, and modified bitumen mean, and what to ask before you hire."
 heroImage: "https://images.pexels.com/photos/9683353/pexels-photo-9683353.jpeg"
 heroImageAlt: "Flat rooftops of commercial buildings stretch across an urban block under a dramatic cloudy sky."
 heroImageCredit:

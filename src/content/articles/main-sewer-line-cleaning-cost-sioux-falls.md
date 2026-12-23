@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-10
-updatedAt: 2026-12-10
+updatedAt: 2026-12-22
 seo:
   title: "Main Sewer Line Cleaning Cost in Sioux Falls 2026"
   description: "Typical national cost ranges, what drives the quote up, and the red flags to watch for. Specific to Sioux Falls clay soil, roots, and older pipes."
@@ -53,7 +53,7 @@ Several local factors can move your number higher:
 
 **Expansive clay soil.** Much of Sioux Falls sits on clay-heavy ground that swells when wet and shrinks when dry. That movement stresses pipe joints over decades, creating low spots, cracks, and partial collapses. A partial collapse can't be fixed with a cable or a jet. It needs repair.
 
-**Hard water scale.** Water from the Big Sioux Aquifer runs at roughly 12 to 15 grains per gallon. Over years, mineral scale builds inside older cast iron or galvanized lines and narrows the opening. A hydro jet can often remove it. A cable alone usually can't.
+**Hard water scale.** Water from the Big Sioux Aquifer runs at about 10 to 15 grains per gallon. Over years, mineral scale builds inside older cast iron or galvanized lines and narrows the opening. A hydro jet can often remove it. A cable alone usually can't.
 
 **Pipe age and material.** Homes built before the 1980s may have clay tile or cast iron mains that are more fragile and harder to clear without risking damage. Older pipe also shows the wear of decades of freeze-thaw cycles.
 

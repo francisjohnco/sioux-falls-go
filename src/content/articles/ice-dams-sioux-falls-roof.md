@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-13
-updatedAt: 2026-11-13
+updatedAt: 2026-12-22
 seo:
   title: "Ice Dams on Sioux Falls Roofs, Prevention and Safe Fixes"
   description: "Sioux Falls freeze-thaw cycles make ice dams a real winter threat. Learn what causes them, safe removal steps, and long-term fixes that actually work."

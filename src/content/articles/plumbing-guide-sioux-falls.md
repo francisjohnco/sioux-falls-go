@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-09-28
-updatedAt: 2026-09-28
+updatedAt: 2026-12-22
 seo:
   title: "Sioux Falls Home Plumbing Guide for Homeowners 2025"
   description: "Hard water, frozen pipes, permits, leaks: what every Sioux Falls homeowner needs to know. Real local facts, the right questions to ask, and clear next steps."

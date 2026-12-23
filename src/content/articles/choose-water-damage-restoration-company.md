@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-12
-updatedAt: 2026-12-12
+updatedAt: 2026-12-22
 seo:
   title: "Choosing a Water Damage Restoration Company Sioux Falls"
   description: "Know what to ask before you hire. Sioux Falls homeowners: red flags, insurance coordination, drying documentation, and how to switch if something goes wrong."

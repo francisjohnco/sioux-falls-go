@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-14
-updatedAt: 2026-12-14
+updatedAt: 2026-12-22
 seo:
   title: "Matching New Siding After a Repair in Sioux Falls"
   description: "Faded panels, discontinued colors, and partial re-sides are real headaches. Here's how Sioux Falls homeowners get the closest match and what to do when they can't."
@@ -98,7 +98,7 @@ Do not sign anything that waives your right to a supplement or additional review
 
 ## Permits and Licensed Contractors for Repair Work
 
-A repair that replaces siding panels on a Sioux Falls home typically requires a building permit, even when it is not a full re-side. According to the City of Sioux Falls, re-siding is a permitted activity, and the contractor doing the work needs either a Residential Building Contractor's License or the Residential Roofing and Repair Contractor license created in 2024, which covers re-siding with no structural changes. The City does not accept out-of-state licenses.
+Under the City of Sioux Falls residential code, replacing siding on a detached, owner-occupied single-family home does not need a building permit, while rentals, townhomes and any job that changes the structure still do. The City's Building Permit FAQ page still lists re-siding as a permit project, so call Building Services at 605-367-8670 to confirm for your house. According to the City of Sioux Falls, re-siding is a permitted activity, and the contractor doing the work needs either a Residential Building Contractor's License or the Residential Roofing and Repair Contractor license created in 2024, which covers re-siding with no structural changes. The City does not accept out-of-state licenses.
 
 You can confirm any contractor is currently licensed by checking the City's publicly available list at siouxfalls.gov/licensed-contractors.
 

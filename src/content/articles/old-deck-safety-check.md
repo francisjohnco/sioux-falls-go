@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-24
-updatedAt: 2026-10-24
+updatedAt: 2026-12-22
 seo:
   title: "Is Your Old Deck Safe? A Spring Safety Checklist"
   description: "Sioux Falls freeze-thaw cycles are hard on aging decks. Walk through boards, joists, ledger, posts, railings, and stairs before your first cookout."

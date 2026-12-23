@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-18
-updatedAt: 2026-11-18
+updatedAt: 2026-12-22
 seo:
   title: "Best Basement Flooring for Sioux Falls Homes 2025"
-  description: "Sioux Falls basements need moisture-proof, cold-tolerant floors. Here's what works, what fails, and how to prep concrete before you buy anything."
+  description: "Sioux Falls basements need moisture-proof, cold-tolerant floors. What works, what fails, and how to prep concrete before you buy anything."
 heroImage: "https://images.pexels.com/photos/36777934/pexels-photo-36777934.jpeg"
 heroImageAlt: "Spacious basement room featuring stylish decor, large couch, and TV setup."
 heroImageCredit:
@@ -33,7 +33,7 @@ This article covers moisture testing, concrete prep, the best and worst flooring
 
 ## Why Sioux Falls Basements Are Hard on Floors
 
-The Big Sioux Aquifer sits under much of the region, and Sioux Falls city water consistently runs at 12.8 to 15 grains per gallon of hardness. That mineral-heavy water has to go somewhere when it evaporates or wicks through porous concrete, and it often ends up as efflorescence (the chalky white film you see on basement walls and floors).
+The Big Sioux Aquifer sits under much of the region, and Sioux Falls city water runs about 10 to 15 grains per gallon of hardness. That mineral-heavy water has to go somewhere when it evaporates or wicks through porous concrete, and it often ends up as efflorescence (the chalky white film you see on basement walls and floors).
 
 Efflorescence is not just cosmetic. It is a signal that water vapor is moving through your slab. Install a floor over active vapor drive and you are trapping moisture between the concrete and the flooring, which leads to mold, adhesive failure, or buckling.
 

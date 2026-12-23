@@ -15,7 +15,7 @@ publishedAt: 2026-10-22
 updatedAt: 2026-10-22
 seo:
   title: "Why Attic Insulation Comes First in Sioux Falls Homes"
-  description: "Heat rises, so your attic loses more energy than any other spot. Here's what depth, air sealing, and vents mean for a Sioux Falls home."
+  description: "Heat rises, so your attic loses more energy than any other spot. What depth, air sealing, and vents mean for a Sioux Falls home."
 ---
 
 If you have one cold upstairs bedroom, one room that never catches up no matter how high you set the thermostat, or wet spots on a ceiling every January, the attic is almost always where the story starts. Heat rises, and in a Sioux Falls winter that physics works against you constantly. Before you replace a furnace or add a space heater, read [Insulating a Sioux Falls Home, the Homeowner's Guide](/guides/insulation-guide-sioux-falls) to understand the whole picture, then come back here for the deep dive on why the attic gets fixed first and what that actually involves.

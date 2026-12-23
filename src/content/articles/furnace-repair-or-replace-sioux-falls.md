@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-06
-updatedAt: 2026-10-06
+updatedAt: 2026-12-22
 seo:
   title: "Repair or Replace Your Furnace in Sioux Falls 2025"
   description: "Sioux Falls winters are brutal. Use age, repair history, and the 5,000 rule to decide. Includes what to ask for a second opinion and when to just replace."
@@ -32,7 +32,7 @@ Most gas furnaces last 15 to 20 years with consistent maintenance. Some push pas
 
 Our winters run long, typically five to six months of serious heating demand. That is not the same load a furnace carries in, say, Raleigh. A furnace here runs more hours per year, which adds wear faster.
 
-Hard water from the Big Sioux Aquifer runs between roughly 12.8 and 15 grains per gallon. That affects humidifiers and some system components over time, though the furnace heat exchanger itself is more affected by combustion cycles than water chemistry.
+Hard water from the Big Sioux Aquifer runs about 10 to 15 grains per gallon. That affects humidifiers and some system components over time, though the furnace heat exchanger itself is more affected by combustion cycles than water chemistry.
 
 The more useful question is not just how old the furnace is, but how hard those years were. A 16-year-old furnace in a well-maintained home with annual tune-ups and regular filter changes is in a different position than a 14-year-old unit that never saw a technician until something broke.
 

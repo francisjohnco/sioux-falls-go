@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-05
-updatedAt: 2026-10-05
+updatedAt: 2026-12-22
 seo:
   title: "Building a Fence in Sioux Falls, the Homeowner's Guide"
   description: "Permits cost $20, front yards cap at 4 feet, and clay soil heaves posts. Here is every step a Sioux Falls homeowner needs before the first post goes in."

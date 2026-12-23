@@ -10,9 +10,9 @@ author: "Sioux Falls Go Editorial"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2024-01-19
-updatedAt: 2024-01-19
+updatedAt: 2026-12-22
 seo:
-  title: "Sioux Falls Plumbing FAQ | Sioux Falls Go"
+  title: "Hard Water, Frozen Pipes and Permits in Sioux Falls"
   description: "Answers to the plumbing questions Sioux Falls homeowners ask most. Cost, hard water, winter pipes, permits, and hiring."
 heroImage: "https://images.pexels.com/photos/5710334/pexels-photo-5710334.jpeg"
 heroImageAlt: "A hand turns on a chrome bathroom faucet with water flowing into a clean white sink."
@@ -24,7 +24,7 @@ heroImageCredit:
 
 ## Is Sioux Falls water actually hard, or is that a myth?
 
-It's real. Most local sources put Sioux Falls water in the 12.8 to 15 grains per gallon range, drawn largely from the Big Sioux Aquifer, which is limestone-rich. That's firmly in "hard water" territory and is the reason water softeners, extra scale in water heaters, and shorter appliance lifespans come up so often in local plumbing conversations.
+It's real. Most local sources put Sioux Falls water at about 10 to 15 grains per gallon, drawn largely from the Big Sioux Aquifer, which is limestone-rich. That's firmly in "hard water" territory and is the reason water softeners, extra scale in water heaters, and shorter appliance lifespans come up so often in local plumbing conversations.
 
 ## Do I need a permit for plumbing work in my house?
 

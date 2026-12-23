@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2026-07-22
-updatedAt: 2026-07-22
+updatedAt: 2026-12-22
 seo:
   title: "What to Do When a Tree Falls on Your House in Sioux Falls"
   description: "What to Do When a Tree Falls on Your House in Sioux Falls \u2014 local guidance from Sioux Falls Go."

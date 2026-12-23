@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-26
-updatedAt: 2026-10-26
+updatedAt: 2026-12-22
 seo:
   title: "Hail Hit Your Sioux Falls Roof? First 48 Hours Guide"
-  description: "Sioux Falls homeowner steps after hail: photograph damage, make temp repairs, file your claim right, and avoid storm chasers. SD Division of Insurance and AG facts inside."
+  description: "Sioux Falls homeowner steps after hail: photograph damage, make temp repairs, file your claim right, and avoid storm chasers."
 heroImage: "https://images.pexels.com/photos/33404248/pexels-photo-33404248.jpeg"
 heroImageAlt: "A roofer uses a nail gun to install dark asphalt shingles on a residential roof under a blue sky."
 heroImageCredit:

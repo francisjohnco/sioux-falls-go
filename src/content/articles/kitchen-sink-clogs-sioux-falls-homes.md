@@ -13,7 +13,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-08
-updatedAt: 2026-11-21
+updatedAt: 2026-12-22
 seo:
   title: "Kitchen Sink Clogs in Sioux Falls Homes (Grease Guide)"
   description: "Grease, disposal myths, and hard water scale all clog Sioux Falls kitchen drains. Here are the real causes, safe DIY steps, and when to call a plumber."
@@ -25,7 +25,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-The kitchen sink is the most clog-prone drain in most Sioux Falls homes, and the reasons go beyond just what you pour down it. Grease hardens faster in cold pipes, the Big Sioux Aquifer delivers water that runs 12.8 to 15 grains of hardness per gallon, and that mineral load builds scale that narrows pipes over years. Add a garbage disposal that gets used as a compost bin and you have a drain that will back up sooner or later. If you want the full picture of how drain cleaning works in Sioux Falls, start with [The Sioux Falls Homeowner's Guide to Drain Cleaning](/guides/drain-cleaning-sioux-falls), then come back here for the kitchen-specific details.
+The kitchen sink is the most clog-prone drain in most Sioux Falls homes, and the reasons go beyond just what you pour down it. Grease hardens faster in cold pipes, the Big Sioux Aquifer delivers water that runs about 10 to 15 grains per gallon, and that mineral load builds scale that narrows pipes over years. Add a garbage disposal that gets used as a compost bin and you have a drain that will back up sooner or later. If you want the full picture of how drain cleaning works in Sioux Falls, start with [The Sioux Falls Homeowner's Guide to Drain Cleaning](/guides/drain-cleaning-sioux-falls), then come back here for the kitchen-specific details.
 
 ## Why Kitchen Drain Clogs Happen in Sioux Falls
 

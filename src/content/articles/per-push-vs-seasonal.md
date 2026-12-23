@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-14
-updatedAt: 2026-11-14
+updatedAt: 2026-12-22
 seo:
   title: "Per Push vs Seasonal Snow Contract Sioux Falls"
   description: "Not sure which snow removal pricing works for your Sioux Falls home? Learn how per push and seasonal contracts work, what's included, and how to choose."

@@ -13,7 +13,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-19
-updatedAt: 2026-11-19
+updatedAt: 2026-12-22
 seo:
   title: "Drain Cleaning Cost in Sioux Falls, SD (2026 Guide)"
   description: "What drain cleaning usually costs for sinks, toilets, tubs, and main lines, what changes the price, and how to get a fair quote in Sioux Falls."
@@ -50,7 +50,7 @@ Where the clog sits matters most. A clog in the trap under one sink is a short j
 
 The cause matters too. Hair and soap are easy. Grease that has hardened inside a kitchen line, and roots that have pushed into an older sewer pipe, are not. Older neighborhoods with mature trees are the classic setup for root problems, because roots go looking for the moisture inside aging clay or cast iron pipe.
 
-Sioux Falls water adds a slow problem of its own. Water drawn from the Big Sioux Aquifer is hard, roughly 12.8 to 15 grains per gallon, and hard water leaves mineral scale on the inside of pipes over the years. Scale narrows a line and gives grease and hair something to catch on, which is one reason a drain that was cleared can slow down again.
+Sioux Falls water adds a slow problem of its own. Water drawn from the Big Sioux Aquifer is hard, about 10 to 15 grains per gallon, and hard water leaves mineral scale on the inside of pipes over the years. Scale narrows a line and gives grease and hair something to catch on, which is one reason a drain that was cleared can slow down again.
 
 Timing changes the bill as well. Nights, weekends, and holidays usually cost more than a weekday appointment, and a sewer backup during the spring thaw tends to happen when every company is busy.
 

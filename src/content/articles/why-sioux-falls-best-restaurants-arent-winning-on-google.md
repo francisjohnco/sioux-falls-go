@@ -8,7 +8,7 @@ author: "Sioux Falls Go Editorial"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2026-08-31
-updatedAt: 2026-08-31
+updatedAt: 2026-12-22
 seo:
   title: "Why Sioux Falls' Best Restaurants Aren't Winning on Google"
   description: "We tried to find highly-rated Sioux Falls restaurants for a directory feature and found a surprising pattern behind the ratings."

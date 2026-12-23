@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-12
-updatedAt: 2026-12-12
+updatedAt: 2026-12-22
 seo:
   title: "When to Pour Concrete in Sioux Falls (Season Guide)"
   description: "Sioux Falls freeze-thaw cycles make timing everything. Learn the best months to pour, what cold weather concrete risks, and how early to book a contractor."

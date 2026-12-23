@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-16
-updatedAt: 2026-11-16
+updatedAt: 2026-12-22
 seo:
   title: "Electrical Panel Upgrade in Sioux Falls: Signs You Need One"
   description: "Running out of capacity for a heat pump, EV charger, or basement? Learn the real signs your Sioux Falls panel is maxed out and what to do next."

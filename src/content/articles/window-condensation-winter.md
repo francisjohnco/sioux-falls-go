@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-14
-updatedAt: 2026-11-14
+updatedAt: 2026-12-22
 seo:
   title: "Window Condensation in Winter Sioux Falls Homeowners Guide"
   description: "Frost on inside of windows or fog between panes? Sioux Falls homeowners: here is what each type means, what to adjust first, and when to call someone."
@@ -80,6 +80,6 @@ Window condensation problems are not always about the glass itself. A window tha
 
 Sioux Falls homeowners have described in public reviews feeling like their new windows were still drafty, or that they were happier with their original windows after a poor install. If condensation is concentrated around the perimeter of the glass rather than across the whole pane, and if you feel any draft near the frame, ask about the air sealing at the rough opening before assuming the glass is at fault.
 
-This is also a reason to verify that whoever installed your windows pulled a building permit. According to the City of Sioux Falls Building Permit FAQs, window replacement requires a building permit. The City publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors where you can confirm a contractor holds the right license. A permitted job gets an inspection that catches air-sealing gaps a homeowner cannot easily see.
+This is also a reason to verify that whoever installed your windows pulled a building permit. Under the City of Sioux Falls residential code, replacing windows or exterior doors in the same-size opening on a detached, owner-occupied single-family home does not need a building permit. Enlarging an opening, or the same work on a rental or townhome, still does. The City's Building Permit FAQ page still lists window and door replacement as permit projects, so call Building Services at 605-367-8670 to confirm for your house. The City publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors where you can confirm a contractor holds the right license. A permitted job gets an inspection that catches air-sealing gaps a homeowner cannot easily see.
 
 If you are evaluating a new installation and want to understand how install quality affects what you get, [Why Window Quotes Differ and How to Compare Them](/guides/comparing-window-quotes) explains what to look for beyond the glass unit itself.

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-23
-updatedAt: 2026-10-23
+updatedAt: 2026-12-22
 seo:
   title: "Fence Height Rules for Sioux Falls Yards 2025"
   description: "The City caps front yard fences at 4 feet in Sioux Falls. Learn what rules apply to side, rear, and corner lots before you build or pull a permit."

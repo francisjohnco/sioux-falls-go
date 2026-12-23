@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-13
-updatedAt: 2026-10-13
+updatedAt: 2026-12-22
 seo:
   title: "Why One Room Is Always Cold in Your Sioux Falls Home"
   description: "One cold room usually points to a specific fix. This checklist walks Sioux Falls homeowners through attic gaps, ducts, windows, and rooms over garages."

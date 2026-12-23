@@ -9,13 +9,13 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-06-02
-updatedAt: 2025-06-02
+updatedAt: 2026-12-22
 seo:
   title: "What Is Sioux Falls Go? (And Why It Matters)"
   description: "What Is Sioux Falls Go? (And Why It Matters) \u2014 local guidance from Sioux Falls Go."
 sourceUrl: "/guides/what-is-sioux-falls-go-and-why-it-matters"
-heroImage: "/images/scenic/downtown-2.jpg"
-heroImageAlt: "Aerial view of a Midwestern city skyline glowing under a dramatic orange and purple sunset sky."
+heroImage: "/images/scenic/downtown-1.jpg"
+heroImageAlt: "The Big Sioux River greenway through downtown Sioux Falls at dusk."
 ---
 
 _A new way to support local, and build a stronger Sioux Falls._

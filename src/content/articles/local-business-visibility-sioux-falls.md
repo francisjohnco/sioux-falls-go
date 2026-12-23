@@ -13,7 +13,7 @@ evergreen: true
 author: "SAJMedia"
 aiAssisted: true
 publishedAt: 2026-11-23
-updatedAt: 2026-11-23
+updatedAt: 2026-12-22
 seo:
   title: "How Sioux Falls Customers Find Your Business Online"
   description: "Search, maps, AI tools, directories, social, word of mouth. Here is exactly how Sioux Falls customers find a local business and what to do this week."

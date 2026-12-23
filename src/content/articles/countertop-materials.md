@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-13
-updatedAt: 2026-12-13
+updatedAt: 2026-12-22
 seo:
   title: "Choosing Kitchen Countertops in Sioux Falls Homes"
   description: "Quartz vs granite, seams, stains, heat, and upkeep explained for Sioux Falls kitchens. What to look at, what to ask, and what you will regret skipping."

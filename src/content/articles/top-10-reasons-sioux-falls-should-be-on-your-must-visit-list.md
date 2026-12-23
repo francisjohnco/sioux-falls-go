@@ -9,17 +9,13 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2024-09-26
-updatedAt: 2024-09-26
+updatedAt: 2026-12-22
 seo:
   title: "Top 10 Reasons Sioux Falls Should Be on Your Must-Visit List"
   description: "Top 10 Reasons Sioux Falls Should Be on Your Must-Visit List \u2014 local guidance from Sioux Falls Go."
 sourceUrl: "/guides/top-10-reasons-sioux-falls-should-be-on-your-must-visit-list"
-heroImage: "https://images.pexels.com/photos/38438953/pexels-photo-38438953.jpeg"
-heroImageAlt: "A lone hiker walks through yellow wildflowers toward dramatic Badlands rock formations under a cloudy sky."
-heroImageCredit:
-  photographer: "Deb Hayes"
-  profileUrl: "https://www.pexels.com/@deb-hayes-2162133389"
-  source: "Pexels"
+heroImage: "/images/scenic/falls-park-aerial.jpg"
+heroImageAlt: "Falls Park and the Big Sioux River with downtown Sioux Falls behind it."
 ---
 
 **Top 10 Reasons Sioux Falls Should Be on Your Must-Visit List**

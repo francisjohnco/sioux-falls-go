@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-10
-updatedAt: 2026-11-10
+updatedAt: 2026-12-22
 seo:
   title: "Repair or Replace Your Roof in Sioux Falls? Know the Signs"
   description: "Age, granule loss, soft decking, hail bruising: here is how Sioux Falls homeowners decide between a roof repair and a full replacement."

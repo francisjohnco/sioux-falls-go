@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-08
-updatedAt: 2026-12-08
+updatedAt: 2026-12-22
 seo:
   title: "Gutter Cleaning Schedule for Sioux Falls Homeowners"
   description: "When to clean gutters in Sioux Falls, what to check each season, ladder safety tips, and how to know when it's time to hire it out instead."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-08
-updatedAt: 2026-10-08
+updatedAt: 2026-12-22
 seo:
   title: "Kitchen Remodel in Sioux Falls: The Complete Guide"
   description: "Real steps for a Sioux Falls kitchen remodel: permits, budgets, timelines, and what local homeowners wish they'd known. Get a clear plan before you start."

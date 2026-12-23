@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-01
-updatedAt: 2026-12-01
+updatedAt: 2026-12-22
 seo:
   title: "Sagging or Pulling Away Gutters in Sioux Falls"
   description: "Sioux Falls homeowners: here's why gutters sag or pull away, how to check hangers and fascia, and when repair beats full replacement. Practical steps inside."

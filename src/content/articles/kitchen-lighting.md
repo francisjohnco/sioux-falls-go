@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-06
-updatedAt: 2026-12-06
+updatedAt: 2026-12-22
 seo:
   title: "Kitchen Lighting in Sioux Falls Homes That Actually Works"
   description: "Good kitchen lighting means layering task, ambient, and accent light. Here is what Sioux Falls homeowners need to know before buying fixtures or pulling permits."

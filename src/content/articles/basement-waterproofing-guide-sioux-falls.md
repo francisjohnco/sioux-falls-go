@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-07
-updatedAt: 2026-10-07
+updatedAt: 2026-12-22
 seo:
   title: "Dry Basement in Sioux Falls, the Complete Owner's Guide"
   description: "Water in one corner, bowing walls, radon, or finishing plans? This Sioux Falls guide covers every basement waterproofing step with local facts and next actions."

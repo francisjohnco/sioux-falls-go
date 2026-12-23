@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-07
-updatedAt: 2026-11-07
+updatedAt: 2026-12-22
 seo:
   title: "How to Choose a Roofer in Sioux Falls: Questions to Ask"
   description: "City license, bond, insurance, written contract, here's what to verify before hiring a Sioux Falls roofer, plus the questions that reveal who to avoid."

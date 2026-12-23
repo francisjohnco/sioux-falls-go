@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-25
-updatedAt: 2026-11-25
+updatedAt: 2026-12-22
 seo:
   title: "Emergency Garage Door Repair in Sioux Falls 2025"
   description: "Broken door at midnight? Learn what counts as a true emergency in Sioux Falls, how to get your car out safely, and what after-hours service typically costs."

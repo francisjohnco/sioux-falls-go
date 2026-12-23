@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-15
-updatedAt: 2026-11-15
+updatedAt: 2026-12-22
 seo:
   title: "When to Replace Your AC in Sioux Falls (2025 Guide)"
   description: "Sioux Falls summers are short but brutal on aging AC units. Learn the signs it's time to replace, what refrigerant type means for you, and when to schedule."

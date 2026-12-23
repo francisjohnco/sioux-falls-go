@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-03-23
-updatedAt: 2025-03-23
+updatedAt: 2026-12-22
 seo:
   title: "Local Legends \u2013 The Heartbeat of Sioux Falls"
   description: "Local Legends \u2013 The Heartbeat of Sioux Falls \u2014 local guidance from Sioux Falls Go."

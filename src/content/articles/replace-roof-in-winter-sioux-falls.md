@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-20
-updatedAt: 2026-11-20
+updatedAt: 2026-12-22
 seo:
   title: "Roof Replacement in a Sioux Falls Winter, What to Know"
   description: "Sioux Falls winters change how roofing works. Learn what cold does to shingles, when waiting hurts you, and what to ask before signing anything."

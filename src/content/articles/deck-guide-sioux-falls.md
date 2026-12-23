@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-06
-updatedAt: 2026-10-06
+updatedAt: 2026-12-22
 seo:
   title: "Building a Deck in Sioux Falls Complete Homeowners Guide"
   description: "Permits, footings, materials, railings, and choosing a licensed builder. Everything a Sioux Falls homeowner needs before breaking ground on a new deck."

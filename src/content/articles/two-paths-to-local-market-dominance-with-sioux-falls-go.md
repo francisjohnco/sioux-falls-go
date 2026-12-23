@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-05-27
-updatedAt: 2025-05-27
+updatedAt: 2026-12-22
 seo:
   title: "Two Paths to Local Market Dominance with Sioux Falls Go"
   description: "Two Paths to Local Market Dominance with Sioux Falls Go \u2014 local guidance from Sioux Falls Go."

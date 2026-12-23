@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-04-07
-updatedAt: 2025-04-07
+updatedAt: 2026-12-22
 seo:
   title: "Turn The Sioux Falls Go Postcard into a power Sales Machine"
   description: "Turn The Sioux Falls Go Postcard into a power Sales Machine \u2014 local guidance from Sioux Falls Go."

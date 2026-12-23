@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-19
-updatedAt: 2026-11-19
+updatedAt: 2026-12-22
 seo:
   title: "Broken Garage Door Spring in Sioux Falls What to Do"
   description: "Loud bang, door won't lift? Learn how to spot a broken spring, get your car out safely, and know what a fair repair visit looks like in Sioux Falls."

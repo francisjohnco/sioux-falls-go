@@ -12,7 +12,7 @@ evergreen: true
 author: "SAJMedia"
 aiAssisted: true
 publishedAt: 2026-11-20
-updatedAt: 2026-11-20
+updatedAt: 2026-12-22
 seo:
   title: "Marketing Is More Than a Website, 3 Ways to Win"
   description: "Sioux Falls business owners: get found, get chosen, and get remembered. Three practical steps that actually bring in customers beyond just having a website."

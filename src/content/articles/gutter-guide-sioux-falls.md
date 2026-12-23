@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-03
-updatedAt: 2026-10-03
+updatedAt: 2026-12-22
 seo:
   title: "Gutters for a Sioux Falls Home, the Homeowner's Guide"
   description: "What gutters actually do for a Sioux Falls home, what goes wrong here, and how to pick the right system. Practical answers for local homeowners."

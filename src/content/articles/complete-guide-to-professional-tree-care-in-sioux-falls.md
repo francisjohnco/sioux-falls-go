@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-07-09
-updatedAt: 2025-07-09
+updatedAt: 2026-12-22
 seo:
   title: "Complete Guide to Professional Tree Care in Sioux Falls"
   description: "Complete Guide to Professional Tree Care in Sioux Falls \u2014 local guidance from Sioux Falls Go."

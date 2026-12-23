@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-19
-updatedAt: 2026-11-19
+updatedAt: 2026-12-22
 seo:
   title: "Aging in Place Bathroom Updates in Sioux Falls"
   description: "Low-threshold showers, grab bars, and comfort-height toilets explained for Sioux Falls homeowners. Plan now so your bathroom works safely for decades."

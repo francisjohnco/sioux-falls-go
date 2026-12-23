@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-04
-updatedAt: 2026-11-04
+updatedAt: 2026-12-22
 seo:
   title: "Bathroom Remodel Timeline in Sioux Falls What to Expect"
-  description: "Sioux Falls homeowners: here's what each remodel stage actually involves, what slows it down, and how to survive weeks without your only bathroom."
+  description: "Sioux Falls homeowners, what each remodel stage actually involves, what slows it down, and how to survive weeks without your only bathroom."
 heroImage: "https://images.pexels.com/photos/1909791/pexels-photo-1909791.jpeg"
 heroImageAlt: "Remodeled bathroom with teal walls, granite double vanity, soaking tub, and glass shower enclosure."
 heroImageCredit:

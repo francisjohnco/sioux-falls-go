@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-09
-updatedAt: 2026-10-09
+updatedAt: 2026-12-22
 seo:
   title: "Water Heater Repair or Replace in Sioux Falls"
   description: "Sioux Falls hard water hits water heaters hard. Learn the signs that mean repair vs. replace, what age and leaks tell you, and when to get a second opinion."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-17
-updatedAt: 2026-10-17
+updatedAt: 2026-12-22
 seo:
   title: "Where Your Kitchen Remodel Budget Goes in Sioux Falls"
   description: "No vague totals here. See exactly where kitchen remodel money goes in Sioux Falls, from cabinets to hidden surprises, plus what to ask before you sign."

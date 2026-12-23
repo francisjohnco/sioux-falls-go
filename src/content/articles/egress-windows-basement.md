@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-15
-updatedAt: 2026-12-15
+updatedAt: 2026-12-22
 seo:
   title: "Egress Windows for a Sioux Falls Basement"
   description: "Planning a basement bedroom in Sioux Falls? Learn why egress windows matter, what permits you need, and what to ask before any contractor cuts a wall."
@@ -40,7 +40,7 @@ Sioux Falls homebuilders and inspectors take this seriously, and so do local con
 
 This is the part that surprises many homeowners. Enlarging a basement window opening means cutting through the foundation wall, which is structural by definition.
 
-According to the City of Sioux Falls Building Permit FAQs, window and exterior door replacement is on the list of projects that require a building permit. Enlarging an existing opening goes further than a simple replacement and requires a full Residential Building Contractor license, not just the Repair and Replacement license that covers standard window swaps. The City publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors, and you should check it before signing anything.
+Under the City of Sioux Falls residential code, replacing windows or exterior doors in the same-size opening on a detached, owner-occupied single-family home does not need a building permit. Enlarging an opening, or the same work on a rental or townhome, still does. The City's Building Permit FAQ page still lists window and door replacement as permit projects, so call Building Services at 605-367-8670 to confirm for your house. Enlarging an existing opening goes further than a simple replacement and requires a full Residential Building Contractor license, not just the Repair and Replacement license that covers standard window swaps. The City publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors, and you should check it before signing anything.
 
 For homes outside Sioux Falls city limits, Minnehaha County Planning and Zoning lists enlarging windows or doors as a structural change that also requires a building permit. The process is similar but runs through the county office rather than the city.
 

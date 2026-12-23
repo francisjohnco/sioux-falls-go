@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-28
-updatedAt: 2026-10-28
+updatedAt: 2026-12-22
 seo:
   title: "When to Get a Second HVAC Opinion in Sioux Falls"
   description: "Sioux Falls homeowners share quotes hundreds apart for the same part. Here is exactly when a second opinion pays off and what to ask for in writing."

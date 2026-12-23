@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-12
-updatedAt: 2026-11-12
+updatedAt: 2026-12-22
 seo:
   title: "Radon Testing in Sioux Falls Basements 2025 Guide"
   description: "Minnehaha County's mean radon level is 6.5 pCi/L, nearly double the EPA action level. Here is what to test, what results mean, and what to do next."

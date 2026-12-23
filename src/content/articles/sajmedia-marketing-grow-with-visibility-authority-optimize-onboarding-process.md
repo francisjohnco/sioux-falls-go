@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-02-10
-updatedAt: 2025-02-10
+updatedAt: 2026-12-22
 seo:
   title: "Sioux Falls Digital Marketing Spotlight"
   description: "SAJMedia Marketing: Grow with Visibility, Authority, & Optimize Onboarding Process \u2014 local guidance from Sioux Falls Go."

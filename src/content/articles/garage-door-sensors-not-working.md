@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-02
-updatedAt: 2026-12-02
+updatedAt: 2026-12-22
 seo:
   title: "Garage Door Sensors Not Working? Sioux Falls Checks"
   description: "Blinking light, door won't close? Check alignment, dirty lenses, and sunlight glare first. Step-by-step sensor fixes for Sioux Falls homeowners, plus when to call."

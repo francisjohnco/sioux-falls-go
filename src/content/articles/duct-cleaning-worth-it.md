@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-31
-updatedAt: 2026-10-31
+updatedAt: 2026-12-22
 seo:
   title: "Is Duct Cleaning Worth It in Sioux Falls? What to Know"
   description: "Sioux Falls homeowners share concerns about paying for duct work that wasn't done. Learn when cleaning makes sense, what a real job looks like, and red flags to avoid."
@@ -100,6 +100,6 @@ What it probably will not do: fix uneven heating, solve air quality problems cau
 
 If cold rooms or uneven heat are your real concern, the ductwork sealing and airflow issues covered in [Cold Rooms and Uneven Heat, Causes and Fixes](/guides/uneven-heating-cold-rooms) are more directly relevant than cleaning.
 
-Sioux Falls homes also deal with hard water from the Big Sioux Aquifer, which runs at roughly 12 to 15 grains per gallon. That hardness does not affect ducts, but it does affect humidifiers and coils. If indoor air quality in winter is your concern, the [whole-home humidifier guide](/guides/whole-home-humidifier-sioux-falls) addresses the dry-air side of that problem specifically.
+Sioux Falls homes also deal with hard water from the Big Sioux Aquifer, which runs at about 10 to 15 grains per gallon. That hardness does not affect ducts, but it does affect humidifiers and coils. If indoor air quality in winter is your concern, the [whole-home humidifier guide](/guides/whole-home-humidifier-sioux-falls) addresses the dry-air side of that problem specifically.
 
 The bottom line: duct cleaning is worth it in specific situations, and a waste of money in many others. Know which situation you are in before you hire anyone, ask the right questions upfront, and insist on documentation that the work was actually completed.

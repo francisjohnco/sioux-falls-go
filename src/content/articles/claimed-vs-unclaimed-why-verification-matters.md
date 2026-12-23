@@ -9,9 +9,9 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-09-01
-updatedAt: 2026-09-01
+updatedAt: 2026-12-22
 seo:
-  title: "Claimed vs. Unclaimed: Why Verification Changes Everything on Sioux Falls Go"
+  title: "Claimed or Unclaimed and Why Verification Matters"
   description: "See exactly what changes when a Sioux Falls Go business claims and verifies its listing. Authenticity, trust, branding, local SEO, and priority placement."
 embeddedFaqs:
   - question: "What does it actually mean to claim a Sioux Falls Go listing?"

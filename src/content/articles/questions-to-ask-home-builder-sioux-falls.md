@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-23
-updatedAt: 2026-11-23
+updatedAt: 2026-12-22
 seo:
   title: "25 Questions to Ask a Custom Home Builder Sioux Falls"
   description: "Before you sign anything, ask these 25 questions. Covers licenses, contracts, schedules, and warranties specific to building in Sioux Falls."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-09
-updatedAt: 2026-12-09
+updatedAt: 2026-12-22
 seo:
   title: "Rim Joist Insulation in Sioux Falls Homes Explained"
   description: "Sioux Falls rim joists are a top source of cold rooms and high bills. Learn why they leak, what materials work, and when to DIY versus hire a pro."

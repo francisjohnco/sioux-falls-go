@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-21
-updatedAt: 2026-10-21
+updatedAt: 2026-12-22
 seo:
   title: "Downspouts and Gutter Drainage for Sioux Falls Homes"
   description: "Water pooling by your foundation? Learn where downspouts should drain, when extensions help, and the signs drainage is quietly failing in Sioux Falls."

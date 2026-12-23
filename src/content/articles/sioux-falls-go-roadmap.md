@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-07-28
-updatedAt: 2025-07-28
+updatedAt: 2026-12-22
 seo:
   title: "Sioux Falls Go Roadmap"
   description: "Sioux Falls Go Roadmap \u2014 local guidance from Sioux Falls Go."

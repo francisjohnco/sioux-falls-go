@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-11
-updatedAt: 2026-12-11
+updatedAt: 2026-12-22
 seo:
   title: "Custom vs Production Builders in Sioux Falls 2026"
   description: "Not all builders work the same way. Learn how custom, semi-custom, and production builders differ in Sioux Falls, what each costs, and which fits your plans."

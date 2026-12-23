@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-29
-updatedAt: 2026-11-29
+updatedAt: 2026-12-22
 seo:
   title: "Are Insulated Garage Doors Worth It in Sioux Falls?"
   description: "Sioux Falls winters hit hard. Here is what R value means, who benefits most, and honest limits on energy savings before you spend more on insulation."

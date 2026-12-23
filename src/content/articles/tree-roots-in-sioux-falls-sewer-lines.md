@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-15
-updatedAt: 2026-12-15
+updatedAt: 2026-12-22
 seo:
   title: "Tree Roots in Sioux Falls Sewer Lines Signs and Fixes"
   description: "Roots in drain pipes are a top cause of sewer backups in Sioux Falls. Learn the warning signs, clearing vs. repair options, and what to ask before you pay."

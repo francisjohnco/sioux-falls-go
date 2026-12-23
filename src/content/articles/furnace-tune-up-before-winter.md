@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-13
-updatedAt: 2026-10-13
+updatedAt: 2026-12-22
 seo:
   title: "Furnace Tune-Up Before Winter in Sioux Falls Worth It?"
-  description: "Sioux Falls winters hit hard and fast. Here's what a real furnace tune-up includes, what it costs nationally, and the red flags that mean walk away."
+  description: "Sioux Falls winters hit hard and fast. What a real furnace tune-up includes, what it costs nationally, and the red flags that mean walk away."
 heroImage: "https://images.pexels.com/photos/41329784/pexels-photo-41329784.jpeg"
 heroImageAlt: "A furnace and water heater stand in a clean unfinished basement with exposed ductwork overhead."
 heroImageCredit:
@@ -57,7 +57,7 @@ That extended season is exactly why fall timing matters for furnace maintenance 
 
 Fall is also when HVAC companies are busiest with tune-up requests, so scheduling early, September if possible, usually means shorter waits and more appointment flexibility. Sioux Falls homeowners who have worked with local companies mention in their reviews that getting an appointment during peak demand can be difficult. Book early and you avoid that entirely.
 
-One more local factor: Sioux Falls water is hard, running roughly 12 to 15 grains per gallon from the Big Sioux Aquifer. High-efficiency condensing furnaces produce condensate that drains through a line, and mineral buildup in that line is a real possibility here. A good fall tune-up includes checking and clearing that drain before it causes a lockout mid-winter.
+One more local factor: Sioux Falls water is hard, running about 10 to 15 grains per gallon from the Big Sioux Aquifer. High-efficiency condensing furnaces produce condensate that drains through a line, and mineral buildup in that line is a real possibility here. A good fall tune-up includes checking and clearing that drain before it causes a lockout mid-winter.
 
 ## What You Can Do Yourself Before the Technician Arrives
 

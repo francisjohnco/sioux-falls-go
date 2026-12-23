@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-10
-updatedAt: 2026-12-10
+updatedAt: 2026-12-22
 seo:
   title: "Commercial Overhead Door Repair in Sioux Falls 2025"
   description: "Sioux Falls shops, warehouses, and dock facilities: door types, high-cycle springs, maintenance contracts, and downtime planning before winter hits hard."

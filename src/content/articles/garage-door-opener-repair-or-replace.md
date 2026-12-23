@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-22
 seo:
   title: "Garage Door Opener Repair or Replace in Sioux Falls"
   description: "Signs your opener can be fixed vs. replaced, chain vs. belt vs. wall mount, battery backup, and smart features. Local Sioux Falls guidance inside."

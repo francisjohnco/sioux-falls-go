@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-11
-updatedAt: 2026-11-11
+updatedAt: 2026-12-22
 seo:
   title: "Deck Footings and Frost Heave in Sioux Falls"
   description: "Sioux Falls freeze-thaw cycles can lift deck footings and wreck your frame. Learn why depth matters, how to spot heave, and what to do about it."

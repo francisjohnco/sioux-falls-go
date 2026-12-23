@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-06
-updatedAt: 2026-12-06
+updatedAt: 2026-12-22
 seo:
   title: "Smart Garage Door Openers Worth It in Sioux Falls?"
   description: "Real costs, security features, and cold-weather limits of smart garage door openers in Sioux Falls. Includes what add-on controllers do and what to ask before buying."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-17
-updatedAt: 2026-11-17
+updatedAt: 2026-12-22
 seo:
   title: "Garage Door Repair in Sioux Falls, Complete Guide 2025"
   description: "Broken spring, stuck door, or failed opener in Sioux Falls? Get repair costs, safety rules, winter tips, and how to check a company's city license before you hire."

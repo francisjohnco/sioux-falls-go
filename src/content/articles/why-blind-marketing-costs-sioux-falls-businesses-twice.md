@@ -12,7 +12,7 @@ evergreen: true
 author: "SAJMedia"
 aiAssisted: true
 publishedAt: 2026-11-28
-updatedAt: 2026-11-28
+updatedAt: 2026-12-22
 seo:
   title: "Blind Marketing Costs Local Businesses Twice"
   description: "Paying for marketing that misses the real problem costs you twice, once in spend and again in lost revenue. Here is how Sioux Falls owners can find the real leak."

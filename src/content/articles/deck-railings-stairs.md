@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-05
-updatedAt: 2026-12-05
+updatedAt: 2026-12-22
 seo:
   title: "Choosing Deck Railings and Stairs in Sioux Falls"
   description: "Sioux Falls winters are hard on deck railings and stairs. Learn which materials hold up, what to ask your builder, and what to watch for before you sign."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-10
-updatedAt: 2026-11-10
+updatedAt: 2026-12-22
 seo:
   title: "New Floors in Sioux Falls: The Complete Homeowner's Guide"
   description: "Sioux Falls homeowners: pick the right floor for every room, survive our humidity swings, compare quotes, and know what install day actually looks like."
@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Replacing floors is one of the bigger decisions you'll make in a home, and in Sioux Falls it comes with a few wrinkles you won't read about in a generic buying guide. Our climate swings from brutally dry winters to humid summers, our soil can shift, and the Big Sioux Aquifer feeds water that runs 12.8 to 15 grains per gallon of hardness, which affects how basements feel and how moisture behaves underfoot. This guide walks you through every stage, from picking a material in the store to caring for the floor five years later, and links to deeper articles at each step so you're never stuck.
+Replacing floors is one of the bigger decisions you'll make in a home, and in Sioux Falls it comes with a few wrinkles you won't read about in a generic buying guide. Our climate swings from brutally dry winters to humid summers, our soil can shift, and the Big Sioux Aquifer feeds water that runs about 10 to 15 grains per gallon of hardness, which affects how basements feel and how moisture behaves underfoot. This guide walks you through every stage, from picking a material in the store to caring for the floor five years later, and links to deeper articles at each step so you're never stuck.
 
 ## Choosing the Right Material, Room by Room
 
@@ -155,4 +155,4 @@ A few universal rules:
 - Clean spills immediately on any surface.
 - Follow the specific cleaning instructions in your warranty document.
 
-For a deeper look at how South Dakota's seasonal extremes affect your floors year after year, see [Flooring and South Dakota Winters: What Every Sioux Falls Homeowner Should Know](/guides/flooring-south-dakota-winters-sioux-falls).
+For a deeper look at how South Dakota's seasonal extremes affect your floors year after year, see [Flooring and South Dakota Winters: What Every Sioux Falls Homeowner Should Know](/guides/how-to-choose-a-flooring-contractor-in-sioux-falls).

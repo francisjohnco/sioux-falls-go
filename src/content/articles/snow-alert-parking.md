@@ -15,7 +15,7 @@ publishedAt: 2026-10-27
 updatedAt: 2026-10-27
 seo:
   title: "Sioux Falls Snow Alert Parking Rules and Tracker"
-  description: "When a Sioux Falls snow alert is declared, street parking rules change fast. Here's what the alert means, how the tracker works, and how to avoid a ticket or tow."
+  description: "When a Sioux Falls snow alert is declared, street parking rules change fast. What the alert means, how the tracker works, and how to avoid a ticket or tow."
 heroImage: "https://images.pexels.com/photos/9992257/pexels-photo-9992257.png"
 heroImageAlt: "A man operates a green snow blower to clear a snow-covered driveway on a cold winter day."
 heroImageCredit:

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-20
-updatedAt: 2026-11-20
+updatedAt: 2026-12-22
 seo:
   title: "How to Choose a Custom Home Builder in Sioux Falls"
   description: "A step-by-step vetting guide: license checks, Parade of Homes tips, contract red flags, and the right questions for Sioux Falls custom builders in 2026."

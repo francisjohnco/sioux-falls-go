@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-04
-updatedAt: 2026-12-04
+updatedAt: 2026-12-22
 seo:
   title: "Garage Door Bottom Seal Replacement Sioux Falls Guide"
   description: "Sioux Falls winters destroy bottom seals fast. Learn the seal types, how to spot wear, fix uneven floors, and when to call a pro. Real local details inside."

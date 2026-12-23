@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2026-07-22
-updatedAt: 2026-07-22
+updatedAt: 2026-12-22
 seo:
   title: "How to Know When a Tree Needs to Come Down in South Dakota"
   description: "How to Know When a Tree Needs to Come Down in South Dakota \u2014 local guidance from Sioux Falls Go."

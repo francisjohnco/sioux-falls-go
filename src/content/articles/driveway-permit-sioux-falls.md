@@ -15,7 +15,7 @@ publishedAt: 2026-11-28
 updatedAt: 2026-11-28
 seo:
   title: "Sioux Falls Driveway Permit: What Homeowners Must Know"
-  description: "The City of Sioux Falls Zoning Department handles driveway permits. Here's what triggers one, who pulls it, and the questions to ask your contractor."
+  description: "The City of Sioux Falls Zoning Department handles driveway permits. What triggers one, who pulls it, and the questions to ask your contractor."
 heroImage: "https://images.pexels.com/photos/40701269/pexels-photo-40701269.jpeg"
 heroImageAlt: "A concrete driveway leads to a detached two-car garage in a suburban backyard under a clear blue sky."
 heroImageCredit:

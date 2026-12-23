@@ -12,7 +12,7 @@ evergreen: true
 author: "SAJMedia"
 aiAssisted: true
 publishedAt: 2026-12-02
-updatedAt: 2026-12-02
+updatedAt: 2026-12-22
 seo:
   title: "Customer Retention for Sioux Falls Small Businesses"
   description: "Keeping a customer costs less than finding one. Here's how Sioux Falls business owners use follow-up, reminders, and referral asks to turn one visit into many."

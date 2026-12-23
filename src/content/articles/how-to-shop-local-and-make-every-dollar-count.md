@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-05-20
-updatedAt: 2025-05-20
+updatedAt: 2026-12-22
 seo:
   title: "How to shop Local (and Make every Dollar count)"
   description: "Discover how Sioux Falls Go makes shopping local exciting, impactful, and easy. Support varified, high-integrity businesses that invest in our community."

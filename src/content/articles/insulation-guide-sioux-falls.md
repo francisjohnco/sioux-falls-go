@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-04
-updatedAt: 2026-10-04
+updatedAt: 2026-12-22
 seo:
   title: "Insulating a Sioux Falls Home, the Homeowner's Guide"
   description: "Sioux Falls homes lose heat fast in a harsh winter. This guide covers attic, walls, basement, air sealing, and how to pick an insulation contractor."
@@ -88,7 +88,7 @@ Rooms above attached garages are their own problem. The garage itself is unheate
 
 The rim joist is the band of framing that sits on top of your foundation wall, right at the edge of the floor. It is exposed to outside temperatures on one side and your basement on the other, and in most Sioux Falls homes built before the 1990s, it is either uninsulated or insulated poorly.
 
-Sioux Falls sits above the Big Sioux Aquifer, and the local water is notably hard (the City of Sioux Falls reports hardness in the 12 to 15 grains per gallon range). That is not a direct insulation problem, but it is a reminder that moisture management is a real concern in basements here. The right insulation for a rim joist depends on whether moisture is present and how the space is used.
+Sioux Falls sits above the Big Sioux Aquifer, and the local water is notably hard (the City of Sioux Falls reports hardness of about 10 to 15 grains per gallon). That is not a direct insulation problem, but it is a reminder that moisture management is a real concern in basements here. The right insulation for a rim joist depends on whether moisture is present and how the space is used.
 
 Spray foam is often the preferred material for rim joists because it insulates and air seals in a single step. Cut-and-cobble rigid foam with canned foam at the edges is a common DIY approach. [Basement Rim Joists, the Hidden Cold Spot](/guides/rim-joist-insulation) covers both options, the moisture considerations, and when it makes sense to hire a pro versus tackle it yourself.
 

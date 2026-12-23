@@ -9,9 +9,9 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2026-02-19
-updatedAt: 2026-02-19
+updatedAt: 2026-12-22
 seo:
-  title: "How Sioux Falls Go Helps Local Businesses Get Chosen More Often"
+  title: "How Sioux Falls Go Helps Local Businesses Get Chosen"
   description: "Learn how Sioux Falls Go helps local businesses become known, trusted, and recommended by the community \u2014 before customers even start searching."
 sourceUrl: "/guides/how-sioux-falls-go-supports-local-businesses"
 heroImage: "https://images.pexels.com/photos/8475204/pexels-photo-8475204.jpeg"

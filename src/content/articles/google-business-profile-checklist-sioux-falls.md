@@ -12,7 +12,7 @@ evergreen: true
 author: "SAJMedia"
 aiAssisted: true
 publishedAt: 2026-12-06
-updatedAt: 2026-12-06
+updatedAt: 2026-12-22
 seo:
   title: "Google Business Profile Checklist for Sioux Falls"
   description: "Step-by-step checklist to optimize your Google Business Profile in Sioux Falls, covering categories, photos, reviews, posts, and monthly upkeep."

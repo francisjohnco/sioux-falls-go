@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-12
-updatedAt: 2026-12-12
+updatedAt: 2026-12-22
 seo:
   title: "Get Your Electrician Quote in Writing in Sioux Falls"
-  description: "A verbal quote that grew on the invoice months later is a real Sioux Falls story. Here's what to get in writing, what to ask, and what to watch for."
+  description: "A verbal quote that grew on the invoice months later is a real Sioux Falls story. What to get in writing, what to ask, and what to watch for."
 heroImage: "https://images.pexels.com/photos/6520085/pexels-photo-6520085.jpeg"
 heroImageAlt: "A man in a work jacket writes on a clipboard under natural side light, focused on the task at hand."
 heroImageCredit:

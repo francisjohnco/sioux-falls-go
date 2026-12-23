@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-14
-updatedAt: 2026-12-14
+updatedAt: 2026-12-22
 seo:
   title: "Clear Snow Around Fire Hydrants and Mailboxes SF"
   description: "Sioux Falls homeowners: here's exactly how to clear fire hydrants and mailboxes after a storm, why it matters, and what the City expects of you."

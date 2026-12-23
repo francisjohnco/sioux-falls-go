@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-01
-updatedAt: 2026-10-01
+updatedAt: 2026-12-22
 seo:
   title: "Heating and Cooling in Sioux Falls Homeowner's Guide"
   description: "Sioux Falls winters hit hard and summers aren't gentle either. This guide covers every HVAC decision a local homeowner faces, from first warning signs to final permits."

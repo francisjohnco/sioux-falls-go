@@ -9,17 +9,13 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-04-30
-updatedAt: 2025-04-30
+updatedAt: 2026-12-22
 seo:
   title: "The Best Free Things to Do in Sioux Falls"
   description: "Discover the best free things to do in Sioux Falls\u2014from water falls and sculpture walks to museums and concerts. Explore BIG fun without spending a dime."
 sourceUrl: "/guides/the-best-free-things-to-do-in-sioux-falls"
-heroImage: "https://images.pexels.com/photos/30558492/pexels-photo-30558492.jpeg"
-heroImageAlt: "A couple walks hand-in-hand along a modern park's cascading water features and landscaped paths at golden hour."
-heroImageCredit:
-  photographer: "Lin."
-  profileUrl: "https://www.pexels.com/@liiiiin"
-  source: "Pexels"
+heroImage: "/images/scenic/falls-park-golden.jpg"
+heroImageAlt: "Water pouring over the quartzite falls at Falls Park in Sioux Falls."
 ---
 
 **The Best Free Things to Do in Sioux Falls**

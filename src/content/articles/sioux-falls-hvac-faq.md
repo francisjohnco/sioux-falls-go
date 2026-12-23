@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-17
-updatedAt: 2026-11-17
+updatedAt: 2026-12-22
 seo:
   title: "Sioux Falls HVAC FAQ, Straight Answers for Homeowners"
   description: "Real answers to the furnace and AC questions Sioux Falls homeowners ask most. What to check, what to ask, what to watch for, and when to call."

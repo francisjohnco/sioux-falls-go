@@ -13,7 +13,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-17
-updatedAt: 2026-11-17
+updatedAt: 2026-12-22
 seo:
   title: "Drain Cleaning in Sioux Falls, the Complete Homeowner Guide"
   description: "Everything Sioux Falls homeowners need to know about clogged drains and sewer lines: warning signs, DIY limits, methods, costs, and choosing a company."
@@ -57,7 +57,7 @@ A few local conditions show up again and again.
 
 **Tree roots.** Mature trees in established neighborhoods send roots toward the moisture inside older sewer pipe. Roots grow back after clearing, so they need a plan, not just a single visit. See [tree roots in Sioux Falls sewer lines](/guides/tree-roots-in-sioux-falls-sewer-lines).
 
-**Hard water.** Water from the Big Sioux Aquifer is hard, roughly 12.8 to 15 grains per gallon, and leaves mineral scale inside pipes over the years. Scale narrows lines and helps clogs form. Read [hard water buildup in Sioux Falls pipes](/guides/hard-water-buildup-in-sioux-falls-pipes).
+**Hard water.** Water from the Big Sioux Aquifer is hard, about 10 to 15 grains per gallon, and leaves mineral scale inside pipes over the years. Scale narrows lines and helps clogs form. Read [hard water buildup in Sioux Falls pipes](/guides/hard-water-buildup-in-sioux-falls-pipes).
 
 **Seasons.** The spring thaw and heavy rain push extra water into the ground and into the sewer system, which is when backups bunch up. Deep winter cold brings its own drain and vent problems. See [spring sewer backups](/guides/spring-sewer-backups-sioux-falls) and [winter drain problems](/guides/winter-drain-problems-sioux-falls).
 

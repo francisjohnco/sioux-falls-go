@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-10
-updatedAt: 2026-12-10
+updatedAt: 2026-12-22
 seo:
   title: "Fixing a Sagging Fence Gate in Sioux Falls"
   description: "Gate not latching? Learn how to diagnose and fix a sagging fence gate in Sioux Falls, from hinge tightening to post replacement and frost damage."

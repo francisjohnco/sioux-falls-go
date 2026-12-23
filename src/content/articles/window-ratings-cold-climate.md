@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-04
-updatedAt: 2026-11-04
+updatedAt: 2026-12-22
 seo:
   title: "Window U-Factor and SHGC Explained for Sioux Falls"
   description: "Frost on the glass? Learn what U-factor and SHGC mean, what ENERGY STAR Northern zone requires, and how to compare two window quotes by their numbers."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-30
-updatedAt: 2026-11-30
+updatedAt: 2026-12-22
 seo:
   title: "New Neighborhoods to Build In Around Sioux Falls 2026"
   description: "Lots in The Sanctuary, Mapleton Highlands, Westwater, Willow Ridge, and more. Real 2026 prices and what to ask before you buy a lot in Sioux Falls."

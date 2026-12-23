@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-16
-updatedAt: 2026-11-16
+updatedAt: 2026-12-22
 seo:
   title: "Wind Damaged Shingles After a Sioux Falls Storm"
   description: "The July 2026 storms hit 72 mph at the Sioux Falls airport. Learn how to spot wind damage, protect your roof, and file your claim correctly."

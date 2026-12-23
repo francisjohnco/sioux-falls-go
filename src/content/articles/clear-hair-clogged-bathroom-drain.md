@@ -13,7 +13,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-08
-updatedAt: 2026-12-08
+updatedAt: 2026-12-22
 seo:
   title: "Clear a Hair Clog in a Sioux Falls Sink or Shower"
   description: "Step-by-step checklist to fix a shower drain clogged with hair or a slow bathroom sink. Includes tools, mistakes to avoid, and when to call a Sioux Falls plumber."
@@ -27,7 +27,7 @@ heroImageCredit:
 
 Hair clogs are the most common drain problem in any bathroom, and they are also one of the few you can almost always fix yourself without spending a dime on a service call. The catch is knowing which tools are safe, which shortcuts make things worse, and when what looks like a hair clog is actually something else entirely. If you want the full picture on drain problems in Sioux Falls, start with [The Sioux Falls Homeowner's Guide to Drain Cleaning](/guides/drain-cleaning-sioux-falls) and come back here for the step-by-step work.
 
-One thing worth knowing locally: Sioux Falls water is hard, running anywhere from roughly 12 to 15 grains per gallon depending on the season. That mineral load leaves a sticky film inside pipes that hair and soap scum bond to faster than they would in a soft-water city. A clog that seems like pure hair almost always has a mineral-and-soap layer underneath it, and that matters for how you treat it.
+One thing worth knowing locally: Sioux Falls water is hard, running about 10 to 15 grains per gallon depending on the source. That mineral load leaves a sticky film inside pipes that hair and soap scum bond to faster than they would in a soft-water city. A clog that seems like pure hair almost always has a mineral-and-soap layer underneath it, and that matters for how you treat it.
 
 ## Tools You Actually Need (and What to Skip)
 

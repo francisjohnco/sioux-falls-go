@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-01
-updatedAt: 2026-11-01
+updatedAt: 2026-12-22
 seo:
   title: "Property Lines and Fence Surveys in Sioux Falls"
   description: "Before you dig a single post, know exactly where your lot ends. Here's how to find your pins, hire a surveyor, and handle neighbor conversations in Sioux Falls."

@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-24
-updatedAt: 2026-11-24
+updatedAt: 2026-12-22
 seo:
   title: "Garage Door Repair Scams Sioux Falls Red Flags"
-  description: "Sioux Falls homeowners: spot bait-and-switch pricing, fake local companies, and pressure tactics before you pay. Practical steps and local license checks included."
+  description: "Sioux Falls homeowners: spot bait-and-switch pricing, fake local companies, and pressure tactics before you pay."
 heroImage: "https://images.pexels.com/photos/21853691/pexels-photo-21853691.jpeg"
 heroImageAlt: "Suburban homes with white garage doors line a quiet residential street under a partly cloudy blue sky."
 heroImageCredit:

@@ -17,7 +17,7 @@ author: "Sioux Falls Go Editorial"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2023-12-17
-updatedAt: 2023-12-17
+updatedAt: 2026-12-22
 seo:
   title: "Plumber Costs in Sioux Falls (2024 Guide)"
   description: "Real price ranges for plumbing work in Sioux Falls. Service calls, drain cleaning, water heater replacement, and why hard water changes the math."
@@ -41,7 +41,7 @@ Most plumbing service calls in Sioux Falls run $85 to $150 for the visit and dia
 
 ## Why Sioux Falls plumbing costs skew a little higher than the national averages you'll find online
 
-Sioux Falls water is hard. Most sources put it in the 12.8 to 15 grains per gallon range, drawn largely from the Big Sioux Aquifer. Hard water accelerates scale buildup inside water heaters, faucets, and fixtures, which means appliances here often need service or replacement sooner than the same units would in a city with softer water. If your water heater is failing years "early," that's usually why.
+Sioux Falls water is hard. Most sources put it at about 10 to 15 grains per gallon, drawn largely from the Big Sioux Aquifer. Hard water accelerates scale buildup inside water heaters, faucets, and fixtures, which means appliances here often need service or replacement sooner than the same units would in a city with softer water. If your water heater is failing years "early," that's usually why.
 
 The other local factor is our frost line. Sioux Falls requires water lines to be buried at least 42 inches deep, a local amendment to the international code, not the national default, specifically because of how hard our ground freezes. That depth requirement affects the cost of any job that involves running new water line, since it's simply more digging than in a milder climate.
 

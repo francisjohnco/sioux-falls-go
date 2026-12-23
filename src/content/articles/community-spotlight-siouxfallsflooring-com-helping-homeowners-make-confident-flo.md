@@ -9,9 +9,9 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2026-02-01
-updatedAt: 2026-02-01
+updatedAt: 2026-12-22
 seo:
-  title: "Sioux Falls Flooring: Helping Homeowners Make Confident Flooring Choic"
+  title: "Sioux Falls Flooring Helps Homeowners Choose Floors"
   description: "Discover how Sioux Falls Flooring helps homeowners navigate flooring repairs, installations, and contractor choices with honest, local guidance and expert insig"
 sourceUrl: "/guides/community-spotlight-siouxfallsflooring-com-helping-homeowners-make-confident-flo"
 heroImage: "https://images.pexels.com/photos/8146213/pexels-photo-8146213.jpeg"

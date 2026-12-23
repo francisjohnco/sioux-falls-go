@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-29
-updatedAt: 2026-10-29
+updatedAt: 2026-12-22
 seo:
   title: "Roof Insurance Claim South Dakota, A Step-by-Step Guide"
   description: "Filing a hail claim on your Sioux Falls roof? Learn each step from first call to final check, including what to do if your insurer pays short or denies."

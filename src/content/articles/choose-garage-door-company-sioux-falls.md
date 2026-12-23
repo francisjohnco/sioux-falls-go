@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-23
-updatedAt: 2026-11-23
+updatedAt: 2026-12-22
 seo:
   title: "How to Choose a Garage Door Company in Sioux Falls"
   description: "Check city licenses at siouxfalls.gov, get written quotes, and ask the right questions. A step-by-step guide to hiring a garage door company in Sioux Falls."

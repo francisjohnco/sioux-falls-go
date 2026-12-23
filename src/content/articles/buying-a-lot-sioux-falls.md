@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-25
-updatedAt: 2026-11-25
+updatedAt: 2026-12-22
 seo:
   title: "Buying a Building Lot in Sioux Falls What to Check"
-  description: "Lots in Sioux Falls range from $150K to over $550K. Here's what to check before you buy: covenants, utilities, soil, school lines, and more."
+  description: "Lots in Sioux Falls range from $150K to over $550K. What to check before you buy: covenants, utilities, soil, school lines, and more."
 ---
 
 Buying a lot feels like the exciting part, the moment when building a custom home gets real. But the lot you choose shapes almost every decision that comes after it, from your foundation type to your builder options to your monthly utility bills for the next 30 years. Before you wire a deposit or sign a purchase agreement, there are roughly a dozen things worth checking, and several of them can be deal-breakers that no amount of negotiation will fix. This article walks through each one so you can ask the right questions before you're committed. For the full picture of what comes after the lot purchase, see [How to Build a Custom Home in Sioux Falls (2026 Guide)](/guides/build-custom-home-sioux-falls).

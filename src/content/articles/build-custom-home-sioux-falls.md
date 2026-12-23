@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-16
-updatedAt: 2026-11-16
+updatedAt: 2026-12-22
 seo:
   title: "How to Build a Custom Home in Sioux Falls 2026"
   description: "From budget and lot selection to permits and move-in day, this complete 2026 guide covers every step of building a custom home in Sioux Falls, SD."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-09
-updatedAt: 2026-10-09
+updatedAt: 2026-12-22
 seo:
   title: "Snow Removal in Sioux Falls, the Homeowner's Guide"
   description: "City rules, sidewalk deadlines, snow alerts, hiring tips, and ice melt advice for Sioux Falls homeowners. Real local facts, no filler."

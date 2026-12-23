@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2026-12-22
 seo:
   title: "New Garage Door Resale Value in Sioux Falls Homes"
-  description: "A new garage door can boost curb appeal before you list, but repair often does the same job. Here's what Sioux Falls buyers and inspectors actually notice."
+  description: "A new garage door can boost curb appeal before you list, but repair often does the same job. What Sioux Falls buyers and inspectors actually notice."
 heroImage: "https://images.pexels.com/photos/36777988/pexels-photo-36777988.jpeg"
 heroImageAlt: "A two-story white suburban home with a large white garage door, manicured lawn, and concrete driveway under a partly cloudy sky."
 heroImageCredit:

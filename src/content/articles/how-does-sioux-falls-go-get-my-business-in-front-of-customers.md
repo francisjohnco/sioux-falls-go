@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2026-02-26
-updatedAt: 2026-02-26
+updatedAt: 2026-12-22
 seo:
   title: "How Sioux Falls Go Gets You In Front of Local Customers"
   description: "Sioux Falls Go get your business in front of customers in few different ways. Here are 7 ways we positions your business to be front and center of local search."

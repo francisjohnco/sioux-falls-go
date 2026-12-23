@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-11
-updatedAt: 2026-11-11
+updatedAt: 2026-12-22
 seo:
   title: "Hard Water in Sioux Falls: What It Does to Your Plumbing"
   description: "Sioux Falls water runs 10 to 15 grains per gallon. Learn what that hardness does to pipes, water heaters, and fixtures, and what to ask a plumber."

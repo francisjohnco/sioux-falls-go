@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-23
-updatedAt: 2026-11-23
+updatedAt: 2026-12-22
 seo:
   title: "Where to Put Snow in Sioux Falls Without Breaking Rules"
   description: "City ordinance bans snow in the street. Here's where snow piles are legal, safe for sight lines, and won't flood your yard come spring in Sioux Falls."

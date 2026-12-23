@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-18
-updatedAt: 2026-11-18
+updatedAt: 2026-12-22
 seo:
   title: "Custom Home Cost in Sioux Falls 2026 Full Breakdown"
   description: "Lot prices from $150K to $550K+, plus site work, permits, and design costs. Real Sioux Falls numbers and what actually moves your per-square-foot price."

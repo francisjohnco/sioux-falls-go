@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-01-16
-updatedAt: 2025-01-16
+updatedAt: 2026-12-22
 seo:
   title: "Shine Bright With The Sioux Falls Go Postcard"
   description: "Shine Bright With The Sioux Falls Go Postcard \u2014 local guidance from Sioux Falls Go."

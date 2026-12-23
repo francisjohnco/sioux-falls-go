@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-13
-updatedAt: 2026-11-13
+updatedAt: 2026-12-22
 seo:
   title: "What Remodelers Find Under Old Bathroom Tile in SF"
   description: "Sioux Falls remodelers regularly uncover rot, failed waterproofing, and mold under old tile. Learn the warning signs, what causes it, and how to handle it."

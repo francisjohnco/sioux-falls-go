@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-20
-updatedAt: 2026-11-20
+updatedAt: 2026-12-22
 seo:
   title: "Repair or Replace Your Deck in Sioux Falls"
   description: "Frame rot, frost heave, or just worn boards? Here's how Sioux Falls homeowners decide whether to repair or replace a deck, with questions to ask."

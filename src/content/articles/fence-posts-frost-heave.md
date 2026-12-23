@@ -15,7 +15,7 @@ publishedAt: 2026-11-19
 updatedAt: 2026-11-19
 seo:
   title: "Why Fence Posts Heave and Lean in Sioux Falls"
-  description: "Posts heaving or leaning after winter? Sioux Falls clay soil and freeze-thaw cycles are usually the cause. Here's what happens and how to fix it."
+  description: "Posts heaving or leaning after winter? Sioux Falls clay soil and freeze-thaw cycles are usually the cause. What happens and how to fix it."
 heroImage: "https://images.pexels.com/photos/754276/pexels-photo-754276.jpeg"
 heroImageAlt: "Snow-covered wooden privacy fence along a suburban backyard on a sunny winter day."
 heroImageCredit:

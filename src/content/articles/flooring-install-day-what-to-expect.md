@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-09
-updatedAt: 2026-12-09
+updatedAt: 2026-12-22
 seo:
   title: "What to Expect on Flooring Install Day in Sioux Falls"
   description: "Prep your home right before the crew arrives. Covers furniture, dust, timelines, wall protection, and the final walkthrough for Sioux Falls installs."

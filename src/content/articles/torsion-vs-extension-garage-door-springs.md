@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-30
-updatedAt: 2026-11-30
+updatedAt: 2026-12-22
 seo:
   title: "Torsion vs Extension Garage Door Springs Sioux Falls"
-  description: "Learn how torsion and extension springs differ, which you have, how long they last, and why the type matters for Sioux Falls winters. Steps and local tips inside."
+  description: "Learn how torsion and extension springs differ, which you have, how long they last, and why the type matters for Sioux Falls winters."
 heroImage: "https://images.pexels.com/photos/15267098/pexels-photo-15267098.jpeg"
 heroImageAlt: "A wide suburban garage with three white doors on a blue building at the end of a concrete driveway on a clear winter day."
 heroImageCredit:

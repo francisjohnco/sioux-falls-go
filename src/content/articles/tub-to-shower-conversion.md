@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-01
-updatedAt: 2026-11-01
+updatedAt: 2026-12-22
 seo:
   title: "Tub to Shower Conversion in Sioux Falls, 2025 Guide"
   description: "One-day prefab or custom tile? Sioux Falls homeowners compare both options: waterproofing, cleaning, resale, and what to ask before you decide."

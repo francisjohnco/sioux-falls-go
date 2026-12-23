@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-20
-updatedAt: 2026-11-20
+updatedAt: 2026-12-22
 seo:
   title: "Cracked Concrete in Sioux Falls: Repair or Replace?"
   description: "Sioux Falls freeze-thaw cycles crack concrete fast. Learn which cracks you can repair, which mean replacement, and what mudjacking vs. foam lifting involves."

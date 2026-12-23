@@ -12,7 +12,7 @@ evergreen: true
 author: "SAJMedia"
 aiAssisted: true
 publishedAt: 2026-11-30
-updatedAt: 2026-11-30
+updatedAt: 2026-12-22
 seo:
   title: "How Reviews Win or Lose Sioux Falls Customers"
   description: "In a city growing by 5,000 residents a year, your Google reviews decide whether strangers call you or scroll past. Here's how to earn and protect them."

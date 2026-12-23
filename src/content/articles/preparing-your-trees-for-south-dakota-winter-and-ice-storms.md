@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2026-07-22
-updatedAt: 2026-07-22
+updatedAt: 2026-12-22
 seo:
   title: "Preparing Your Trees for South Dakota Winter and Ice Storms"
   description: "Preparing Your Trees for South Dakota Winter and Ice Storms \u2014 local guidance from Sioux Falls Go."

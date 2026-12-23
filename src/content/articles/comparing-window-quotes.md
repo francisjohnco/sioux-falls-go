@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-19
-updatedAt: 2026-11-19
+updatedAt: 2026-12-22
 seo:
   title: "How to Compare Window Replacement Quotes in Sioux Falls"
-  description: "Window installation cost in Sioux Falls varies widely. Here's what drives the difference and the exact questions to ask before you sign anything."
+  description: "Window installation cost in Sioux Falls varies widely. What drives the difference and the exact questions to ask before you sign anything."
 heroImage: "https://images.pexels.com/photos/20773072/pexels-photo-20773072.jpeg"
 heroImageAlt: "Large white-framed windows flood a bright residential living room with natural light beside a stone fireplace."
 heroImageCredit:
@@ -72,7 +72,7 @@ Line items that commonly separate quotes include:
 - Painting or finishing of new trim
 - Permit fees
 
-On permits: the City of Sioux Falls lists window and exterior door replacement as a project that requires a building permit. The City's currently licensed contractors list is published at siouxfalls.gov/licensed-contractors, and you can confirm whether a contractor holds the right license type for your project. For homes outside the city limits in Minnehaha County, Minnehaha County Planning and Zoning notes that enlarging a window or door opening is a structural change and also requires a permit.
+Under the City of Sioux Falls residential code, replacing windows or exterior doors in the same-size opening on a detached, owner-occupied single-family home does not need a building permit. Enlarging an opening, or the same work on a rental or townhome, still does. The City's Building Permit FAQ page still lists window and door replacement as permit projects, so call Building Services at 605-367-8670 to confirm for your house. The City's currently licensed contractors list is published at siouxfalls.gov/licensed-contractors, and you can confirm whether a contractor holds the right license type for your project. For homes outside the city limits in Minnehaha County, Minnehaha County Planning and Zoning notes that enlarging a window or door opening is a structural change and also requires a permit.
 
 A quote that does not mention a permit is worth questioning. Ask directly: who pulls the permit, and is the fee included in this price?
 

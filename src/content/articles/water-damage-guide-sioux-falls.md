@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-11
-updatedAt: 2026-11-11
+updatedAt: 2026-12-22
 seo:
   title: "Water Damage in Your Sioux Falls Home What to Do"
   description: "Burst pipe, flooded basement, hidden leak? This Sioux Falls guide walks you through every step, from shutoff to dry-out to rebuild, with local facts."
@@ -128,7 +128,7 @@ For a full guide to evaluating restoration companies, including questions to ask
 
 Not every water loss starts with a dramatic flood. Some of the most expensive damage in Sioux Falls homes starts quietly.
 
-Sioux Falls sits above the Big Sioux Aquifer and the city's water is notably hard, running between roughly 12 to 15 grains per gallon. That mineral load builds up inside supply lines, water heaters, and appliance hoses over time, accelerating wear. Combined with freeze-thaw cycles and plenty of snow every winter, pipes in exterior walls and unheated crawl spaces are under real seasonal stress.
+Sioux Falls sits above the Big Sioux Aquifer and the city's water is notably hard, running about 10 to 15 grains per gallon. That mineral load builds up inside supply lines, water heaters, and appliance hoses over time, accelerating wear. Combined with freeze-thaw cycles and plenty of snow every winter, pipes in exterior walls and unheated crawl spaces are under real seasonal stress.
 
 Common sources worth knowing:
 

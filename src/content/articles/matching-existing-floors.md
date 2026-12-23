@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-02
-updatedAt: 2026-12-02
+updatedAt: 2026-12-22
 seo:
   title: "Matching Existing Floors in Sioux Falls: What to Expect"
   description: "Matching hardwood or LVP in a Sioux Falls home is harder than it looks. Here's why, what sample boards reveal, and when to redo a whole area instead."

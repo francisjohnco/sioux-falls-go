@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-13
-updatedAt: 2026-11-13
+updatedAt: 2026-12-22
 seo:
   title: "Concrete Driveways and Patios in Sioux Falls Complete Guide"
-  description: "Sioux Falls freeze-thaw cycles, clay soil, and drainage all shape how long concrete lasts. This guide covers permits, timing, repair vs. replace, and choosing a contractor."
+  description: "Sioux Falls freeze-thaw cycles, clay soil, and drainage all shape how long concrete lasts. This guide covers permits, timing, repair vs."
 heroImage: "https://images.pexels.com/photos/33405139/pexels-photo-33405139.jpeg"
 heroImageAlt: "Workers pour and spread freshly mixed concrete from a mixer truck to form a residential driveway on a sunny day."
 heroImageCredit:
@@ -131,7 +131,7 @@ For a detailed explanation of what each cost factor means and what questions to 
 
 ## Keeping Your Concrete in Good Shape After the Pour
 
-A new driveway or patio is an investment, and what happens in the first winter matters a lot. Sioux Falls hard water (the Big Sioux Aquifer produces water in the range of 12.8 to 15 grains per gallon) leaves mineral deposits, and road salt carried in by tires accelerates surface scaling on concrete, especially in the first year or two before the slab has fully cured.
+A new driveway or patio is an investment, and what happens in the first winter matters a lot. Sioux Falls hard water (the Big Sioux Aquifer produces water about 10 to 15 grains per gallon) leaves mineral deposits, and road salt carried in by tires accelerates surface scaling on concrete, especially in the first year or two before the slab has fully cured.
 
 A few habits make a real difference:
 

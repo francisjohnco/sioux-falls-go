@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-10
-updatedAt: 2026-11-10
+updatedAt: 2026-12-22
 seo:
   title: "Wood vs Vinyl vs Aluminum Fence in Sioux Falls"
   description: "Sioux Falls winters and clay soil hit every fence material differently. Compare wood, vinyl, aluminum, and chain link before you buy."

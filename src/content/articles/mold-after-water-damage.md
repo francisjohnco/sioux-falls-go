@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-05
-updatedAt: 2026-12-05
+updatedAt: 2026-12-22
 seo:
   title: "Mold After Water Damage in Sioux Falls, Signs to Know"
   description: "Mold can start growing in 24 to 48 hours after water damage. Learn the warning signs, what containment looks like, and when to call a Sioux Falls remediation pro."

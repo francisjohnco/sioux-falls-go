@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-04
-updatedAt: 2026-11-04
+updatedAt: 2026-12-22
 seo:
   title: "Roof Replacement Cost in Sioux Falls What to Expect"
   description: "No Sioux Falls average exists without a quote, but here's every factor that moves the price: size, pitch, materials, permits, and insurance gaps."

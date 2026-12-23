@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-13
-updatedAt: 2026-12-13
+updatedAt: 2026-12-22
 seo:
   title: "Roof Warranties in Sioux Falls, What's Actually Covered"
   description: "Learn the difference between manufacturer and workmanship warranties, what voids them, how to register, and what to ask your roofer before signing anything."

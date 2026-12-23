@@ -9,9 +9,9 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-06-15
-updatedAt: 2025-06-15
+updatedAt: 2026-12-22
 seo:
-  title: "How Getting Featured on Sioux Falls Go Works (For Business Owners)"
+  title: "How Getting Featured on Sioux Falls Go Works"
   description: "How Getting Featured on Sioux Falls Go Works (For Business Owners) \u2014 local guidance from Sioux Falls Go."
 sourceUrl: "/guides/how-getting-featured-on-sioux-falls-go-works-for-business-owners"
 heroImage: "/images/scenic/downtown-2.jpg"

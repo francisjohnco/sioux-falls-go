@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2026-12-22
 seo:
   title: "Building a House in a Sioux Falls Winter: What to Know"
   description: "Frozen ground, cold concrete, and 42-inch frost rules shape winter builds here. Learn what can and cannot happen, plus how to time your start for a target move-in."

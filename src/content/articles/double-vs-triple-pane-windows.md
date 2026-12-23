@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-09
-updatedAt: 2026-11-09
+updatedAt: 2026-12-22
 seo:
   title: "Double or Triple Pane Windows in Sioux Falls 2025"
   description: "Sioux Falls winters hit hard. Here is what actually separates double from triple pane windows on comfort, frost, noise, and ENERGY STAR Northern zone ratings."

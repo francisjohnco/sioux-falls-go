@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-20
-updatedAt: 2026-11-20
+updatedAt: 2026-12-22
 seo:
   title: "Garage Door Won't Open in the Cold Sioux Falls Fixes"
   description: "Frozen to the ground, thickened grease, weak springs? Here are the most likely reasons your garage door fails in a Sioux Falls winter and how to fix each one."

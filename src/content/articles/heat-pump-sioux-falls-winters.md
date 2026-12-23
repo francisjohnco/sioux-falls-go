@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-21
-updatedAt: 2026-10-21
+updatedAt: 2026-12-22
 seo:
   title: "Do Heat Pumps Work in Sioux Falls Winters? What to Know"
-  description: "Sioux Falls winters hit hard. Here's what cold-climate heat pumps can actually do, when a dual-fuel setup makes sense, and what to ask before you buy."
+  description: "Sioux Falls winters hit hard. What cold-climate heat pumps can actually do, when a dual-fuel setup makes sense, and what to ask before you buy."
 heroImage: "https://images.pexels.com/photos/20046689/pexels-photo-20046689.jpeg"
 heroImageAlt: "A heat pump unit stands between large insulated cylinders in a mechanical room."
 heroImageCredit:

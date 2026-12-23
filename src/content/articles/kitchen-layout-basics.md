@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-04
-updatedAt: 2026-11-04
+updatedAt: 2026-12-22
 seo:
   title: "Kitchen Layouts That Work in Sioux Falls Homes"
   description: "Real kitchen layout advice for Sioux Falls homeowners: work zones, aisle width, island questions, storage, and the mistakes that haunt people after demo day."

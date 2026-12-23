@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-23
-updatedAt: 2026-10-23
+updatedAt: 2026-12-22
 seo:
   title: "Roof Repair and Replacement in Sioux Falls Complete Guide"
   description: "Hail, ice dams, storm chasers, short insurance checks: this Sioux Falls roofing guide covers every step from first damage to final warranty."

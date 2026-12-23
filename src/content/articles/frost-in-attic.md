@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-31
-updatedAt: 2026-10-31
+updatedAt: 2026-12-22
 seo:
   title: "Frost in the Attic in Sioux Falls January Causes"
-  description: "Wet ceiling spots and ice on attic framing in January? Here's what causes frost in Sioux Falls attics, what to fix first, and when to call someone."
+  description: "Wet ceiling spots and ice on attic framing in January? What causes frost in Sioux Falls attics, what to fix first, and when to call someone."
 heroImage: "https://images.pexels.com/photos/31763539/pexels-photo-31763539.jpeg"
 heroImageAlt: "Exposed wooden rafters and framing inside an unfinished attic with open roof structure."
 heroImageCredit:

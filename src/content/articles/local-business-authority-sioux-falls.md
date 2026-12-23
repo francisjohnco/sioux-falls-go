@@ -13,7 +13,7 @@ evergreen: true
 author: "SAJMedia"
 aiAssisted: true
 publishedAt: 2026-11-28
-updatedAt: 2026-11-28
+updatedAt: 2026-12-22
 seo:
   title: "Build Authority as a Sioux Falls Business Owner in 2025"
   description: "Authority is what turns a Sioux Falls searcher into a paying customer. Real steps: helpful content, local press, credentials, and photos of real work."

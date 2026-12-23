@@ -17,7 +17,7 @@ author: "Sioux Falls Go Editorial"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2024-01-17
-updatedAt: 2024-01-17
+updatedAt: 2026-12-22
 seo:
   title: "Winter Plumbing Guide for Sioux Falls Homeowners"
   description: "Why Sioux Falls pipes freeze, what the 42-inch frost line means for your home, and how to actually prevent a burst pipe this winter."

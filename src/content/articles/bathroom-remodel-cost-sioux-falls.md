@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-29
-updatedAt: 2026-10-29
+updatedAt: 2026-12-22
 seo:
   title: "Bathroom Remodel Cost in Sioux Falls: What Moves the Price"
-  description: "No dollar figures can apply to every bathroom. Here's what actually drives your bathroom remodel estimate in Sioux Falls and how to read a bid."
+  description: "No dollar figures can apply to every bathroom. What actually drives your bathroom remodel estimate in Sioux Falls and how to read a bid."
 heroImage: "https://images.pexels.com/photos/36511385/pexels-photo-36511385.jpeg"
 heroImageAlt: "Bright remodeled bathroom with white cabinetry, gold hardware, arched mirror, and patterned wallpaper."
 heroImageCredit:

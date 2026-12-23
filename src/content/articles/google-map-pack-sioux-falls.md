@@ -12,7 +12,7 @@ evergreen: true
 author: "SAJMedia"
 aiAssisted: true
 publishedAt: 2026-12-12
-updatedAt: 2026-12-12
+updatedAt: 2026-12-22
 seo:
   title: "Show Up in Google Maps Sioux Falls 2025 Guide"
   description: "Real steps Sioux Falls business owners can take this week to rank in the Google map pack: profile setup, reviews, consistency, and local signals."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-12
-updatedAt: 2026-11-12
+updatedAt: 2026-12-22
 seo:
   title: "Home Electrical Work in Sioux Falls What to Know"
   description: "A practical guide for Sioux Falls homeowners: warning signs, permits, panel upgrades, EV chargers, storm damage, and how to choose a licensed electrician."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-22
 seo:
   title: "Living Without a Kitchen During a Remodel in SF"
   description: "Sioux Falls homeowners share what actually works. Set up a temporary kitchen, survive the messy middle stages, and keep the project moving on schedule."

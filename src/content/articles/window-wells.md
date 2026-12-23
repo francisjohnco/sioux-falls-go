@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-12
-updatedAt: 2026-12-12
+updatedAt: 2026-12-22
 seo:
   title: "Window Well Leaks in Sioux Falls Homes Fix Guide"
   description: "Water pooling in your window well? Learn the four causes, what a proper drain and cover fix looks like, and when to call a pro in Sioux Falls."

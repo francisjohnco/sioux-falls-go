@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-18
-updatedAt: 2026-11-18
+updatedAt: 2026-12-22
 seo:
   title: "Garage Door Repair Cost in Sioux Falls 2025 Prices"
   description: "Spring, cable, opener, and panel repairs each cost differently. Here are typical national ranges, local fee questions to ask, and how to get a written quote first."

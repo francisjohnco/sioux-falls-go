@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-20
-updatedAt: 2026-11-20
+updatedAt: 2026-12-22
 seo:
   title: "Electrical Warning Signs Sioux Falls Homeowners Should Know"
   description: "Flickering lights, warm outlets, burning smells: know which signs mean call now vs. soon. Practical steps for Sioux Falls homeowners, no guesswork."
@@ -99,7 +99,7 @@ One important distinction: a soft hum from a dimmer switch controlling certain L
 
 Sioux Falls winters put real stress on homes. Freeze-thaw cycles and temperature swings can work connections loose over time, particularly in older homes where connections weren't made with modern materials or methods. If you notice buzzing appearing or worsening in winter, that context matters and is worth mentioning to the electrician.
 
-For a broader look at how South Dakota winters affect home electrical systems, see [Electrical Safety and South Dakota Winters](/guides/electrical-safety-south-dakota-winters-sioux-falls).
+For a broader look at how South Dakota winters affect home electrical systems, see [Electrical Safety and South Dakota Winters](/guides/how-to-choose-an-electrician-in-sioux-falls).
 
 ## What to Do Right Now vs. What Can Wait a Few Days
 

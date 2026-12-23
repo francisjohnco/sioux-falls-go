@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-05
-updatedAt: 2026-12-05
+updatedAt: 2026-12-22
 seo:
   title: "Drainage and Grading for Concrete in Sioux Falls"
   description: "Poor grading causes more cracked driveways in Sioux Falls than bad concrete. Learn the right slopes, clay soil risks, and what to ask your contractor."

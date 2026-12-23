@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-21
-updatedAt: 2026-11-21
+updatedAt: 2026-12-22
 seo:
   title: "Why Your Roof Insurance Check Is Less Than Expected"
   description: "First insurance check not covering your full roof? Learn about depreciation, deductibles, and recoverable depreciation so you know what to ask in Sioux Falls."

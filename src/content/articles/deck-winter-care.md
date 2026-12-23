@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-12
-updatedAt: 2026-12-12
+updatedAt: 2026-12-22
 seo:
   title: "Caring for Your Deck Through a Sioux Falls Winter"
   description: "Sioux Falls winters are hard on decks. Learn how to shovel safely, pick the right ice melt, store furniture, and spot damage before spring repairs get expensive."

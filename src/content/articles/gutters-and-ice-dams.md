@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-22
 seo:
   title: "Ice in Gutters and Ice Dams in Sioux Falls Homes"
   description: "Sioux Falls winters create ice in gutters every year. Learn why ice dams form, what your gutters actually cause, and the attic fix that solves it for good."

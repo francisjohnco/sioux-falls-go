@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-18
-updatedAt: 2026-11-18
+updatedAt: 2026-12-22
 seo:
   title: "Blown-In vs Spray Foam vs Batts for Sioux Falls Homes"
   description: "Hard water, clay soil, freeze-thaw winters: which insulation type fits your Sioux Falls home? Compare blown-in, batts and spray foam before you decide."

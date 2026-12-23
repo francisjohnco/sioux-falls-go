@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-03
-updatedAt: 2026-12-03
+updatedAt: 2026-12-22
 seo:
   title: "Noisy Garage Door in Sioux Falls? Causes and Fixes"
   description: "Grinding, squeaking, or banging? Learn what each garage door noise means, the safe fixes, and when to call a Sioux Falls pro before it gets worse."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-16
-updatedAt: 2026-10-16
+updatedAt: 2026-12-22
 seo:
   title: "Why Your Basement Gets Wet in Spring Sioux Falls"
   description: "Water in one corner every spring is a common Sioux Falls complaint. Learn the real causes, from snowmelt to cove joints, and what to fix first."

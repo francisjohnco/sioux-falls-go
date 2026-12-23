@@ -12,7 +12,7 @@ evergreen: true
 author: "SAJMedia"
 aiAssisted: true
 publishedAt: 2026-12-04
-updatedAt: 2026-12-04
+updatedAt: 2026-12-22
 seo:
   title: "4 Patterns That Cost Local Businesses Customers"
   description: "Wondering why your business is slow or not getting calls? These 4 patterns explain why Sioux Falls owners lose customers silently, and what to fix first."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-18
-updatedAt: 2026-10-18
+updatedAt: 2026-12-22
 seo:
   title: "Sioux Falls 48-Hour Sidewalk Snow Rule Explained"
   description: "City Ordinance 96.100 gives you 48 hours after snow stops to clear your walk edge to edge. Here's exactly what that means, what it costs to ignore it, and how to stay."

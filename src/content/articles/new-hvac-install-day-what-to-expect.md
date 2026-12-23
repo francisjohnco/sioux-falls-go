@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-10
-updatedAt: 2026-11-10
+updatedAt: 2026-12-22
 seo:
   title: "New Furnace or AC Installation Day in Sioux Falls"
   description: "Permits, floor protection, startup, and paperwork explained. Here's exactly what happens on furnace install day in Sioux Falls, step by step."

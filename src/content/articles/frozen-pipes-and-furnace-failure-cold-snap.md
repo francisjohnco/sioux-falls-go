@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-16
-updatedAt: 2026-10-16
+updatedAt: 2026-12-22
 seo:
   title: "Furnace Out in a Sioux Falls Cold Snap What to Do"
   description: "No heat in a Sioux Falls winter? Here are the exact steps to keep your pipes safe, use space heaters without risk, and get help fast."

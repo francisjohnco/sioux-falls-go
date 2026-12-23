@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-08
-updatedAt: 2026-12-08
+updatedAt: 2026-12-22
 seo:
   title: "Garage Door Repair FAQ for Sioux Falls Homeowners"
   description: "Real answers to the garage door repair questions Sioux Falls homeowners ask most. Permits, cold weather, springs, costs, and who to call explained clearly."

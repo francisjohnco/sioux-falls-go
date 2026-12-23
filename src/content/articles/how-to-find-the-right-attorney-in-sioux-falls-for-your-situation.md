@@ -10,7 +10,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-24
-updatedAt: 2026-11-24
+updatedAt: 2026-12-22
 seo:
   title: "Finding the Right Attorney in Sioux Falls (2026 Guide)"
   description: "Real estate closings, estate plans, business disputes, Sioux Falls has options. Here's how to match your legal need to the right type of attorney fast."

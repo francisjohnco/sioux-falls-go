@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-07
-updatedAt: 2026-11-07
+updatedAt: 2026-12-22
 seo:
   title: "Thermostat Settings for a Sioux Falls Winter 2025"
   description: "Sioux Falls winters hit hard. Here are the best thermostat settings for comfort, pipe safety, and lower bills, plus smart thermostat tips for our climate."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-20
-updatedAt: 2026-10-20
+updatedAt: 2026-12-22
 seo:
   title: "Frozen Pipe in Sioux Falls? What to Do Right Now"
   description: "Sioux Falls winters freeze pipes fast. Here's the exact order of steps: find the shutoff, open the faucet, thaw safely, and know when to call a plumber."

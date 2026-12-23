@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2026-07-22
-updatedAt: 2026-07-22
+updatedAt: 2026-12-22
 seo:
   title: "How Much Does Tree Trimming Cost in Sioux Falls in 2025"
   description: "How Much Does Tree Trimming Cost in Sioux Falls in 2025 \u2014 local guidance from Sioux Falls Go."

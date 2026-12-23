@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-08
-updatedAt: 2026-10-08
+updatedAt: 2026-12-22
 seo:
   title: "New Furnace and AC Cost in Sioux Falls 2025 Guide"
   description: "No Sioux Falls average exists without a quote, but these are the real factors that move the price up or down. Know what to ask before you sign."

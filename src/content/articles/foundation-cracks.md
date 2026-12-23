@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-25
-updatedAt: 2026-10-25
+updatedAt: 2026-12-22
 seo:
   title: "Foundation Cracks in Sioux Falls Homes: Which Ones Matter"
   description: "Not every basement wall crack is an emergency. Learn which foundation cracks to watch, which need an engineer, and what Sioux Falls soil does to walls."

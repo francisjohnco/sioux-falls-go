@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-26
-updatedAt: 2026-10-26
+updatedAt: 2026-12-22
 seo:
   title: "Remodeling a Bathroom in Sioux Falls, the Full Guide"
   description: "From permits and hard water to hidden rot and hiring a contractor, here is the complete Sioux Falls bathroom remodel roadmap for homeowners."

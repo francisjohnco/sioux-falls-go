@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-03
-updatedAt: 2026-10-03
+updatedAt: 2026-12-22
 seo:
   title: "Furnace Not Working in Sioux Falls? Check This First"
   description: "Before you call for repair, run through these safe homeowner checks. Thermostat, filter, breaker, blinking codes, and CO warning signs explained for Sioux Falls homes."

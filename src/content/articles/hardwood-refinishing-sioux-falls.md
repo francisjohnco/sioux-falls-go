@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-18
-updatedAt: 2026-12-18
+updatedAt: 2026-12-22
 seo:
   title: "Refinishing Hardwood Floors in Sioux Falls Worth It?"
   description: "Worn hardwood in your Sioux Falls home? Learn when refinishing beats replacing, what the process costs, and what questions to ask before you decide."

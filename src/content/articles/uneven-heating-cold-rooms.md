@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-12
-updatedAt: 2026-11-12
+updatedAt: 2026-12-22
 seo:
   title: "Cold Rooms and Uneven Heat in Sioux Falls Homes"
   description: "One room always cold? Learn the real causes of uneven heating in Sioux Falls homes, what to check yourself, and what to ask your HVAC tech before buying anything."

@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-15
-updatedAt: 2026-11-15
+updatedAt: 2026-12-22
 seo:
   title: "Flooded Basement in Sioux Falls What to Do First"
   description: "Standing water in your basement? Follow these safety-first steps for Sioux Falls homes, from cutting power to calling insurance before damage gets worse."

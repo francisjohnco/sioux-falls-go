@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-17
-updatedAt: 2026-11-17
+updatedAt: 2026-12-22
 seo:
   title: "Are Gutter Guards Worth It in Sioux Falls? 2025"
-  description: "Sioux Falls homeowners ask this every fall. Here's what guards actually do, what they don't, and what to ask before buying any type."
+  description: "Sioux Falls homeowners ask this every fall. What guards actually do, what they don't, and what to ask before buying any type."
 heroImage: "https://images.pexels.com/photos/11254713/pexels-photo-11254713.jpeg"
 heroImageAlt: "A female cardinal perches on a snow-filled white roof gutter during winter."
 heroImageCredit:

@@ -1,24 +1,24 @@
 old_url,new_url,status,notes
-/convert-chat-ai-autobot/,/guides/convert-chat-ai-autobot,301,migrated article
+/convert-chat-ai-autobot/,/guides,301,migrated article
 /top-10-reasons-to-visit-sioux-falls-south-dakotas-hidden-gem/,/guides/top-10-reasons-sioux-falls-should-be-on-your-must-visit-list,301,migrated article
 /local-legends-the-heartbeat-of-sioux-falls/,/guides/local-legends-the-heartbeat-of-sioux-falls,301,migrated article
 /the-best-free-things-to-do-in-sioux-falls/,/guides/the-best-free-things-to-do-in-sioux-falls,301,migrated article
 /three-unmatched-benefits-of-sioux-falls-go-direct-mail-postcards/,/guides/unlock-massive-reach-with-sioux-falls-go-direct-mail-postcards,301,migrated article
 /sioux-falls-spotlight-postcard/,/guides/shine-bright-with-the-sioux-falls-go-postcard,301,migrated article
 /turn-your-sioux-falls-spotlight-postcard-into-a-power-sales-machine/,/guides/turn-the-sioux-falls-go-postcard-into-a-power-sales-machine,301,migrated article
-/top-10-lawn-care-services-in-sioux-falls/,/guides/top-10-lawn-care-services-in-sioux-falls-for-spring-2025,301,migrated article
+/top-10-lawn-care-services-in-sioux-falls/,/lawn-care/,301,migrated article
 /two-paths-to-local-market-dominance-with-sioux-falls-go/,/guides/two-paths-to-local-market-dominance-with-sioux-falls-go,301,migrated article
 /how-to-shop-local-the-siouxfallsgo-way/,/guides/how-to-shop-local-and-make-every-dollar-count,301,migrated article
 /what-is-sioux-falls-go-and-why-it-matters/,/guides/what-is-sioux-falls-go-and-why-it-matters,301,migrated article
-/top-residential-cleaning-services-in-sioux-falls/,/guides/top-10-residential-cleaning-services-in-sioux-falls-summer-2025,301,migrated article
-/pest-control-companies-in-sioux-falls/,/guides/top-10-pest-control-companies-in-sioux-falls-summer-2025,301,migrated article
-/top-garage-door-services-in-sioux-falls/,/guides/top-10-garage-door-services-in-sioux-falls,301,migrated article
-/top-10-handyman-services-in-sioux-falls-summer-2025-edition/,/guides/top-10-handyman-services-in-sioux-falls-summer-2025-edition,301,migrated article
-/top-home-inspectors-in-sioux-falls/,/guides/sioux-falls-most-trusted-home-inspectors-top-10-picks-for-summer-2025,301,migrated article
-/top-plumbers-in-sioux-falls/,/guides/top-10-plumbers-in-sioux-falls-summer-2025-edition,301,migrated article
-/top-landscaping-companies-sioux-falls/,/guides/top-10-landscaping-companies-in-sioux-falls-2025,301,migrated article
+/top-residential-cleaning-services-in-sioux-falls/,/cleaning-services/,301,migrated article
+/pest-control-companies-in-sioux-falls/,/pest-control/,301,migrated article
+/top-garage-door-services-in-sioux-falls/,/garage-door-repair/,301,migrated article
+/top-10-handyman-services-in-sioux-falls-summer-2025-edition/,/handyman/,301,migrated article
+/top-home-inspectors-in-sioux-falls/,/home-inspectors/,301,migrated article
+/top-plumbers-in-sioux-falls/,/plumbers/,301,migrated article
+/top-landscaping-companies-sioux-falls/,/landscaping-home-services/,301,migrated article
 /roadmap/,/guides/sioux-falls-go-roadmap,301,migrated article
-/breakthrough-opportunity/,/guides/breakthrough-opportunity-incoming-dont-miss-out,301,migrated article
+/breakthrough-opportunity/,/guides,301,migrated article
 /how-sioux-falls-go-is-changing-the-way-locals-support-local/,/guides/how-sioux-falls-go-is-changing-the-way-locals-support-local,301,migrated article
 /sajmedia-marketing-sioux-falls/,/guides/sajmedia-marketing-grow-with-visibility-authority-optimize-onboarding-process,301,migrated article
 /how-getting-featured-on-sioux-falls-go-works/,/guides/how-getting-featured-on-sioux-falls-go-works-for-business-owners,301,migrated article
@@ -122,3 +122,53 @@ old_url,new_url,status,notes
 /plumbing/,/plumbers,301,"Removed duplicate empty category — plumbers has the real listings"
 /black-friday,/local-deals/black-friday/,301,short link for flyers and social posts
 /black-friday/,/local-deals/black-friday/,301,short link for flyers and social posts
+/guides/top-10-carpet-upholstery-cleaners-in-sioux-falls-summer-2025,/carpet-cleaning/,301,retired Top 10 list (Dec 2026)
+/guides/top-10-garage-door-services-in-sioux-falls,/garage-door-repair/,301,retired Top 10 list (Dec 2026)
+/guides/top-10-handyman-services-in-sioux-falls-summer-2025-edition,/handyman/,301,retired Top 10 list (Dec 2026)
+/guides/top-10-landscaping-companies-in-sioux-falls-2025,/landscaping-home-services/,301,retired Top 10 list (Dec 2026)
+/guides/top-10-lawn-care-services-in-sioux-falls-for-spring-2025,/lawn-care/,301,retired Top 10 list (Dec 2026)
+/guides/top-10-pest-control-companies-in-sioux-falls-summer-2025,/pest-control/,301,retired Top 10 list (Dec 2026)
+/guides/top-10-plumbers-in-sioux-falls-summer-2025-edition,/plumbers/,301,retired Top 10 list (Dec 2026)
+/guides/top-10-residential-cleaning-services-in-sioux-falls-summer-2025,/cleaning-services/,301,retired Top 10 list (Dec 2026)
+/guides/sioux-falls-most-trusted-home-inspectors-top-10-picks-for-summer-2025,/home-inspectors/,301,retired Top 10 list (Dec 2026)
+/guides/how-much-does-it-cost-to-hire-an-appliance-repair-company-in-sioux-falls,/guides/how-to-choose-an-appliance-repair-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/appliances-south-dakota-winters-sioux-falls,/guides/how-to-choose-an-appliance-repair-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/appliance-repair-faq-sioux-falls,/guides/how-to-choose-an-appliance-repair-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/how-much-does-it-cost-to-hire-a-cleaning-service-in-sioux-falls,/guides/how-to-choose-a-cleaning-service-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/cleaning-services-south-dakota-winters-sioux-falls,/guides/how-to-choose-a-cleaning-service-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/cleaning-services-faq-sioux-falls,/guides/how-to-choose-a-cleaning-service-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/how-much-does-it-cost-to-hire-a-flooring-contractor-in-sioux-falls,/guides/how-to-choose-a-flooring-contractor-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/flooring-south-dakota-winters-sioux-falls,/guides/how-to-choose-a-flooring-contractor-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/flooring-faq-sioux-falls,/guides/how-to-choose-a-flooring-contractor-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/how-much-does-it-cost-to-hire-a-home-watch-company-in-sioux-falls,/guides/how-to-choose-a-home-watch-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/home-watch-south-dakota-winters-sioux-falls,/guides/how-to-choose-a-home-watch-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/home-watch-services-faq-sioux-falls,/guides/how-to-choose-a-home-watch-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/how-much-does-it-cost-to-hire-a-lawn-care-company-in-sioux-falls,/guides/how-to-choose-a-lawn-care-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/lawn-care-south-dakota-winters-sioux-falls,/guides/how-to-choose-a-lawn-care-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/lawn-care-faq-sioux-falls,/guides/how-to-choose-a-lawn-care-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/how-much-does-it-cost-to-hire-a-painting-contractor-in-sioux-falls,/guides/how-to-choose-a-painting-contractor-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/painting-south-dakota-winters-sioux-falls,/guides/how-to-choose-a-painting-contractor-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/painters-faq-sioux-falls,/guides/how-to-choose-a-painting-contractor-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/how-much-does-it-cost-to-hire-a-real-estate-agent-in-sioux-falls,/guides/how-to-choose-a-real-estate-agent-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/real-estate-and-south-dakota-winters-sioux-falls,/guides/how-to-choose-a-real-estate-agent-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/real-estate-agents-faq-sioux-falls,/guides/how-to-choose-a-real-estate-agent-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/how-much-does-it-cost-to-hire-a-window-cleaning-company-in-sioux-falls,/guides/how-to-choose-a-window-cleaning-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/window-cleaning-south-dakota-winters-sioux-falls,/guides/how-to-choose-a-window-cleaning-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/window-cleaning-faq-sioux-falls,/guides/how-to-choose-a-window-cleaning-company-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/electrical-safety-south-dakota-winters-sioux-falls,/guides/how-to-choose-an-electrician-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/electricians-faq-sioux-falls,/guides/how-to-choose-an-electrician-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/tree-services-faq-sioux-falls,/guides/how-to-choose-a-tree-service-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/coffee-shops-by-neighborhood-sioux-falls,/guides/best-coffee-shops-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/best-coffee-shops-sioux-falls-winter,/guides/best-coffee-shops-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/coffee-shops-for-remote-work-sioux-falls,/guides/best-coffee-shops-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/visiting-sioux-falls-where-to-find-great-coffee,/guides/best-coffee-shops-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/restaurants-by-neighborhood-sioux-falls,/guides/best-restaurants-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/sioux-falls-dining-a-locals-guide,/guides/best-restaurants-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/best-restaurants-sioux-falls-winter,/guides/best-restaurants-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/where-to-eat-downtown-sioux-falls-visitors,/guides/best-restaurants-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/shopping-by-neighborhood-sioux-falls,/guides/best-shopping-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/sioux-falls-shopping-a-locals-guide,/guides/best-shopping-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/visiting-sioux-falls-where-to-shop,/guides/best-shopping-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/best-shopping-sioux-falls-winter,/guides/best-shopping-in-sioux-falls,301,merged thin article (Dec 2026)
+/guides/convert-chat-ai-autobot,/guides,301,merged thin article (Dec 2026)
+/guides/breakthrough-opportunity-incoming-dont-miss-out,/guides,301,merged thin article (Dec 2026)

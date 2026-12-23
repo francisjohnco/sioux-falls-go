@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-12
-updatedAt: 2026-12-12
+updatedAt: 2026-12-22
 seo:
   title: "What to Expect on Roof Replacement Day in Sioux Falls"
   description: "Sioux Falls homeowners: here's exactly what happens on roof replacement day, from dumpster drop to magnet sweep, so nothing catches you off guard."

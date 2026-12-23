@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-09
-updatedAt: 2026-12-09
+updatedAt: 2026-12-22
 seo:
   title: "Garage Door Repairs Never DIY in Sioux Falls"
   description: "Springs, cables, and off-track doors can seriously injure you. A Sioux Falls guide to what's safe to DIY and what always needs a pro."

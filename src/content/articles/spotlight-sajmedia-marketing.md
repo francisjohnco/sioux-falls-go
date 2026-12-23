@@ -10,7 +10,7 @@ author: "SAJMedia"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2026-07-15
-updatedAt: 2026-07-15
+updatedAt: 2026-12-22
 seo:
   title: "SAJMedia Marketing Spotlight, Sioux Falls Go"
   description: "A closer look at how SAJMedia Marketing helps local Sioux Falls businesses grow through strategic, community-focused marketing."

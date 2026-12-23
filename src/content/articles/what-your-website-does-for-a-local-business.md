@@ -12,7 +12,7 @@ evergreen: true
 author: "SAJMedia"
 aiAssisted: true
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-22
 seo:
   title: "What Your Website Really Does for Sioux Falls Businesses"
   description: "Your website isn't a billboard, it's proof you exist. Learn what a small business site in Sioux Falls actually does and what to stop worrying about."

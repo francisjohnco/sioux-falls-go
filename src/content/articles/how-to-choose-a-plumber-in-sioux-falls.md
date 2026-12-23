@@ -17,7 +17,7 @@ author: "Sioux Falls Go Editorial"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2024-01-14
-updatedAt: 2024-01-14
+updatedAt: 2026-12-22
 seo:
   title: "How to Choose a Plumber in Sioux Falls | Sioux Falls Go"
   description: "What to check before hiring a Sioux Falls plumber. Licensing, insurance, real questions to ask, and red flags to watch for."

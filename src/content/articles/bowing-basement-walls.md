@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-28
-updatedAt: 2026-11-28
+updatedAt: 2026-12-22
 seo:
   title: "Bowing Basement Walls in Sioux Falls Homes"
   description: "Clay soil pressure can bow basement walls in Sioux Falls. Learn the warning signs, when to call an engineer, and how wall anchors and other repairs work."

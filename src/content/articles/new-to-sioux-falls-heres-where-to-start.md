@@ -8,7 +8,7 @@ author: "Sioux Falls Go Editorial"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2026-08-31
-updatedAt: 2026-08-31
+updatedAt: 2026-12-22
 seo:
   title: "New to Sioux Falls? Here's Where to Start"
   description: "A welcome guide for anyone new to Sioux Falls. Neighborhoods to know, how to get oriented downtown, and where to start finding local businesses you can trust."

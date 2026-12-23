@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-02
-updatedAt: 2026-12-02
+updatedAt: 2026-12-22
 seo:
   title: "Air Sealing Your Sioux Falls Home: What to Know"
   description: "Air leaks steal more heat than thin insulation. Here's where leaks hide in Sioux Falls homes, what gets sealed, and how contractors test the work."

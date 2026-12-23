@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-14
-updatedAt: 2026-11-14
+updatedAt: 2026-12-22
 seo:
   title: "LVP vs Laminate vs Hardwood for Sioux Falls Homes"
   description: "Water, pets, basements, and resale all point to different answers. Here is how to pick the right floor for your Sioux Falls home and avoid common mistakes."

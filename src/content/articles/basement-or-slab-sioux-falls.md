@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-09
-updatedAt: 2026-12-09
+updatedAt: 2026-12-22
 seo:
   title: "Basement or Slab on Grade in Sioux Falls 2026"
   description: "Sioux Falls clay soil, a 42-inch frost line, and relocating buyers all shape this choice. Compare full basement, walkout, and slab on grade costs and trade-offs."

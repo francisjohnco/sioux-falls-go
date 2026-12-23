@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-31
-updatedAt: 2026-10-31
+updatedAt: 2026-12-22
 seo:
   title: "Hidden Water Leaks in Sioux Falls Homes: How to Find Them"
   description: "A rising water bill or musty smell could mean a hidden leak. Learn the meter test, warning signs, and how plumbers trace leaks in Sioux Falls homes."

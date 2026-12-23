@@ -9,9 +9,9 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-04-11
-updatedAt: 2025-04-11
+updatedAt: 2026-12-22
 seo:
-  title: "Emergency Tree Removal in Sioux Falls Storm Damage and 24/7 Service"
+  title: "Emergency Tree Removal in Sioux Falls After a Storm"
   description: "Emergency Tree Removal in Sioux Falls Storm Damage and 24/7 Service \u2014 local guidance from Sioux Falls Go."
 sourceUrl: "/guides/emergency-tree-removal-in-sioux-falls-storm-damage-and-24-7-service"
 heroImage: "https://images.pexels.com/photos/38468405/pexels-photo-38468405.jpeg"

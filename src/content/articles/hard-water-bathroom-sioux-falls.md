@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-10
-updatedAt: 2026-11-10
+updatedAt: 2026-12-22
 seo:
   title: "Hard Water and Your New Bathroom in Sioux Falls"
   description: "Sioux Falls water runs 10 to 15 grains per gallon. Learn what that does to glass doors, faucets, and grout, and how to plan your remodel around it."

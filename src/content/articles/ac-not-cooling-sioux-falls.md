@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-18
-updatedAt: 2026-10-18
+updatedAt: 2026-12-22
 seo:
   title: "AC Not Cooling in Sioux Falls? Causes and Quick Checks"
   description: "Air conditioner blowing warm air? Work through filters, thermostats, frozen coils, and refrigerant step by step before you call. Sioux Falls homeowner guide."

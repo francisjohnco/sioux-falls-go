@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-11
-updatedAt: 2026-10-11
+updatedAt: 2026-12-22
 seo:
   title: "How to Choose an HVAC Company in Sioux Falls"
   description: "License checks, written quotes, load calculations, permits: here is exactly what to ask before hiring a furnace or AC company in Sioux Falls."

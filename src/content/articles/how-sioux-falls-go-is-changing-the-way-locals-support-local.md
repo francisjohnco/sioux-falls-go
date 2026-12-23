@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2025-12-05
-updatedAt: 2025-12-05
+updatedAt: 2026-12-22
 seo:
   title: "How Sioux Falls Go Is Changing the Way Locals Support Local"
   description: "How Sioux Falls Go Is Changing the Way Locals Support Local \u2014 local guidance from Sioux Falls Go."

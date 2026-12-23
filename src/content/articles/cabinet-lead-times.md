@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-29
-updatedAt: 2026-11-29
+updatedAt: 2026-12-22
 seo:
   title: "Ordering Kitchen Cabinets in Sioux Falls Without Delays"
   description: "Cabinet lead time can stall your whole remodel. Here's how to measure right, order on time, check delivery, and sequence the work in a Sioux Falls kitchen."

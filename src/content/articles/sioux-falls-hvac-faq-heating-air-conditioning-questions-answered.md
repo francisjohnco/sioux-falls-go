@@ -9,7 +9,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: false
 publishedAt: 2026-01-27
-updatedAt: 2026-01-27
+updatedAt: 2026-12-22
 seo:
   title: "Sioux Falls HVAC FAQ"
   description: "Get clear answers to common HVAC questions in Sioux Falls. Learn about heating, cooling, repairs, maintenance, and choosing the right local HVAC company."

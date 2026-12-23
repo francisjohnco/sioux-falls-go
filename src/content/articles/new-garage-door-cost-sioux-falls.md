@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-21
-updatedAt: 2026-11-21
+updatedAt: 2026-12-22
 seo:
   title: "New Garage Door Cost in Sioux Falls, What to Expect"
   description: "Typical national ranges for garage door replacement in Sioux Falls, plus local permit rules, insulation needs, and what to compare line by line in a quote."

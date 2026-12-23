@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-03
-updatedAt: 2026-12-03
+updatedAt: 2026-12-22
 seo:
   title: "Choosing a Dog Fence in Sioux Falls for Your Yard"
-  description: "Height, gaps, digging, and gates all matter when fencing for dogs. Here's what Sioux Falls homeowners need to know before buying."
+  description: "Height, gaps, digging, and gates all matter when fencing for dogs. What Sioux Falls homeowners need to know before buying."
 heroImage: "https://images.pexels.com/photos/11573635/pexels-photo-11573635.jpeg"
 heroImageAlt: "A tall wooden privacy fence runs along a grassy residential alley lined with overgrown trees."
 heroImageCredit:

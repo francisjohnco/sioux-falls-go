@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-02
-updatedAt: 2026-11-02
+updatedAt: 2026-12-22
 seo:
   title: "Wood or Composite Decking in Sioux Falls? How to Choose"
   description: "Sioux Falls freeze-thaw cycles and hard water affect both wood and composite decks differently. See what holds up, what needs upkeep, and what to ask your builder."

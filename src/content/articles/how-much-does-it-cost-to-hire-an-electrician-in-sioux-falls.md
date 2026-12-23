@@ -3,7 +3,7 @@ title: "How Much Does It Cost to Hire an Electrician in Sioux Falls?"
 category: "electricians"
 contentType: "cost-guide"
 relatedNeighborhoods: []
-relatedArticles: ["how-to-choose-an-electrician-in-sioux-falls", "electricians-faq-sioux-falls"]
+relatedArticles: ["how-to-choose-an-electrician-in-sioux-falls"]
 relatedBusinesses: ["redstone-electric"]
 embeddedFaqs:
   - question: "Does the service call fee count toward the repair cost if I hire them?"
@@ -17,7 +17,7 @@ author: "Sioux Falls Go Editorial"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2023-12-04
-updatedAt: 2026-11-15
+updatedAt: 2026-12-22
 seo:
   title: "Electrician Costs in Sioux Falls (2024 Guide)"
   description: "Real price ranges for electrical work in Sioux Falls. Service calls, panel upgrades, rewiring, and why older neighborhoods often cost more."
@@ -50,7 +50,7 @@ Electrical service calls actually spike in Sioux Falls winters, and it's rarely 
 ## What actually moves the price
 
 - **Panel age and amperage.** A 60-amp panel in an older home often needs a full upgrade before any other electrical work can safely proceed. Factor that into any quote for "just one outlet" in an older house.
-- **Permits.** The City of Sioux Falls requires a permit for panel upgrades, new circuits, and most rewiring work through the Community Development office. A licensed electrician typically handles the permit application as part of the job. If a quote seems to skip this, ask directly.
+- **Permits.** The City of Sioux Falls requires a permit for panel upgrades, new circuits, and most rewiring work through the Building Services office. A licensed electrician typically handles the permit application as part of the job. If a quote seems to skip this, ask directly.
 - **Access.** Finished basements and older plaster walls take longer to work in than open framing.
 
 ## Getting a fair quote

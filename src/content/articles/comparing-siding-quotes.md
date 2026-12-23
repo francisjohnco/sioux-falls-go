@@ -7,12 +7,12 @@ clusterRole: "support"
 relatedNeighborhoods: []
 relatedArticles: []
 relatedBusinesses: []
-embeddedFaqs: [{"question":"Do I need a permit for re-siding my house in Sioux Falls?","answer":"Yes. According to the City of Sioux Falls, re-siding a residential home requires a building permit. Your contractor should pull it, not you, and the cost is typically included in a complete quote."},{"question":"How do I check if a siding contractor is licensed in Sioux Falls?","answer":"The City of Sioux Falls publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors. Search the contractor's name before you sign anything. The City does not accept licenses from other states."},{"question":"Why is one siding quote so much lower than the others?","answer":"The most common reasons are that it excludes soffit and trim, skips removal and disposal, omits house wrap or flashing, or does not include the permit. Ask the low bidder to show you exactly what their price covers line by line."},{"question":"Should the siding quote include house wrap and flashing, or are those separate?","answer":"They should be listed in the quote, either as included or as a separate line item. If they are not mentioned at all, ask directly whether the contractor plans to replace them or reuse existing material."},{"question":"What labor warranty should I expect from a Sioux Falls siding contractor?","answer":"Labor warranties vary by contractor and are not set by the City. Ask for the warranty in writing, ask what it specifically covers (water infiltration, panel movement, caulk), and ask how long it lasts. A contractor unwilling to put it in writing is a flag."}]
+embeddedFaqs: [{"question":"Do I need a permit for re-siding my house in Sioux Falls?","answer":"Yes. Under the City of Sioux Falls residential code, replacing siding on a detached, owner-occupied single-family home does not need a building permit, while rentals, townhomes and any job that changes the structure still do. The City's Building Permit FAQ page still lists re-siding as a permit project, so call Building Services at 605-367-8670 to confirm for your house. Your contractor should pull it, not you, and the cost is typically included in a complete quote."},{"question":"How do I check if a siding contractor is licensed in Sioux Falls?","answer":"The City of Sioux Falls publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors. Search the contractor's name before you sign anything. The City does not accept licenses from other states."},{"question":"Why is one siding quote so much lower than the others?","answer":"The most common reasons are that it excludes soffit and trim, skips removal and disposal, omits house wrap or flashing, or does not include the permit. Ask the low bidder to show you exactly what their price covers line by line."},{"question":"Should the siding quote include house wrap and flashing, or are those separate?","answer":"They should be listed in the quote, either as included or as a separate line item. If they are not mentioned at all, ask directly whether the contractor plans to replace them or reuse existing material."},{"question":"What labor warranty should I expect from a Sioux Falls siding contractor?","answer":"Labor warranties vary by contractor and are not set by the City. Ask for the warranty in writing, ask what it specifically covers (water infiltration, panel movement, caulk), and ask how long it lasts. A contractor unwilling to put it in writing is a flag."}]
 evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-30
-updatedAt: 2026-11-30
+updatedAt: 2026-12-22
 seo:
   title: "How to Compare Siding Quotes in Sioux Falls"
   description: "Not all siding estimates in Sioux Falls cover the same work. Learn what every quote must include, why bids differ, and what to ask before you sign."
@@ -84,9 +84,9 @@ If a quote does not mention these items, it is worth asking whether the contract
 
 ## Permits and licenses Sioux Falls requires
 
-Re-siding a home inside Sioux Falls city limits requires a building permit. That is not optional.
+Whether a re-siding job needs a permit depends on the type of home, so confirm it with City Building Services before work starts. That is not optional.
 
-According to the City of Sioux Falls, re-siding falls under the same permit requirement as re-roofing and exterior door replacement. The City also requires that any contractor working on a residential one or two family home or townhome hold a Residential Building Contractor's License, and the City does not accept licenses from other states. A Residential Roofing and Repair Contractor license, created in 2024, specifically covers re-siding with no structural changes.
+The City also requires that any contractor working on a residential one or two family home or townhome hold a Residential Building Contractor's License, and the City does not accept licenses from other states. A Residential Roofing and Repair Contractor license, created in 2024, specifically covers re-siding with no structural changes.
 
 You can verify any contractor before you sign by checking the City's Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors.
 

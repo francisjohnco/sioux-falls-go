@@ -10,10 +10,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-12-08
-updatedAt: 2026-12-08
+updatedAt: 2026-12-22
 seo:
   title: "How to Find a Good Massage Therapist in Sioux Falls"
-  description: "Looking for massage therapy in Sioux Falls? Here's what locals should know about licensing, session types, pricing, and finding the right fit."
+  description: "Looking for massage therapy in Sioux Falls? What locals should know about licensing, session types, pricing, and finding the right fit."
 heroImage: "https://images.pexels.com/photos/9335972/pexels-photo-9335972.jpeg"
 heroImageAlt: "A massage therapist in black attire works on a client's back in a bright, plant-filled room with large windows."
 heroImageCredit:

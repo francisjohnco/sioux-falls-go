@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-29
-updatedAt: 2026-11-29
+updatedAt: 2026-12-22
 seo:
   title: "Roof Inspection Before Buying a Sioux Falls Home"
-  description: "Buying a home in Sioux Falls? Here's what a roof inspection should cover, what to ask the seller, and how to use the findings to negotiate repairs or price."
+  description: "Buying a home in Sioux Falls? What a roof inspection should cover, what to ask the seller, and how to use the findings to negotiate repairs or price."
 heroImage: "https://images.pexels.com/photos/34304714/pexels-photo-34304714.jpeg"
 heroImageAlt: "Workers installing new shingles on the roof of a large brick and stone house under a clear blue sky."
 heroImageCredit:

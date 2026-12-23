@@ -12,10 +12,10 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-05
-updatedAt: 2026-11-05
+updatedAt: 2026-12-22
 seo:
   title: "HVAC Maintenance Plans Worth It in Sioux Falls?"
-  description: "Sioux Falls homeowners: here's what HVAC maintenance plans actually include, what the fine print costs you, and how to decide if one makes sense for your home."
+  description: "Sioux Falls homeowners, what HVAC maintenance plans actually include, what the fine print costs you, and how to decide if one makes sense for your home."
 heroImage: "https://images.pexels.com/photos/36777507/pexels-photo-36777507.jpeg"
 heroImageAlt: "A bright, well-decorated living room with a lit fireplace surrounded by white built-in shelving and neutral furnishings."
 heroImageCredit:

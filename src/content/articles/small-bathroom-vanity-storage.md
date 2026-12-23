@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-11-16
-updatedAt: 2026-11-16
+updatedAt: 2026-12-22
 seo:
   title: "Vanity and Storage for Small Sioux Falls Bathrooms"
   description: "Tight on space? Learn how to size a bathroom vanity, clear the door, pick durable materials, and add real storage in a small Sioux Falls bathroom."

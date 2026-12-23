@@ -12,7 +12,7 @@ evergreen: true
 author: "Sioux Falls Go Editorial"
 aiAssisted: true
 publishedAt: 2026-10-23
-updatedAt: 2026-10-23
+updatedAt: 2026-12-22
 seo:
   title: "Best Furnace Filter for Sioux Falls Homes 2025"
   description: "Hard water, clay dust, and heavy winter snow affect your filter fast. Here's which MERV rating to pick and how often to change it."
@@ -66,7 +66,7 @@ Pull the filter out and hold it up to a light. If you can't see light through it
 
 A few local situations will shorten filter life noticeably and are worth knowing about.
 
-The Big Sioux Aquifer supplies Sioux Falls with hard water, measuring roughly 12 to 15 grains per gallon of hardness. That hardness does not directly hit your filter, but if you have a whole-home humidifier running in winter (common here because heated South Dakota air gets very dry), and the humidifier is not maintained, mineral dust can enter the air stream and load up your filter faster than normal.
+The Big Sioux Aquifer supplies Sioux Falls with hard water, measuring about 10 to 15 grains per gallon of hardness. That hardness does not directly hit your filter, but if you have a whole-home humidifier running in winter (common here because heated South Dakota air gets very dry), and the humidifier is not maintained, mineral dust can enter the air stream and load up your filter faster than normal.
 
 Clay soil is common in older neighborhoods near downtown. If you have ever done any yard work, garden edging, or basement work in a clay-heavy yard, fine clay particles work their way in. During a remodel or any work that opens walls, change your filter the day the work is done and again 30 days later regardless of your normal schedule. The [Is Duct Cleaning Worth It? What to Expect](/guides/duct-cleaning-worth-it) article covers what else remodeling dust does to your system.
 
