@@ -109,10 +109,6 @@ These two short reads lay out the thinking behind the work.
 - [The 4 Pillars of a Growing Sioux Falls Business](/guides/four-pillars-local-business-growth-sioux-falls/) walks through the four things that decide your revenue, visibility, authority, reputation and retention, and how each one gets you found, chosen, trusted and called again.
 - [Why Blind Marketing Costs Sioux Falls Businesses Twice](/guides/why-blind-marketing-costs-sioux-falls-businesses-twice/) explains how marketing that misses the real problem costs you once in spend and again in lost jobs, and how to find the real leak first.
 
-## Full disclosure
-
-Sioux Falls Go is run by Francis, the owner of SAJMedia Marketing. We would rather you hear that from us.
-
 ## Take a look
 
 Visit [SAJMedia Marketing](https://www.sajmedia.co/) or see their [Sioux Falls Go listing](/businesses/sajmedia-marketing/).
