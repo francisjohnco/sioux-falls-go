@@ -20,7 +20,7 @@ heroImageAlt: "SAJMedia Marketing, Sioux Falls"
 heroImageLocked: true
 ---
 
-Most home service owners in Sioux Falls don't need more reports. They need the phone to ring. That is the problem SAJMedia Marketing was built around.
+SAJMedia Marketing is built around one job for Sioux Falls home service owners: making the phone ring.
 
 <figure class="spot-owner">
 <img src="/images/businesses/francis-john.jpg" alt="Francis John, owner of SAJMedia Marketing in Sioux Falls" width="240" height="240" loading="lazy">
