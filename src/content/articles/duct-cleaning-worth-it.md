@@ -86,7 +86,7 @@ Steps to protect yourself:
 - Get the quote in writing so there are no surprise add-ons at the end
 - Read recent reviews specifically mentioning duct cleaning, not just general HVAC service
 
-If the company also does mechanical work on your system, verify their mechanical contractor license with the City of Sioux Falls. You can call 605-367-8672 or check the city's Currently Licensed Contractors list online, according to the City of Sioux Falls Building Permit FAQs. A licensed mechanical contractor who also does duct cleaning is at least accountable on the mechanical side.
+If the company also does mechanical work on your system, verify their mechanical contractor license with the City of Sioux Falls. You can call 605-367-8672 or check the city's Currently Licensed Contractors list online, according to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs). A licensed mechanical contractor who also does duct cleaning is at least accountable on the mechanical side.
 
 For more on evaluating HVAC companies generally, [How to Choose an HVAC Company in Sioux Falls](/guides/how-to-choose-hvac-company-sioux-falls) walks through the full checklist.
 

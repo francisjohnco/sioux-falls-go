@@ -57,7 +57,7 @@ Call a licensed plumber when:
 - Any gas line is involved
 - The work requires a city permit
 
-That last point matters. According to the City of Sioux Falls, a license is required of all contractors doing plumbing work within city limits, and the City does not accept out-of-state licenses. The City publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors, so you can verify before anyone starts work.
+That last point matters. According to the City of Sioux Falls, a license is required of all contractors doing plumbing work within city limits, and the City does not accept out-of-state licenses. The City publishes a Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors), so you can verify before anyone starts work.
 
 KELO News, quoting the City of Sioux Falls permitting support manager, specifically noted that water heater change-outs are among the projects that need a city permit and that homeowners sometimes skip. Skipping a permit is not a shortcut. It becomes a real problem when you sell.
 
@@ -108,4 +108,4 @@ You can often make a reasonable guess about which call to make before you pick u
 
 For more on spotting a leak you cannot see, [Hidden Plumbing Leaks and How They Get Found](/guides/hidden-plumbing-leaks) walks through the warning signs and the meter test step by step.
 
-Sioux Falls water, depending on which treatment plant serves your home, can run around 10 to 15 grains per gallon of hardness according to the City of Sioux Falls 2020 finished water quality report. That mineral load builds up inside pipes and water heaters over time, which can look like a clog problem before it reveals itself as a hardware problem. Keep that in mind if a "slow drain" turns out to be a water heater or fixture issue.
+Sioux Falls water, depending on which treatment plant serves your home, can run around 10 to 15 grains per gallon of hardness according to the City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf). That mineral load builds up inside pipes and water heaters over time, which can look like a clog problem before it reveals itself as a hardware problem. Keep that in mind if a "slow drain" turns out to be a water heater or fixture issue.

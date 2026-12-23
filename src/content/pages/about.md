@@ -35,6 +35,14 @@ Every profile shows a label at the top. **Verified** means our team has personal
 
 Sioux Falls Go runs [Spotlight Giveaways](/spotlight-giveaway) where you can win prizes from local businesses, collects real offers on our [Local Deals](/local-deals) page, and sends a Spotlight postcard to Sioux Falls homes with deals you can only get through the mailer. It is all a way to help you discover a local business you did not know about yet.
 
+## How our guides are written
+
+The guides in [The Loop](/guides) are written and edited by SAJMedia here in Sioux Falls, with help from AI writing tools. Each one is built around the questions Sioux Falls homeowners and visitors actually ask. City rules, permit requirements, license types and fees are checked against the source that sets them, like the City of Sioux Falls and its building code, and we link those sources inside the guide so you can check them yourself.
+
+Prices in our guides are typical ranges, not quotes, and they have not been confirmed with every local business. Every home and job is different, so always get a written estimate before work starts.
+
+When a guide has a sponsor, it is labeled **Sponsored** at the top. If you spot something wrong or out of date in any guide, [tell us](/contact) and we will fix it.
+
 ## How Sioux Falls Go stays free
 
 Sioux Falls Go is run by SAJMedia, a local marketing agency here in Sioux Falls. Some businesses that already meet our standard choose to invest in Sioux Falls Go as [Community Champions](/community-champion). They get extra features like spotlight articles and sponsored guides, they fund bigger giveaways, and they are always marked with the Community Champion seal so you know. That support is what keeps the guides, giveaways, and listings free for everyone else.

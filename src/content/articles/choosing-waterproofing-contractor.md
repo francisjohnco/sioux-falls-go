@@ -44,9 +44,9 @@ Also ask whether they think an engineer should look at anything first. If you ha
 
 Licensing matters and it's easy to check.
 
-According to the City of Sioux Falls, a Residential Building Contractor's License is required of all contractors working on residential one and two family homes and townhomes within city limits. The City does not accept licenses from other states, so an out-of-state company needs to hold a Sioux Falls license specifically.
+According to the City of Sioux Falls, a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) is required of all contractors working on residential one and two family homes and townhomes within city limits. The City does not accept licenses from other states, so an out-of-state company needs to hold a Sioux Falls license specifically.
 
-The City publishes its Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors. You can look up any company before they ever come to your door.
+The City publishes its Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors). You can look up any company before they ever come to your door.
 
 Ask every contractor:
 

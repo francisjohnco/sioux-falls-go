@@ -78,6 +78,24 @@ if (related.length < 3) {
   );
   related = [...related, ...sameCategory.slice(0, 3 - related.length)];
 }
+// Every article links on to its category neighbors and to a few other topics, so no guide is
+// ever isolated: each one is linked from the articles just before it in its category and site-wide.
+const byId = (a, b) => a.id.localeCompare(b.id);
+const inCat = liveArticles.filter((a) => a.data.category.id === category.id).sort(byId);
+const catIdx = inCat.findIndex((a) => a.id === article.id);
+const moreInCategory = inCat.length > 1
+  ? Array.from({ length: Math.min(8, inCat.length - 1) }, (_, i) => inCat[(catIdx + 1 + i) % inCat.length])
+      .filter((a) => !related.some((r) => r.id === a.id))
+  : [];
+const allSorted = [...liveArticles].sort(byId);
+const allIdx = allSorted.findIndex((a) => a.id === article.id);
+const otherTopics = [];
+for (let i = 1; i < allSorted.length && otherTopics.length < 3; i++) {
+  const a = allSorted[(allIdx + i * 7) % allSorted.length];
+  if (a.data.category.id !== category.id && !otherTopics.some((x) => x.id === a.id)) otherTopics.push(a);
+}
+const otherTopicsWithCategory = await Promise.all(otherTopics.map(async (a) => ({ article: a, category: await getEntry(a.data.category) })));
+
 const relatedWithCategory = await Promise.all(
   related.map(async (r) => ({ article: r, category: await getEntry(r.data.category) }))
 );
@@ -142,7 +160,7 @@ const schema = [articleSchema, breadcrumbSchema, ...faqSchema];
 
     <span class="eyebrow">{article.data.contentType.replace('-', ' ')}</span>
     <h1>{article.data.title}</h1>
-    <p class="byline">By {article.data.author === 'SAJMedia' ? <a href="https://sajmedia.co" rel="author">SAJMedia</a> : article.data.author} · Updated {article.data.updatedAt.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</p>
+    <p class="byline">By {article.data.author === 'SAJMedia' ? <a href="https://sajmedia.co" rel="author">SAJMedia</a> : <a href="/about#how-our-guides-are-written" rel="author">{article.data.author}</a>} · Updated {article.data.updatedAt.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</p>
 
     <figure class="article-hero">
       <img src={hero.src} srcset={hero.srcset} sizes={HERO_SIZES} alt={hero.alt} width={hero.width} height={hero.height} fetchpriority="high" decoding="async" class="article-hero-img" />
@@ -261,6 +279,24 @@ const schema = [articleSchema, breadcrumbSchema, ...faqSchema];
           ))}
         </div>
       </section>
+      {(moreInCategory.length > 0 || otherTopicsWithCategory.length > 0) && (
+        <nav class="more-guides" aria-label="More guides">
+          {moreInCategory.length > 0 && (
+            <div>
+              <h2>More {category.data.name} guides</h2>
+              <ul>{moreInCategory.map((a) => <li><a href={`/guides/${a.id}`}>{a.data.title}</a></li>)}</ul>
+              <a class="more-all" href={`/${category.data.slug}`}>All {category.data.name} guides and local pros</a>
+            </div>
+          )}
+          {otherTopicsWithCategory.length > 0 && (
+            <div>
+              <h2>Other Sioux Falls guides</h2>
+              <ul>{otherTopicsWithCategory.map(({ article: a, category: c }) => <li><a href={`/guides/${a.id}`}>{a.data.title}</a>{c && <span> in {c.data.name}</span>}</li>)}</ul>
+              <a class="more-all" href="/guides">Browse every guide in The Loop</a>
+            </div>
+          )}
+        </nav>
+      )}
     </div>
   )}
 
@@ -359,6 +395,14 @@ const schema = [articleSchema, breadcrumbSchema, ...faqSchema];
   .cluster-more a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.25); }
   .cluster-more a:hover { border-bottom-color: var(--color-gold); }
   .cluster-more strong { color: var(--color-gold); }
+  .more-guides { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--color-line); }
+  .more-guides h2 { font-size: 1.125rem; margin: 0 0 var(--space-2); }
+  .more-guides ul { list-style: none; margin: 0 0 var(--space-2); padding: 0; display: grid; gap: 0.5rem; }
+  .more-guides li { font-size: 0.9375rem; line-height: 1.4; }
+  .more-guides li a { color: var(--color-navy); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--color-line); }
+  .more-guides li a:hover { border-color: currentColor; }
+  .more-guides li span { color: var(--color-navy-light); font-size: 0.8125rem; }
+  .more-all { font-size: 0.875rem; font-weight: 700; }
   .related-block { margin-top: var(--space-5); }
   .related-wrap { max-width: 60rem; margin-inline: auto; padding-block: var(--space-5); }
   .related-block { padding-top: var(--space-4); border-top: 1px solid var(--color-line); }

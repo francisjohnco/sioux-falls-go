@@ -36,7 +36,7 @@ A Level 2 charger runs on 240 volts, the same voltage as a dryer or range. It de
 
 To install a Level 2 charger, your electrician will run a dedicated 240-volt circuit from your panel to the charger location, usually the garage. The most common setup is a 50-amp circuit with a 40-amp continuous load rating, but your EV's onboard charger and your panel capacity both factor in.
 
-This is not a DIY project for most homeowners. It requires a permit in Sioux Falls, and the work needs to be done by a licensed electrical contractor or by a homeowner who lives in and owns a single-family home and pulls the permit personally, according to the City of Sioux Falls Building Permit FAQs.
+This is not a DIY project for most homeowners. It requires a permit in Sioux Falls, and the work needs to be done by a licensed electrical contractor or by a homeowner who lives in and owns a single-family home and pulls the permit personally, according to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs).
 
 ## Checking Your Panel Before Anything Else
 

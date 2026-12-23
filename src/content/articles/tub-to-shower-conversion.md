@@ -47,7 +47,7 @@ A custom tile walk-in shower conversion is a multi-stage project. Demo comes fir
 
 The result can look exactly the way you want it. Large-format tiles, a bench, a niche for shampoo, a frameless glass door. Homeowners who go this route usually say the finished shower looks nothing like the cramped tub corner that was there before.
 
-One real advantage in Sioux Falls specifically: our water is hard. According to the City of Sioux Falls 2020 finished water quality report, total hardness runs around 15 grains per gallon for city-treated water and around 10 grains per gallon for Lewis and Clark water. That mineral load leaves scale on glass doors and grout. With tile, you choose your grout color, finish, and sealant with that in mind. Larger tiles mean fewer grout lines to scrub. The [Hard Water and Your New Bathroom in Sioux Falls](/guides/hard-water-bathroom-sioux-falls) guide goes deeper on what that means for finishes and cleaning habits.
+One real advantage in Sioux Falls specifically: our water is hard. According to the City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf), total hardness runs around 15 grains per gallon for city-treated water and around 10 grains per gallon for Lewis and Clark water. That mineral load leaves scale on glass doors and grout. With tile, you choose your grout color, finish, and sealant with that in mind. Larger tiles mean fewer grout lines to scrub. The [Hard Water and Your New Bathroom in Sioux Falls](/guides/hard-water-bathroom-sioux-falls) guide goes deeper on what that means for finishes and cleaning habits.
 
 Custom tile also allows for a true curbless or low-threshold entry, which matters a lot for accessibility. If you are planning for the long term, that is worth factoring in early. This [Sioux Falls shower remodel guide](https://siouxfallsrevamp.com/add-value-to-your-home-with-a-custom-sioux-falls-shower-remodel/) walks through how custom showers affect home value and what decisions tend to matter most.
 
@@ -86,7 +86,7 @@ If resale is a concern:
 
 A tub to shower conversion is not just cosmetic. If the drain location moves, that is plumbing work. If you are adding a vent fan or new lighting, that is electrical work. Both require licensed contractors and separate permits in Sioux Falls.
 
-According to the City of Sioux Falls Building Services, a building permit does not cover electrical or plumbing work unless licensed contractors perform that work. The City requires a Residential Building Contractor's License for anyone working on one and two family homes in city limits, and plumbing contractor licenses from other states are not accepted. The City publishes a Currently Licensed Contractors list you can check before hiring.
+According to the City of Sioux Falls Building Services, a building permit does not cover electrical or plumbing work unless licensed contractors perform that work. The City requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for anyone working on one and two family homes in city limits, and plumbing contractor licenses from other states are not accepted. The City publishes a Currently Licensed Contractors list you can check before hiring.
 
 If your home is outside city limits in Minnehaha County, permits and inspections go through the county's Planning and Zoning office instead.
 

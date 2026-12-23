@@ -52,7 +52,7 @@ For a deeper look at how materials compare in this climate and what local homeow
 
 A bid that looks lower sometimes just leaves things out. Here is what to confirm is included.
 
-**Permits:** In Sioux Falls, shingle work on a home requires a building permit, and the contractor must hold a city Residential Roofing and Repair Contractor license. That license requires a $20,000 compliance bond and at least $300,000 in general liability insurance, according to the City of Sioux Falls. If a bid doesn't mention pulling a permit, ask why. You can call Building Services licensing at 605-367-8670 to verify a contractor's license before you sign anything. Unpermitted work can create problems when you sell.
+**Permits:** In Sioux Falls, shingle work on a home requires a building permit, and the contractor must hold a city [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor). That license requires a $20,000 compliance bond and at least $300,000 in general liability insurance, according to the City of Sioux Falls. If a bid doesn't mention pulling a permit, ask why. You can call Building Services licensing at 605-367-8670 to verify a contractor's license before you sign anything. Unpermitted work can create problems when you sell.
 
 **Ventilation:** A replacement is the right time to correct intake and exhaust ventilation. Poor attic airflow shortens shingle life and contributes to ice dams. If a bid doesn't address ventilation at all, ask what they found and what they recommend.
 

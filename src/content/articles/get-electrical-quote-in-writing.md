@@ -43,7 +43,7 @@ A solid written electrician quote covers more than just a dollar amount. When yo
 - **Scope of work:** A specific description of what the electrician will do, written out in plain language. "Install a 20-amp circuit" is better than "electrical work."
 - **Materials:** What is included in the price and what is not. Some contractors charge for materials separately.
 - **Labor:** How labor is priced, whether that is a flat project fee or an hourly rate with an estimated number of hours.
-- **Permit costs:** Whether pulling the required City of Sioux Falls electrical permit is included in the quote or billed separately. According to the City of Sioux Falls Building Permit FAQs, electrical work requires its own separate permit, so this line should not disappear from the paperwork.
+- **Permit costs:** Whether pulling the required City of Sioux Falls electrical permit is included in the quote or billed separately. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), electrical work requires its own separate permit, so this line should not disappear from the paperwork.
 - **Timeline:** A rough start date and expected completion window.
 - **Change-order process:** A written statement of how price changes will be handled if the scope grows. This is the most important clause most homeowners forget to ask about.
 - **Payment terms:** When payment is due, whether a deposit is required, and what form of payment is accepted.

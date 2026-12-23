@@ -51,7 +51,7 @@ Tile and grout are not waterproof on their own. The waterproofing in a shower li
 
 Over time, that moisture reaches the substrate (the board or mortar bed the tile sits on) and eventually the subfloor below.
 
-A few things make this worse in Sioux Falls specifically. The City of Sioux Falls 2020 finished water quality report found total hardness of around 15 grains per gallon for water treated at the City's own plant, and around 10 grains per gallon for Lewis and Clark water. Hard water leaves mineral deposits in grout and at tile joints. Those deposits expand slightly as they dry, which works grout loose over time and opens pathways for water.
+A few things make this worse in Sioux Falls specifically. The City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf) found total hardness of around 15 grains per gallon for water treated at the City's own plant, and around 10 grains per gallon for Lewis and Clark water. Hard water leaves mineral deposits in grout and at tile joints. Those deposits expand slightly as they dry, which works grout loose over time and opens pathways for water.
 
 Freeze-thaw cycles do not directly affect interior tile, but they matter for homes with older foundations and crawlspaces where temperature swings can affect moisture levels in the structure.
 

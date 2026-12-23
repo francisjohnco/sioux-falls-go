@@ -57,7 +57,7 @@ Ask your contractor to walk you through how they flash the ledger before work st
 
 The ledger is fastened through the house sheathing into the rim joist or band joist with lag screws or through-bolts. The pattern and spacing of those fasteners matters, and it is something the building inspector checks.
 
-According to the City of Sioux Falls Building Permit FAQs, decks require a building permit. Part of what that permit process does is put an inspector on the job at key stages, including before the ledger gets covered up. That inspection is one of the most important ones for exactly this reason.
+According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), decks require a building permit. Part of what that permit process does is put an inspector on the job at key stages, including before the ledger gets covered up. That inspection is one of the most important ones for exactly this reason.
 
 Fastener problems that show up in older decks include:
 
@@ -95,7 +95,7 @@ Here are specific questions to ask:
 - What fastener type and pattern do you use, and is it sized for this deck's square footage?
 - Will the ledger connection be inspected before it is covered?
 
-On that last point, the City of Sioux Falls requires a Residential Building Contractor's License for all contractors working on residential homes within city limits, and the City does not accept licenses from other states. You can confirm any contractor's license on the publicly available Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors before anyone starts work.
+On that last point, the City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for all contractors working on residential homes within city limits, and the City does not accept licenses from other states. You can confirm any contractor's license on the publicly available Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before anyone starts work.
 
 If you want a broader list of questions to bring to a contractor conversation, [Questions to Ask a Deck Builder](/guides/choosing-deck-builder) covers the full range from permits to cleanup to warranty.
 

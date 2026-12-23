@@ -30,7 +30,7 @@ Finishing a basement is one of the most rewarding projects a Sioux Falls homeown
 
 The permit question comes up first because it determines your timeline and your budget.
 
-According to the City of Sioux Falls Building Permit FAQs, a building permit does not automatically cover electrical work. Electrical work requires its own separate electrical permit, whether a licensed contractor pulls it or you do it yourself as an owner-occupant of a single-family home.
+According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), a building permit does not automatically cover electrical work. Electrical work requires its own separate electrical permit, whether a licensed contractor pulls it or you do it yourself as an owner-occupant of a single-family home.
 
 If you hire an electrician, they pull the permit. If you do any of the wiring yourself, you pull it. Either way, the city will inspect the rough-in before the walls close, so plan your drywall schedule around that inspection.
 

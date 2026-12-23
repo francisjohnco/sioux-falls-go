@@ -65,7 +65,7 @@ The two most common whole-home types are:
 
 For most Sioux Falls homes, a powered unit keeps up better during extended cold stretches. The right size depends on your square footage and how tight your home is, so ask the contractor to show you the calculation, instead of quoting whatever unit they have in stock.
 
-A whole-home system costs more to install. We have not found a reliable Sioux Falls price range for this, so the best answer is a written quote. National ranges vary widely by unit type and installation complexity. Installation typically requires a mechanical permit in Sioux Falls, and because it involves a water connection, it may also require a plumbing permit. According to the City of Sioux Falls Building Permit FAQs, a building permit does not cover mechanical or plumbing work unless licensed contractors pull the right permits. You can verify any contractor at 605-367-8672 or through the city's Currently Licensed Contractors list.
+A whole-home system costs more to install. We have not found a reliable Sioux Falls price range for this, so the best answer is a written quote. National ranges vary widely by unit type and installation complexity. Installation typically requires a mechanical permit in Sioux Falls, and because it involves a water connection, it may also require a plumbing permit. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), a building permit does not cover mechanical or plumbing work unless licensed contractors pull the right permits. You can verify any contractor at 605-367-8672 or through the city's Currently Licensed Contractors list.
 
 ## Maintenance You Need to Plan For
 

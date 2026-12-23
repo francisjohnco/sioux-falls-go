@@ -36,7 +36,7 @@ Skipping the permit also creates a paper trail problem. When you sell your home,
 
 ## The Permit Fee, Inspection and Expiration
 
-According to the City of Sioux Falls fence permit pamphlet, the permit fee is $20. That is one of the most affordable permit fees you will encounter for any home improvement project.
+According to the City of Sioux Falls [fence permit pamphlet](https://www.siouxfalls.gov/files/assets/public/v/1/business-and-permits/building-services/permit-documents/fence-permit-information-pamphlet.pdf), the permit fee is $20. That is one of the most affordable permit fees you will encounter for any home improvement project.
 
 After construction is complete, a final inspection is required. You schedule that by calling the Zoning Office directly at 605-367-8254. Do not skip this step, it is part of what the permit covers and what closes the record officially.
 

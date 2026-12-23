@@ -75,7 +75,7 @@ Whether you repair or replace, local rules apply and they are worth understandin
 
 According to the City of Sioux Falls, decks require a building permit. That applies to new decks and to work that qualifies as a remodel or addition. Painting and similar finish work do not require a permit, but structural repairs and full replacements typically do. Confirm the specifics of your project with City Building Services before work begins.
 
-The City also requires a Residential Building Contractor's License for any contractor working on residential one and two family homes or townhomes within city limits. The City does not accept out-of-state licenses. You can verify any contractor's license on the Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors before you hire.
+The City also requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for any contractor working on residential one and two family homes or townhomes within city limits. The City does not accept out-of-state licenses. You can verify any contractor's license on the Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before you hire.
 
 Homeowners who own and live in a single-family home can pull a separate homeowner permit for their own work, but structural deck work is technical and the permit inspection process exists for real reasons.
 

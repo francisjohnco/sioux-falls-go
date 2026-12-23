@@ -30,7 +30,7 @@ A deck is one of the most-used improvements you can make to a Sioux Falls home, 
 
 Almost every homeowner who has had a bad deck project skipped the permit or let a contractor skip it for them. That can mean fines, a forced tear-down, or trouble selling your home later.
 
-According to the City of Sioux Falls Building Permit FAQs, decks require a building permit. That is not optional, and it applies whether you are building new or making structural changes to an existing deck.
+According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), decks require a building permit. That is not optional, and it applies whether you are building new or making structural changes to an existing deck.
 
 The permit covers the structural work. Electrical work for outdoor lighting or outlets requires a separate permit and must be done by a licensed electrical contractor, unless you own and live in the home and pull a homeowner permit for that portion yourself.
 
@@ -38,11 +38,11 @@ Inspections happen during the build, not just at the end, so your contractor nee
 
 ## Hire a Licensed Contractor, and Know What That Means
 
-The City of Sioux Falls requires a Residential Building Contractor's License for any contractor working on residential one and two family homes and townhomes within city limits. The City does not accept licenses from other states, so an out-of-state builder cannot simply cross the border and work here legally.
+The City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for any contractor working on residential one and two family homes and townhomes within city limits. The City does not accept licenses from other states, so an out-of-state builder cannot simply cross the border and work here legally.
 
-A separate license category, the Residential Roofing and Repair Contractor license created in 2024, covers re-shingling, re-siding, and window or door replacement with no structural changes. A deck is structural, so the full Residential Building Contractor's License applies.
+A separate license category, the [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) created in 2024, covers re-shingling, re-siding, and window or door replacement with no structural changes. A deck is structural, so the full Residential Building Contractor's License applies.
 
-You can verify any contractor's license before you sign anything. The City publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors. Check it. This is not a formality.
+You can verify any contractor's license before you sign anything. The City publishes a Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors). Check it. This is not a formality.
 
 Before you agree to work, ask the builder:
 

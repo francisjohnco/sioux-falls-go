@@ -76,7 +76,7 @@ What to ask a mitigation contractor before they start:
 - What does the fan warranty cover and who services it if it fails?
 - Does your license cover residential work in Sioux Falls?
 
-On that last point: the City of Sioux Falls requires a Residential Building Contractor's License for all contractors working on residential one and two family homes within city limits, and the City does not accept licenses from other states. You can confirm a contractor is on the City's current list at siouxfalls.gov/licensed-contractors before anyone starts drilling through your floor.
+On that last point: the City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for all contractors working on residential one and two family homes within city limits, and the City does not accept licenses from other states. You can confirm a contractor is on the City's current list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before anyone starts drilling through your floor.
 
 Do not guess at costs based on national averages you read online. Ask for a written quote that includes post-mitigation testing.
 

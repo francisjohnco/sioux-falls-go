@@ -96,9 +96,9 @@ A few things to keep in mind after hail:
 
 - Dents in vinyl or fiber cement from hail are often cosmetic at first but can become moisture entry points over time
 - If one wall took significant hits, the other walls may have as well, and a thorough inspection should cover the whole house
-- Storm chasers, contractors who knock on doors unsolicited after a hail event, are a known problem in Sioux Falls; take your time and check any contractor on the City of Sioux Falls Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors before signing anything
+- Storm chasers, contractors who knock on doors unsolicited after a hail event, are a known problem in Sioux Falls; take your time and check any contractor on the City of Sioux Falls Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before signing anything
 
-The City of Sioux Falls requires a Residential Building Contractor's License or the newer Residential Roofing and Repair Contractor license (created in 2024) for re-siding work on residential homes within city limits, and the City does not accept licenses from other states. Whether a re-siding job needs a permit depends on the type of home, so confirm it with City Building Services before work starts. If a contractor says no permit is needed, ask them to explain why for your type of home.
+The City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) or the newer [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) (created in 2024) for re-siding work on residential homes within city limits, and the City does not accept licenses from other states. Whether a re-siding job needs a permit depends on the type of home, so confirm it with City Building Services before work starts. If a contractor says no permit is needed, ask them to explain why for your type of home.
 
 ## Making the Final Call
 

@@ -86,7 +86,7 @@ The underlying problem in most of these cases is not that the materials are expe
 
 ## What to Ask Before Work Begins
 
-Re-siding is a building permit project in Sioux Falls. Whether re-siding needs a permit depends on the type of home, but all contractors working on residential homes within city limits must hold a City-issued Residential Building Contractor's License or the Residential Roofing and Repair Contractor license created in 2024. The City does not accept licenses from other states. You can confirm any contractor is currently licensed at siouxfalls.gov/licensed-contractors.
+Re-siding is a building permit project in Sioux Falls. Whether re-siding needs a permit depends on the type of home, but all contractors working on residential homes within city limits must hold a City-issued [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) or the [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) created in 2024. The City does not accept licenses from other states. You can confirm any contractor is currently licensed at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors).
 
 The permit process also means an inspector can verify the work at certain stages. Ask your contractor when inspections happen and whether the wrap and flashing will be visible at inspection time. That is a normal, reasonable question.
 

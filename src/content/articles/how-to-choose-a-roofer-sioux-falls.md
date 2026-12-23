@@ -30,7 +30,7 @@ This article is a vetting guide built from what local homeowners say matters mos
 
 ## Credentials to Verify Before You Call Anyone Back
 
-The City of Sioux Falls requires a building permit for shingle work on homes, and any contractor doing that work must hold either a Residential Roofing and Repair Contractor license or a broader Residential Building Contractor license. According to the City of Sioux Falls, that license requires a $20,000 compliance bond made to the city and at least $300,000 in general liability insurance.
+The City of Sioux Falls requires a building permit for shingle work on homes, and any contractor doing that work must hold either a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) or a broader [Residential Building Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential). According to the City of Sioux Falls, that license requires a $20,000 compliance bond made to the city and at least $300,000 in general liability insurance.
 
 That bond matters to you personally. If a contractor abandons the job or causes damage, the bond is a financial backstop. Without it, your recourse is a lawsuit against someone who may be impossible to find.
 

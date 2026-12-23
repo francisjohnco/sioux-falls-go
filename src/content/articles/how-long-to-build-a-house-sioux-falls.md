@@ -52,7 +52,7 @@ Skipping or rushing design to get to construction faster almost always costs mor
 
 Once your builder submits plans to the City of Sioux Falls Building Services, located on the first floor of City Center at 231 N. Dakota Avenue, the permit review takes time.
 
-According to the City of Sioux Falls Building Permit FAQs, applicants provide an approximate cost of the work, and site, foundation, and floor plans may be required. Building permit fees start at $40 and rise with the construction value on the city's 2026 fee schedule, and electrical, mechanical, and plumbing permits each have their own separate fee schedule.
+According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), applicants provide an approximate cost of the work, and site, foundation, and floor plans may be required. Building permit fees start at $40 and rise with the construction value on the city's 2026 fee schedule, and electrical, mechanical, and plumbing permits each have their own separate fee schedule.
 
 Once issued, work must begin and an inspection be requested within 180 days, so builders typically move promptly after receiving the permit.
 

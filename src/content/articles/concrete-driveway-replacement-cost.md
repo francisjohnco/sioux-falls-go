@@ -74,7 +74,7 @@ What's right for your driveway depends on the soil conditions, the thickness, an
 
 The approach is the section of driveway that crosses the city right-of-way between the street and your property line. It's often overlooked in driveway cost conversations, but it matters here.
 
-According to the City of Sioux Falls Building Permit FAQs, the city's Zoning Department handles driveway permits, including work that involves the approach. If your project touches the approach, a permit may be required. Replacing or widening an approach without one can create problems when you sell the house or if the city does street work nearby.
+According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), the city's Zoning Department handles driveway permits, including work that involves the approach. If your project touches the approach, a permit may be required. Replacing or widening an approach without one can create problems when you sell the house or if the city does street work nearby.
 
 Ask the contractor directly: does this project require a permit, who pulls it, and is that cost included in the bid? For a full breakdown of when permits apply, see [Do You Need a Permit for a Driveway in Sioux Falls?](/guides/driveway-permit-sioux-falls).
 

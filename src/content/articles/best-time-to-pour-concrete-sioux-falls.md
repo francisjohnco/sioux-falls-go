@@ -70,7 +70,7 @@ Here is a realistic planning timeline:
 - **May:** Accept a bid and get on the schedule
 - **June to August:** Most projects get poured
 
-If your project involves a driveway approach (the section that connects to the city street), the City of Sioux Falls Zoning Department handles that permit, according to the City of Sioux Falls Building Permit FAQs. Ask your contractor early whether a permit is needed and who pulls it, so that step does not delay your start date once you are on the schedule.
+If your project involves a driveway approach (the section that connects to the city street), the City of Sioux Falls Zoning Department handles that permit, according to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs). Ask your contractor early whether a permit is needed and who pulls it, so that step does not delay your start date once you are on the schedule.
 
 Before any digging starts, the city also requires a call to 811 (South Dakota One Call) so underground utilities are marked, according to the City of Sioux Falls. That needs to happen before forms go in, not the morning of the pour.
 

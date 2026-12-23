@@ -94,7 +94,7 @@ Call a roofer or ice dam specialist if:
 
 If the interior shows damage, your homeowner's insurance may cover the resulting water damage, though coverage varies by policy. The South Dakota Division of Insurance advises homeowners to photograph damage before any repairs, file promptly, make temporary repairs to stop further damage and keep those receipts, and not make permanent repairs before contacting the insurer. Their number is 605-773-3563. Do not assume the claim will be denied before you ask.
 
-For any contractor you bring in for repairs after ice dam damage, verify they hold the City of Sioux Falls Residential Roofing and Repair Contractor license, which requires a $20,000 compliance bond and at least $300,000 in general liability insurance. You can confirm that by calling Building Services licensing at 605-367-8670.
+For any contractor you bring in for repairs after ice dam damage, verify they hold the City of Sioux Falls [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor), which requires a $20,000 compliance bond and at least $300,000 in general liability insurance. You can confirm that by calling Building Services licensing at 605-367-8670.
 
 ## Long-Term Fixes That Actually Work
 

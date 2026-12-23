@@ -30,7 +30,7 @@ This article is a companion to [New Siding in Sioux Falls, the Homeowner's Guide
 
 ## Does Re-Siding Require a Permit in Sioux Falls?
 
-It depends on the home. Under the City of Sioux Falls residential code, replacing siding on a detached, owner-occupied single-family home is exempt from a building permit. Rentals, townhomes, and any job that changes the structure underneath still need one.
+It depends on the home. Under the [City of Sioux Falls residential code](https://codelibrary.amlegal.com/codes/siouxfalls/latest/siouxfalls_sd/0-0-0-60292), replacing siding on a detached, owner-occupied single-family home is exempt from a building permit. Rentals, townhomes, and any job that changes the structure underneath still need one.
 
 The City's Building Permit FAQ page still lists re-siding as a permit project, so the two official sources do not match yet. Call Building Services at 605-367-8670 with your address and the scope of the job, and you will get a straight answer for your house.
 
@@ -44,9 +44,9 @@ Your contractor normally pulls the permit, not you. Ask for the permit number be
 
 ## Which License Does a Siding Contractor Need in Sioux Falls?
 
-The City of Sioux Falls created a Residential Roofing and Repair Contractor license in 2024. According to the City, this license covers re-shingling, re-siding, and window or door replacement where no structural changes are involved.
+The City of Sioux Falls created a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) in 2024. According to the City, this license covers re-shingling, re-siding, and window or door replacement where no structural changes are involved.
 
-Contractors doing broader residential work on one and two family homes and townhomes within city limits must hold a Residential Building Contractor's License. The City does not accept licenses from other states in place of these local credentials.
+Contractors doing broader residential work on one and two family homes and townhomes within city limits must hold a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential). The City does not accept licenses from other states in place of these local credentials.
 
 That second point matters after major hail storms, when out-of-state crews often show up in force. A contractor licensed in Minnesota or Iowa is not automatically qualified to work on your Sioux Falls home. The City's requirement is a local license, full stop.
 
@@ -54,7 +54,7 @@ If your project also involves electrical, plumbing, or mechanical work (say, add
 
 ## How to Verify a Contractor Is Licensed
 
-The City of Sioux Falls publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors. It's a public document and takes about two minutes to check.
+The City of Sioux Falls publishes a Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors). It's a public document and takes about two minutes to check.
 
 Before you sign anything, look up your contractor's name there. Here's what to do:
 

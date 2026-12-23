@@ -116,9 +116,9 @@ Ladder safety is worth taking seriously. A fall from even a single-story ladder 
 
 Gutters do not require a permit according to the City of Sioux Falls, which noted in April 2025 that gutters and fascia are among the aesthetic projects that do not trigger a permit requirement. That does not mean licensing does not matter.
 
-The City of Sioux Falls requires a Residential Building Contractor's License for all contractors working on residential one and two family homes and townhomes within city limits, and the City does not accept licenses from other states. You can confirm any contractor's license status on the City's Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors.
+The City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for all contractors working on residential one and two family homes and townhomes within city limits, and the City does not accept licenses from other states. You can confirm any contractor's license status on the City's Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors).
 
-If the job involves siding or roofing along with gutters, the licensing requirements are more involved. The City created a Residential Roofing and Repair Contractor license in 2024 that covers re-shingling, re-siding, and window or door replacement with no structural changes. Make sure whoever you hire holds the right license for the full scope of work.
+If the job involves siding or roofing along with gutters, the licensing requirements are more involved. The City created a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) in 2024 that covers re-shingling, re-siding, and window or door replacement with no structural changes. Make sure whoever you hire holds the right license for the full scope of work.
 
 Other things to confirm before signing anything:
 

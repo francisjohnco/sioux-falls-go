@@ -89,9 +89,9 @@ Nationally, off-track repairs range widely depending on what caused the problem.
 
 Not every company advertising garage door repair is locally based or properly licensed.
 
-The City of Sioux Falls licenses residential contractors, and since 2024 has also offered a Residential Roofing and Repair Contractor license for smaller jobs including door replacements on homes and townhomes requiring no structural changes, according to the City of Sioux Falls in February 2024 and April 2026. The city has not specifically listed garage door track repair as requiring a permit for a same-size, same-opening repair, but if a technician needs to widen the opening or change the header, that is structural work and a permit is required. When in doubt, call Planning and Development Services at 605-367-8670.
+The City of Sioux Falls licenses residential contractors, and since 2024 has also offered a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) for smaller jobs including door replacements on homes and townhomes requiring no structural changes, according to the City of Sioux Falls in February 2024 and April 2026. The city has not specifically listed garage door track repair as requiring a permit for a same-size, same-opening repair, but if a technician needs to widen the opening or change the header, that is structural work and a permit is required. When in doubt, call Planning and Development Services at 605-367-8670.
 
-You can verify whether a contractor holds a city license at siouxfalls.gov/licensed-contractors or by calling Building Services at 605-367-8672. When you call a company, ask which city license they hold. A legitimate local company will answer that question without hesitation.
+You can verify whether a contractor holds a city license at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) or by calling Building Services at 605-367-8672. When you call a company, ask which city license they hold. A legitimate local company will answer that question without hesitation.
 
 **Other questions to ask before you book:**
 

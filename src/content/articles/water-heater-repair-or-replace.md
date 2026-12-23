@@ -30,7 +30,7 @@ A water heater that stops working is one of those problems that feels urgent at 
 
 Water hardness matters more here than in most parts of the country.
 
-According to the City of Sioux Falls 2020 finished water quality report, total hardness runs about 15 grains per gallon for water treated at the City's own plant and about 10 grains per gallon for Lewis and Clark water. Which source your home gets can vary by address.
+According to the City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf), total hardness runs about 15 grains per gallon for water treated at the City's own plant and about 10 grains per gallon for Lewis and Clark water. Which source your home gets can vary by address.
 
 That hardness means minerals accumulate inside your tank faster than they would in a soft-water city.
 
@@ -74,7 +74,7 @@ Age matters alongside symptoms. A 6-year-old unit with a failed thermostat is a 
 
 Sioux Falls homeowners surprised by a replacement recommendation have every right to call another licensed plumber before they decide.
 
-According to the City of Sioux Falls, all contractors doing plumbing work within city limits are required to hold a City license, and the City does not accept licenses from other states. You can verify any plumber by checking the Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors before anyone starts work.
+According to the City of Sioux Falls, all contractors doing plumbing work within city limits are required to hold a City license, and the City does not accept licenses from other states. You can verify any plumber by checking the Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before anyone starts work.
 
 As noted by KELO News quoting the City of Sioux Falls permitting support manager, water heater change-outs are among the projects that require a city permit, and homeowners sometimes skip that step. A permit for a replacement is not optional. It triggers an inspection that protects you, confirms the work was done correctly, and matters when you sell the house.
 

@@ -71,7 +71,7 @@ Compare these things specifically:
 
 Different diagnoses are the most important thing to understand. If one technician says you need a new control board and another says the problem is a failed pressure switch, you do not have two prices for the same repair. You have two different opinions about what is wrong. In that case, the question is not whose price is lower. The question is whose diagnosis you trust more, and why.
 
-You can also verify that any company doing mechanical work in Sioux Falls holds an active license. According to the City of Sioux Falls Building Permit FAQs, the city licenses mechanical contractors, and you can verify any contractor by calling 605-367-8672 or checking the city's Currently Licensed Contractors list online. A licensed contractor who pulls the proper mechanical permit gives you an inspection as a backstop on the work.
+You can also verify that any company doing mechanical work in Sioux Falls holds an active license. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), the city licenses mechanical contractors, and you can verify any contractor by calling 605-367-8672 or checking the city's Currently Licensed Contractors list online. A licensed contractor who pulls the proper mechanical permit gives you an inspection as a backstop on the work.
 
 ## When a Second Opinion Is Especially Worth It
 

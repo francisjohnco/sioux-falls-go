@@ -82,7 +82,7 @@ These are not workarounds to skip a necessary upgrade. They are legitimate tools
 
 ## Permits and What to Expect From the Process
 
-A panel upgrade in Sioux Falls requires an electrical permit. According to the City of Sioux Falls Building Permit FAQs, an electrical permit is separate from a building permit and must be pulled either by a licensed electrical contractor or by a homeowner who lives in and personally owns the home and is doing the work themselves.
+A panel upgrade in Sioux Falls requires an electrical permit. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), an electrical permit is separate from a building permit and must be pulled either by a licensed electrical contractor or by a homeowner who lives in and personally owns the home and is doing the work themselves.
 
 If you hire a contractor, they pull the permit. You can verify that a contractor is currently licensed by calling 605-367-8672 or checking the city's Currently Licensed Contractors list online. You can also look up permit records on the city's permit site, which updates every Sunday.
 

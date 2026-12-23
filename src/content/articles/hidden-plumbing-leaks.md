@@ -95,7 +95,7 @@ Once a plumber locates a hidden leak and proposes a repair, ask two things befor
 
 **First, is a permit required?** The City of Sioux Falls requires permits for most plumbing work beyond simple fixture repairs. Work done without a permit can create problems when you sell the house, and unlicensed repairs may not meet the city's inspection standards.
 
-**Second, is the contractor licensed in Sioux Falls?** The City requires a local plumbing contractor license and does not accept licenses from other states. You can verify any contractor on the city's currently licensed contractors list at siouxfalls.gov/licensed-contractors. This takes less than two minutes and is worth doing.
+**Second, is the contractor licensed in Sioux Falls?** The City requires a local plumbing contractor license and does not accept licenses from other states. You can verify any contractor on the city's currently licensed contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors). This takes less than two minutes and is worth doing.
 
 If you are still figuring out whether your problem needs a licensed plumber or just a drain company, [Plumber or Drain Cleaner? How to Call the Right One](/guides/plumber-vs-drain-cleaner) walks through exactly that question. The wrong call can mean paying twice.
 

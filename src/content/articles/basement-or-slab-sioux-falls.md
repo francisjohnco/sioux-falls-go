@@ -86,7 +86,7 @@ For a fuller breakdown of how foundation type affects total project cost, see [W
 
 ## The Permit and Inspection Side
 
-Whatever foundation you choose, the permit process is the same starting point. The City of Sioux Falls Building Services, located on the first floor of City Center at 231 N. Dakota Avenue (phone 605-367-8670), issues building permits for homes within city limits. According to the City of Sioux Falls Building Permit FAQs, site, foundation, and floor plans may be required as part of the application, and work must begin and an inspection be requested within 180 days of permit issuance.
+Whatever foundation you choose, the permit process is the same starting point. The City of Sioux Falls Building Services, located on the first floor of City Center at 231 N. Dakota Avenue (phone 605-367-8670), issues building permits for homes within city limits. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), site, foundation, and floor plans may be required as part of the application, and work must begin and an inspection be requested within 180 days of permit issuance.
 
 Your builder will typically pull the permit and manage the inspection schedule, but it is worth confirming that in your contract. You can verify your builder holds a current city license by calling Building Services at 605-367-8672 or checking the city's Currently Licensed Contractors list, and you can look up permit status on the city's permit data site, which updates every Sunday.
 

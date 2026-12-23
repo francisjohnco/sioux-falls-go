@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-If you have lived in Sioux Falls for more than a season, you have probably noticed the white film that builds up on faucets and the haze that creeps across a shower door. That is hard water at work. According to the City of Sioux Falls 2020 finished water quality report, total hardness is about 15 grains per gallon for water treated at the City's own plant and about 10 grains per gallon for Lewis and Clark water. Which source feeds your home can vary by neighborhood and sometimes by street.
+If you have lived in Sioux Falls for more than a season, you have probably noticed the white film that builds up on faucets and the haze that creeps across a shower door. That is hard water at work. According to the City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf), total hardness is about 15 grains per gallon for water treated at the City's own plant and about 10 grains per gallon for Lewis and Clark water. Which source feeds your home can vary by neighborhood and sometimes by street.
 
 Before you pick a tile, a faucet finish, or a shower enclosure, it is worth understanding what that mineral load will do to your choices over time. This article is one part of a larger series. If you are still figuring out the full scope of your project, start with [Remodeling a Bathroom in Sioux Falls, the Homeowner's Guide](/guides/bathroom-remodel-guide-sioux-falls) and come back here when you are ready to think about materials.
 

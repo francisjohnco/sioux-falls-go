@@ -90,9 +90,9 @@ If your contractor does not mention house wrap and flashing as line items in the
 
 Whether a re-siding job needs a permit depends on the type of home, so confirm it with City Building Services before work starts. This is not a gray area or something that depends on how much work you are doing: replacing the siding on a residential home requires a permit.
 
-The contractor doing the work must hold a City of Sioux Falls Residential Building Contractor's License, or, for projects limited to re-siding with no structural changes, the City's Residential Roofing and Repair Contractor license, which was created in 2024 specifically to cover re-shingling, re-siding, and window or door replacement. The City does not accept licenses from other states.
+The contractor doing the work must hold a City of Sioux Falls [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential), or, for projects limited to re-siding with no structural changes, the City's [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor), which was created in 2024 specifically to cover re-shingling, re-siding, and window or door replacement. The City does not accept licenses from other states.
 
-You can confirm any contractor is currently licensed before signing anything by checking the City's publicly available list at siouxfalls.gov/licensed-contractors.
+You can confirm any contractor is currently licensed before signing anything by checking the City's publicly available list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors).
 
 This matters especially after hail, because out-of-state storm chasers who arrive after major weather events are not eligible to pull permits here and cannot legally do the work. If a contractor cannot show up on the City's licensed list, that is a clear reason to walk away.
 

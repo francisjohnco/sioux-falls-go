@@ -41,7 +41,7 @@ Also check these before the morning:
 - Find out what they need from you during the job (gas shutoff location, thermostat access, electrical panel)
 - Make a plan for pets and kids, since the crew will be moving in and out for hours
 
-A quick note on permits: according to the City of Sioux Falls Building Permit FAQs, heating and cooling work requires a separate mechanical permit, pulled by a licensed mechanical contractor. It is not covered by a general building permit. You can verify your contractor's license at 605-367-8672 or on the city's Currently Licensed Contractors list. If your contractor says no permit is needed for a full replacement, that is worth questioning directly.
+A quick note on permits: according to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), heating and cooling work requires a separate mechanical permit, pulled by a licensed mechanical contractor. It is not covered by a general building permit. You can verify your contractor's license at 605-367-8672 or on the city's Currently Licensed Contractors list. If your contractor says no permit is needed for a full replacement, that is worth questioning directly.
 
 ## How Long the Job Takes
 

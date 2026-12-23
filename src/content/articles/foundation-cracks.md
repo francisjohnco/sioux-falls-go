@@ -88,7 +88,7 @@ Call a licensed structural engineer, not a contractor, when you see:
 
 An engineer will give you an independent diagnosis. That matters because a waterproofing contractor has a financial interest in recommending waterproofing. An engineer's only job is to tell you what is actually happening and what needs to happen next. Many Sioux Falls homeowners have expressed frustration with being sold a whole system when their actual problem was simpler. Getting an independent structural opinion first protects you from that.
 
-If you do move forward with a contractor after an engineer's report, verify they hold a current Residential Building Contractor's License with the City of Sioux Falls. The City publishes its list of currently licensed contractors at siouxfalls.gov/licensed-contractors and does not accept licenses from other states. [Questions to Ask a Waterproofing Contractor](/guides/choosing-waterproofing-contractor) covers what else to verify before you sign anything.
+If you do move forward with a contractor after an engineer's report, verify they hold a current [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) with the City of Sioux Falls. The City publishes its list of currently licensed contractors at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) and does not accept licenses from other states. [Questions to Ask a Waterproofing Contractor](/guides/choosing-waterproofing-contractor) covers what else to verify before you sign anything.
 
 ## How to Document and Monitor Cracks Before You Call Anyone
 

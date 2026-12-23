@@ -98,7 +98,7 @@ You can handle covers, gravel, and basic sealing yourself. Call a contractor whe
 - You see cracks in the foundation wall within or near the well opening.
 - The liner has pulled significantly away from the wall and cannot be simply resealed.
 
-When you do call someone, the City of Sioux Falls requires a Residential Building Contractor's License for work on residential homes within city limits, and the City does not accept licenses from other states. You can verify any contractor on the currently licensed contractors list at siouxfalls.gov/licensed-contractors before you sign anything.
+When you do call someone, the City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for work on residential homes within city limits, and the City does not accept licenses from other states. You can verify any contractor on the currently licensed contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before you sign anything.
 
 Questions worth asking before work begins:
 

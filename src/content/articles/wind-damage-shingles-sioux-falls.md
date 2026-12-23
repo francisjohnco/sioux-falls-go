@@ -93,7 +93,7 @@ A widespread wind event draws out-of-town roofing crews fast. After the July 25,
 
 The South Dakota Attorney General's consumer protection office warns homeowners specifically after storm events: do not be pressured into a quick agreement, ask for proof of insurance and bonding, get a written contract with all work and pricing spelled out, be cautious of cash-only terms, and do not pay in full before the job is done.
 
-A legitimate contractor doing shingle work in Sioux Falls is required to hold a Residential Roofing and Repair Contractor license from the City of Sioux Falls, carry at least $300,000 in general liability insurance, and post a $20,000 compliance bond made to the city. You can verify that license by calling Building Services at 605-367-8670.
+A legitimate contractor doing shingle work in Sioux Falls is required to hold a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) from the City of Sioux Falls, carry at least $300,000 in general liability insurance, and post a $20,000 compliance bond made to the city. You can verify that license by calling Building Services at 605-367-8670.
 
 Door-to-door sales contracts in South Dakota typically carry a three-day right to cancel, with any deposit refunded within ten days of cancellation. If a contractor pressures you to sign before the three days are up, that is a serious red flag.
 

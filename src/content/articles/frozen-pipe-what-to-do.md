@@ -88,7 +88,7 @@ You can try to thaw the pipe yourself in most situations, but call a licensed pl
 - The main shutoff does not close fully
 - You smell anything unusual, which could indicate a frozen pipe near a gas line
 
-The City of Sioux Falls requires a city-issued plumbing contractor license for any plumber working in city limits, and does not accept out-of-state licenses. You can verify any contractor at siouxfalls.gov/licensed-contractors before they touch your pipes. This matters especially for emergency calls, when it is tempting to hire anyone who answers the phone fast.
+The City of Sioux Falls requires a city-issued plumbing contractor license for any plumber working in city limits, and does not accept out-of-state licenses. You can verify any contractor at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before they touch your pipes. This matters especially for emergency calls, when it is tempting to hire anyone who answers the phone fast.
 
 Sioux Falls homeowners have noted in reviews how much it helps when a tech explains the problem and lays out the options before starting work. If a plumber is pushing you toward a larger repair without showing you why, ask to see the problem yourself or get a second opinion.
 

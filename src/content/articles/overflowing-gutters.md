@@ -97,7 +97,7 @@ If cleaning fixes it, great. If overflow still happens after the gutters are cle
 
 You don't need a permit to replace or repair gutters, according to the City of Sioux Falls, which lists gutter and fascia work among aesthetic projects that don't require a permit as of April 2025.
 
-You do want someone who is properly licensed. The City requires a Residential Building Contractor's License for all contractors working on residential homes within city limits, and it does not accept out-of-state licenses. The City publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors, which is worth checking before you hire.
+You do want someone who is properly licensed. The City requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for all contractors working on residential homes within city limits, and it does not accept out-of-state licenses. The City publishes a Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors), which is worth checking before you hire.
 
 Call a contractor when:
 

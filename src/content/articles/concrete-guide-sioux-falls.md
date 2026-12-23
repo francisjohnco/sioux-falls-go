@@ -52,7 +52,7 @@ Before spending money on repairs, it's worth knowing when patching makes sense a
 
 ## Permits for Driveways and Patios in Sioux Falls
 
-Permits are not optional, and the right department matters. According to the City of Sioux Falls Building Permit FAQs, the Zoning Department handles driveway permits, not the Building Services office. If your project involves widening an approach or changing where your driveway meets the street, that is zoning territory.
+Permits are not optional, and the right department matters. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), the Zoning Department handles driveway permits, not the Building Services office. If your project involves widening an approach or changing where your driveway meets the street, that is zoning territory.
 
 A reputable concrete contractor in Sioux Falls should know this and be willing to handle the permit process. When you're getting bids, ask directly:
 

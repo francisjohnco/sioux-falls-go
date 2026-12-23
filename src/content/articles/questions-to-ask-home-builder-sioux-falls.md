@@ -30,7 +30,7 @@ These 25 questions are grouped by topic so you can work through them in a logica
 
 ## Company Background and Licensing
 
-The first thing to establish is whether the builder is properly licensed and experienced in this market. Sioux Falls licenses residential contractors separately from electricians, plumbers, and mechanical contractors, and you can verify any of those licenses by calling Building Services at 605-367-8672 or checking the city's Currently Licensed Contractors list, according to the City of Sioux Falls Building Permit FAQs. Do not skip this step.
+The first thing to establish is whether the builder is properly licensed and experienced in this market. Sioux Falls licenses residential contractors separately from electricians, plumbers, and mechanical contractors, and you can verify any of those licenses by calling Building Services at 605-367-8672 or checking the city's Currently Licensed Contractors list, according to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs). Do not skip this step.
 
 **1. Are you licensed as a residential contractor in Sioux Falls, and can I verify that myself?**
 A good answer is yes, here is my license number, and you can confirm it on the city's Currently Licensed Contractors list or by calling 605-367-8672.

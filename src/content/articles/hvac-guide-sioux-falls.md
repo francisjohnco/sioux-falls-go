@@ -84,7 +84,7 @@ Factors that change the price significantly:
 - Add-ons like a whole-home humidifier, UV air cleaner, or smart thermostat
 - Time of year (demand is highest in January and July)
 
-According to the City of Sioux Falls Building Permit FAQs, heating and air conditioning work requires a separate mechanical permit. It does not get covered automatically by a general building permit. Any contractor you hire should pull this permit. If they say it isn't necessary, that is a red flag.
+According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), heating and air conditioning work requires a separate mechanical permit. It does not get covered automatically by a general building permit. Any contractor you hire should pull this permit. If they say it isn't necessary, that is a red flag.
 
 For a full breakdown of what changes the price and how to compare written bids line by line, [the HVAC replacement cost guide covers it without invented numbers](/guides/hvac-replacement-cost-sioux-falls).
 

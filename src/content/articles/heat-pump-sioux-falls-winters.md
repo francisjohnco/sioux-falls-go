@@ -69,7 +69,7 @@ This is the issue that surprises homeowners most. Heat pumps, especially larger 
 
 Sioux Falls homeowners have reported being told their panel needed an upgrade before a heat pump could be installed. That is a real requirement, not an upsell, but it does add cost.
 
-According to the City of Sioux Falls Building Permit FAQs, electrical work requires a separate electrical permit and must be done by a licensed electrical contractor or by a homeowner who lives in and owns the home and pulls the permit personally. You can verify a contractor's license at 605-367-8672 or on the city's Currently Licensed Contractors list.
+According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), electrical work requires a separate electrical permit and must be done by a licensed electrical contractor or by a homeowner who lives in and owns the home and pulls the permit personally. You can verify a contractor's license at 605-367-8672 or on the city's Currently Licensed Contractors list.
 
 Before you get a heat pump quote, ask the contractor to evaluate your panel. Specifically ask:
 

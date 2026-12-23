@@ -28,7 +28,7 @@ A permit and a city-licensed installer are two of the clearest protections a Sio
 
 ## When a Window Replacement Permit Is Required in Sioux Falls
 
-Under the City of Sioux Falls residential code, a like-for-like window swap in the same-size opening on a detached, owner-occupied single-family home is exempt from a building permit. A rental or townhome still needs one. The City's Building Permit FAQ page still lists window replacement as a permit project, so call Building Services at 605-367-8670 to confirm for your address.
+Under the [City of Sioux Falls residential code](https://codelibrary.amlegal.com/codes/siouxfalls/latest/siouxfalls_sd/0-0-0-60292), a like-for-like window swap in the same-size opening on a detached, owner-occupied single-family home is exempt from a building permit. A rental or townhome still needs one. The City's Building Permit FAQ page still lists window replacement as a permit project, so call Building Services at 605-367-8670 to confirm for your address.
 
 If you are enlarging an opening, adding a window where there was none, or doing anything that touches the structural framing around the opening, a permit is required and the scope of the license your contractor must hold changes.
 
@@ -44,13 +44,13 @@ Always confirm current permit requirements directly with City of Sioux Falls Bui
 
 ## The Two License Types and What They Cover
 
-Since 2024, the City of Sioux Falls has offered a Residential Roofing and Repair Contractor license that covers window and door replacement when no structural changes are involved. That is the license most window installers operate under for a standard replacement job.
+Since 2024, the City of Sioux Falls has offered a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) that covers window and door replacement when no structural changes are involved. That is the license most window installers operate under for a standard replacement job.
 
-A full Residential Building Contractor license is required when the work involves structural changes, such as enlarging the rough opening or moving a window to a different location in the wall.
+A full [Residential Building Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) is required when the work involves structural changes, such as enlarging the rough opening or moving a window to a different location in the wall.
 
 These are not the same credential, and the distinction matters. If your project is strictly a swap of one window for another of the same size, the Roofing and Repair license is appropriate. If anything about the opening is changing, you want to confirm the contractor holds the broader license.
 
-The City publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors. You can search it by name or license type before you sign anything.
+The City publishes a Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors). You can search it by name or license type before you sign anything.
 
 What to ask a contractor before hiring:
 

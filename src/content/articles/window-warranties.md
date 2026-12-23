@@ -84,7 +84,7 @@ Ask every contractor these questions before signing:
 - If I have a problem, do I call you or the manufacturer first?
 - Is that warranty in writing as part of the contract?
 
-Same-size window replacement on an owner-occupied single-family home is exempt from a permit under the City's current code, but confirm with Building Services before work starts. A permit means an inspection, and a passed inspection creates a record that the work met code at the time. That documentation can matter if you ever need to make a warranty claim or sell the home. You can confirm current requirements with City Building Services and check licensed contractors at siouxfalls.gov/licensed-contractors.
+Same-size window replacement on an owner-occupied single-family home is exempt from a permit under the City's current code, but confirm with Building Services before work starts. A permit means an inspection, and a passed inspection creates a record that the work met code at the time. That documentation can matter if you ever need to make a warranty claim or sell the home. You can confirm current requirements with City Building Services and check licensed contractors at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors).
 
 ## Transferability and What Happens When You Sell
 

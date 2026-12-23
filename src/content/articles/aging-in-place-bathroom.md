@@ -65,7 +65,7 @@ Talk to your contractor about blocking the entire shower surround and the toilet
 
 A handheld showerhead on a slide bar is one of the most practical upgrades in an accessible bathroom. It lets someone shower sitting down, rinse specific areas without twisting, and hand off to whoever needs it without adjusting a fixed head.
 
-Sioux Falls water runs hard, typically around 10 to 15 grains per gallon depending on which treatment plant serves your home, according to the City of Sioux Falls 2020 finished water quality report. That means showerheads accumulate mineral scale faster than in softer-water cities. A showerhead with rubber nozzles is easier to clean, and it is worth asking your plumber about whether a softener makes sense for your home. The [Hard Water and Your New Bathroom in Sioux Falls](/guides/hard-water-bathroom-sioux-falls) guide covers this in more depth.
+Sioux Falls water runs hard, typically around 10 to 15 grains per gallon depending on which treatment plant serves your home, according to the City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf). That means showerheads accumulate mineral scale faster than in softer-water cities. A showerhead with rubber nozzles is easier to clean, and it is worth asking your plumber about whether a softener makes sense for your home. The [Hard Water and Your New Bathroom in Sioux Falls](/guides/hard-water-bathroom-sioux-falls) guide covers this in more depth.
 
 Comfort height toilets sit about two to four inches taller than a standard toilet, closer to chair height. That difference is significant for anyone with hip or knee issues. If you are replacing a toilet anyway, it is an easy swap.
 
@@ -95,7 +95,7 @@ A standard interior door is 24 to 28 inches wide. A wheelchair requires a minimu
 
 Widening a doorway is a structural project. It may or may not involve a load-bearing wall, and that determination matters for how the opening is framed.
 
-According to the City of Sioux Falls, projects that involve structural work require a building permit. A Residential Building Contractor's License is required of any contractor doing that work within city limits. If you are not sure whether your contractor is licensed, the City publishes a Currently Licensed Contractors list you can check directly.
+According to the City of Sioux Falls, projects that involve structural work require a building permit. A [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) is required of any contractor doing that work within city limits. If you are not sure whether your contractor is licensed, the City publishes a Currently Licensed Contractors list you can check directly.
 
 A pocket door or barn-style door is worth considering at the same time. Swing-out doors use floor space that can be hard to manage with a walker or wheelchair. A pocket door disappears into the wall entirely.
 

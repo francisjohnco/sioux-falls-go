@@ -65,7 +65,7 @@ For a straight same-size door replacement with no structural changes, you likely
 
 **5. Does my garage door company need a city license?**
 
-Yes. The City of Sioux Falls licenses residential contractors. Since 2024, the city also offers a Residential Roofing and Repair Contractor license that covers smaller jobs including door and window replacements on homes and townhomes that require no structural changes, according to a City of Sioux Falls announcement from February 2024 and updated April 2026. Because the city's announcement does not name garage doors specifically, ask the company which city license it holds and then verify it yourself at siouxfalls.gov/licensed-contractors or by calling Building Services at 605-367-8672.
+Yes. The City of Sioux Falls licenses residential contractors. Since 2024, the city also offers a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) that covers smaller jobs including door and window replacements on homes and townhomes that require no structural changes, according to a City of Sioux Falls announcement from February 2024 and updated April 2026. Because the city's announcement does not name garage doors specifically, ask the company which city license it holds and then verify it yourself at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) or by calling Building Services at 605-367-8672.
 
 ---
 

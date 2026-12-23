@@ -38,7 +38,7 @@ The cost difference also depends on the specific product. Some Class 4 shingles 
 
 For a deeper look at everything that moves the total price of a roof replacement in Sioux Falls, including materials, tear-off, decking repairs, and permits, see [Roof Replacement Cost in Sioux Falls, What Drives the Price](/guides/roof-replacement-cost-sioux-falls).
 
-One cost you may not think about: the building permit. According to the City of Sioux Falls, shingle work on a home requires a permit, and your contractor must hold a city Residential Roofing and Repair Contractor license backed by a $20,000 compliance bond and at least $300,000 in general liability insurance. That applies whether you are installing standard shingles or Class 4. You can verify a contractor's license by calling Building Services at 605-367-8670.
+One cost you may not think about: the building permit. According to the City of Sioux Falls, shingle work on a home requires a permit, and your contractor must hold a city [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) backed by a $20,000 compliance bond and at least $300,000 in general liability insurance. That applies whether you are installing standard shingles or Class 4. You can verify a contractor's license by calling Building Services at 605-367-8670.
 
 For more detail on what the permit process covers and why it protects you, see [Sioux Falls Roofing Permits and Licenses, What to Check](/guides/sioux-falls-roofing-permit-license-check).
 

@@ -70,7 +70,7 @@ There are a few reasons. First, low-slope work requires different tools, materia
 
 The practical upshot: when you call, ask specifically whether the contractor has done low-slope work before and whether they can show you examples or references in Sioux Falls. A roofer who handles both steep and low-slope regularly is a different profile from one who is willing to give it a try.
 
-Also check licensing. According to the City of Sioux Falls, any contractor doing roofing work on a home needs a Residential Roofing and Repair Contractor license or a broader Residential Building Contractor license, backed by a $20,000 compliance bond and at least $300,000 in general liability insurance. You can verify this by calling Building Services licensing at 605-367-8670. This requirement does not go away because your roof happens to be flat.
+Also check licensing. According to the City of Sioux Falls, any contractor doing roofing work on a home needs a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) or a broader [Residential Building Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential), backed by a $20,000 compliance bond and at least $300,000 in general liability insurance. You can verify this by calling Building Services licensing at 605-367-8670. This requirement does not go away because your roof happens to be flat.
 
 ## Snow Load, Ponding, and the Sioux Falls Winter Problem
 

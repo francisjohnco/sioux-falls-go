@@ -71,7 +71,7 @@ The seller's disclosure form is a legal document, but it asks broad questions. Y
 - Has any portion of the roof been replaced separately? If so, when and why?
 - Are there records of any roof permits pulled through the City of Sioux Falls?
 
-Permit records matter more than most buyers realize. According to the City of Sioux Falls, shingle work on a home requires a building permit, and the contractor performing it must hold a Residential Roofing and Repair Contractor license or a broader Residential Building Contractor license. If a previous owner had work done without a permit, that work was not inspected, and you have no independent verification it was done correctly. You can call Building Services licensing at 605-367-8670 to check whether permits were pulled for a specific address.
+Permit records matter more than most buyers realize. According to the City of Sioux Falls, shingle work on a home requires a building permit, and the contractor performing it must hold a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) or a broader [Residential Building Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential). If a previous owner had work done without a permit, that work was not inspected, and you have no independent verification it was done correctly. You can call Building Services licensing at 605-367-8670 to check whether permits were pulled for a specific address.
 
 **Insurance claims:**
 - Has the roof been subject to any insurance claims? If so, for what and when?

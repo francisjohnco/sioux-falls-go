@@ -43,7 +43,7 @@ If you are unsure whether your specific scope crosses the line, the City of Siou
 
 ## The Three Permit Types That Come Up in Kitchen Remodels
 
-The City of Sioux Falls Building Permit FAQs separate permit types. A building permit covers structural work such as removing a wall, adding a window, or bumping out the kitchen footprint.
+The [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs) separate permit types. A building permit covers structural work such as removing a wall, adding a window, or bumping out the kitchen footprint.
 
 Electrical, plumbing, and mechanical permits are separate. According to the City's FAQs, those permits require licensed contractors to do the work, unless you are a homeowner pulling a homeowner permit for your own single-family home.
 

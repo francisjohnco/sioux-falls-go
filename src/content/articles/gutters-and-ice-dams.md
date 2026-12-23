@@ -98,6 +98,6 @@ The two-part solution most building science professionals recommend:
 
 This work does not require a permit for most projects, but if the work involves electrical changes (such as replacing old recessed cans that leak air), that work does require a permit and a licensed electrician.
 
-For any contractor working on the structure of your home, the City of Sioux Falls requires a Residential Building Contractor's License for work on one and two family homes within city limits, and the City does not accept licenses from other states. You can verify any contractor at siouxfalls.gov/licensed-contractors.
+For any contractor working on the structure of your home, the City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for work on one and two family homes within city limits, and the City does not accept licenses from other states. You can verify any contractor at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors).
 
 Solving the attic problem is the one change that makes every Sioux Falls winter easier: fewer ice dams, lower heating bills, and gutters that actually drain instead of turning into an ice trough by February.

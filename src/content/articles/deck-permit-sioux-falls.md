@@ -24,7 +24,7 @@ heroImageCredit:
   source: "Pexels"
 ---
 
-Building a deck without a permit in Sioux Falls is not a gray area. According to the City of Sioux Falls Building Permit FAQs, decks are explicitly listed as projects that require a building permit, right alongside additions, remodels, and re-shingling. If you are planning a new deck or a significant rebuild, the permit process is not optional, and skipping it creates real problems when you sell your home or file an insurance claim.
+Building a deck without a permit in Sioux Falls is not a gray area. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), decks are explicitly listed as projects that require a building permit, right alongside additions, remodels, and re-shingling. If you are planning a new deck or a significant rebuild, the permit process is not optional, and skipping it creates real problems when you sell your home or file an insurance claim.
 
 For the full picture of planning a deck project from start to finish, start with [Building a Deck in Sioux Falls, the Homeowner's Guide](/guides/deck-guide-sioux-falls). This article focuses specifically on the permit side: what triggers the requirement, who is allowed to pull the permit, what inspections happen, and what to do if your home is outside city limits.
 
@@ -45,11 +45,11 @@ If you are thinking about adding a covered structure over your deck, [Adding a R
 
 ## Who Can Pull the Permit
 
-This is where a lot of homeowners get surprised. According to the City of Sioux Falls, a Residential Building Contractor's License is required of all contractors working on residential one and two family homes and townhomes within city limits. The City does not accept licenses from other states.
+This is where a lot of homeowners get surprised. According to the City of Sioux Falls, a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) is required of all contractors working on residential one and two family homes and townhomes within city limits. The City does not accept licenses from other states.
 
 That means if you hire a contractor who lives in Minnesota or Iowa and works across the border, they cannot legally pull a permit in Sioux Falls without a City-issued license. Before you sign anything, ask your contractor to confirm their license status.
 
-The City publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors. You can look up any contractor before you hire them. This takes about two minutes and can save you a significant headache.
+The City publishes a Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors). You can look up any contractor before you hire them. This takes about two minutes and can save you a significant headache.
 
 What about doing the work yourself? If you own and live in a single-family home, the City does allow homeowner permits for certain work. But the rules have conditions, so contact Building Services directly to confirm what applies to your situation before assuming you can self-permit a deck.
 

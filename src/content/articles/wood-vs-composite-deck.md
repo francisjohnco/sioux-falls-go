@@ -94,4 +94,4 @@ Questions to ask any builder before you commit to a material:
 - What fastener system do you use, and is it rated for this product?
 - What does the warranty cover, and who backs it, the manufacturer or you?
 
-The most important thing is that whoever builds your deck holds a current Residential Building Contractor's License from the City of Sioux Falls. The City does not accept out-of-state licenses, and you can verify any contractor at siouxfalls.gov/licensed-contractors before you sign anything.
+The most important thing is that whoever builds your deck holds a current [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) from the City of Sioux Falls. The City does not accept out-of-state licenses, and you can verify any contractor at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before you sign anything.

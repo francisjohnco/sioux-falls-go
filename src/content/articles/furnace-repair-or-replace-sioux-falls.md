@@ -89,7 +89,7 @@ When you get a large repair quote, ask the technician to give you in writing:
 
 Then call one other company and describe the same part and situation. You are not trying to catch anyone in a lie, you are getting enough information to make a confident decision. For a fuller guide on this process, see [When to Get a Second Opinion on an HVAC Repair](/guides/hvac-second-opinion).
 
-If the repair quote is close to or above the cost of a new unit, ask what a replacement would include and get that in writing too. The City of Sioux Falls requires a mechanical permit for furnace replacement work. According to the City of Sioux Falls Building Permit FAQs, you can verify a contractor's license at 605-367-8672 or on the city's Currently Licensed Contractors list. A established company will pull that permit without you having to ask.
+If the repair quote is close to or above the cost of a new unit, ask what a replacement would include and get that in writing too. The City of Sioux Falls requires a mechanical permit for furnace replacement work. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), you can verify a contractor's license at 605-367-8672 or on the city's Currently Licensed Contractors list. A established company will pull that permit without you having to ask.
 
 ## A quick way to make the call
 

@@ -66,7 +66,7 @@ The most common reasons footings heave or settle in Sioux Falls yards:
 - **Water pooling around the post.** Poor drainage soaks the soil near the footing, giving frost more water to work with.
 - **Original construction before code required deeper footings.** Older decks were sometimes built without a permit or to standards that have since changed.
 
-A deck built without a permit is one of the most common situations Sioux Falls homeowners discover when they go to sell a house or pull a permit for an addition. According to City of Sioux Falls Building Permit FAQs, decks require a building permit. Work done without one, especially footings poured at the wrong depth, may need to be opened up or even removed to pass inspection later.
+A deck built without a permit is one of the most common situations Sioux Falls homeowners discover when they go to sell a house or pull a permit for an addition. According to [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), decks require a building permit. Work done without one, especially footings poured at the wrong depth, may need to be opened up or even removed to pass inspection later.
 
 ## How the Fix Usually Works
 
@@ -76,7 +76,7 @@ For a footing that has lifted but left the frame intact, a contractor may be abl
 
 If the frame has been racked or the ledger connection has been stressed, the scope grows quickly. That is worth getting assessed before you agree to a price. Ask your contractor in writing what they plan to do with the footing, what depth they will pour to, and whether a permit will be pulled.
 
-According to City of Sioux Falls licensing requirements, all contractors working on residential homes within city limits must hold a Residential Building Contractor's License, and the City does not accept licenses from other states. You can verify any contractor on the Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors before signing anything.
+According to City of Sioux Falls licensing requirements, all contractors working on residential homes within city limits must hold a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential), and the City does not accept licenses from other states. You can verify any contractor on the Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before signing anything.
 
 For a broader look at how to evaluate what you are being quoted and what questions to ask, [How to Compare Deck Quotes](/guides/deck-quotes) covers what should and should not be in a written estimate.
 

@@ -94,7 +94,7 @@ Once you know the cause, here is what actually addresses it.
 
 ## Permits and What the City Requires
 
-Repair work feels minor, but the City of Sioux Falls does require a permit to repair or replace a fence, according to the City's fence permit pamphlet.
+Repair work feels minor, but the City of Sioux Falls does require a permit to repair or replace a fence, according to the City's [fence permit pamphlet](https://www.siouxfalls.gov/files/assets/public/v/1/business-and-permits/building-services/permit-documents/fence-permit-information-pamphlet.pdf).
 
 The permit fee is $20, and a final inspection is required after construction. Permits expire six months after issue, with extensions available. To confirm what applies to your specific repair, contact the Zoning Office at 605-367-8254.
 

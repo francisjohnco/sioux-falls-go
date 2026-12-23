@@ -30,7 +30,7 @@ Getting a new roof or major repair in Sioux Falls involves more than picking a c
 
 According to the City of Sioux Falls, shingle work on homes requires a building permit. That is not optional, and it applies even when a storm chaser quotes you a fast turnaround before you have time to think.
 
-The contractor doing the work must also hold a current city license, specifically the Residential Roofing and Repair Contractor license or the broader Residential Building Contractor license. These are not state licenses, they are city-issued.
+The contractor doing the work must also hold a current city license, specifically the [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) or the broader [Residential Building Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential). These are not state licenses, they are city-issued.
 
 That city license comes with real requirements attached:
 

@@ -44,7 +44,7 @@ If your bathroom has a window behind or beside where the vanity will sit, factor
 
 ## Cabinet and Countertop Materials That Hold Up to Steam
 
-A bathroom vanity lives in the steamiest room in the house. In Sioux Falls, that also means hard water. According to the City of Sioux Falls 2020 finished water quality report, total hardness runs about 15 grains per gallon for water treated at the City's plant, and about 10 grains per gallon for Lewis and Clark water. Which source your home gets can vary by neighborhood.
+A bathroom vanity lives in the steamiest room in the house. In Sioux Falls, that also means hard water. According to the City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf), total hardness runs about 15 grains per gallon for water treated at the City's plant, and about 10 grains per gallon for Lewis and Clark water. Which source your home gets can vary by neighborhood.
 
 That hardness leaves scale on every surface the water touches, including cabinet finishes, countertops, and sink basins.
 

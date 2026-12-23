@@ -69,7 +69,7 @@ If your unit is showing signs of age or has needed repairs recently, the smart m
 
 Scheduling installation in the spring also gives contractors more flexibility to work around your schedule. Some manufacturers offer promotional pricing on equipment in the shoulder season, though prices vary and you should ask specifically what is available rather than assume any discount applies.
 
-One practical step: check that any contractor you call is properly licensed. According to the City of Sioux Falls Building Permit FAQs, the city licenses mechanical contractors separately from general contractors, and a mechanical permit is required for AC replacement. You can verify a contractor's license by calling 605-367-8672 or checking the city's Currently Licensed Contractors list online. This matters because a permit creates an inspection record that protects you at resale.
+One practical step: check that any contractor you call is properly licensed. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), the city licenses mechanical contractors separately from general contractors, and a mechanical permit is required for AC replacement. You can verify a contractor's license by calling 605-367-8672 or checking the city's Currently Licensed Contractors list online. This matters because a permit creates an inspection record that protects you at resale.
 
 For more on what to look for when hiring, [How to Choose an HVAC Company in Sioux Falls](/guides/how-to-choose-hvac-company-sioux-falls) covers the license check, written quotes, and load calculations in detail.
 

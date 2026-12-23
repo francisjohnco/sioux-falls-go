@@ -97,7 +97,7 @@ For help deciding which route fits your situation, read [refinish, reface, or re
 
 Countertops come in materials with very different trade-offs: some handle heat, some do not; some need sealing, some do not; some show seams more than others. The right choice depends on how you actually use your kitchen, not just what looks good in a showroom.
 
-One Sioux Falls-specific consideration: according to the City of Sioux Falls 2020 finished water quality report, total hardness is about 15 grains per gallon for city-treated water and about 10 grains per gallon for Lewis and Clark water. That is very hard water, and it affects faucets, dishwashers, and certain stone finishes over time. Read [hard water and your new kitchen](/guides/hard-water-kitchen) before you finalize a countertop or faucet.
+One Sioux Falls-specific consideration: according to the City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf), total hardness is about 15 grains per gallon for city-treated water and about 10 grains per gallon for Lewis and Clark water. That is very hard water, and it affects faucets, dishwashers, and certain stone finishes over time. Read [hard water and your new kitchen](/guides/hard-water-kitchen) before you finalize a countertop or faucet.
 
 Flooring is a separate decision with a sequencing question you need to settle early: do you install flooring under the cabinets or around them? The answer affects cost, future flexibility, and how the finished room looks.
 
@@ -123,7 +123,7 @@ This is the part homeowners most often get wrong, and it can cause real problems
 
 According to the City of Sioux Falls (April 2025 home improvement reminders), cabinets, countertops, flooring, and painting do not require a permit. Projects involving electrical, mechanical, or plumbing systems do.
 
-According to the City of Sioux Falls Building Permit FAQs:
+According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs):
 
 - Building permits cover additions and remodels that touch structure
 - Electrical, plumbing, and mechanical work requires separate permits

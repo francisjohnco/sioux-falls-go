@@ -90,7 +90,7 @@ The whole job on a standard residential door usually takes one to two hours depe
 
 ## Checking Credentials Before You Book
 
-The City of Sioux Falls licenses residential contractors, and since 2024 also offers a Residential Roofing and Repair Contractor license for smaller jobs including door replacements on homes (source: City of Sioux Falls, February 2024 and April 2026). The city's announcement does not specifically name garage door cable work, so ask the company which city license it holds. You can verify any contractor on the city's licensed contractor list at siouxfalls.gov/licensed-contractors or by calling Building Services at 605-367-8672.
+The City of Sioux Falls licenses residential contractors, and since 2024 also offers a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) for smaller jobs including door replacements on homes (source: City of Sioux Falls, February 2024 and April 2026). The city's announcement does not specifically name garage door cable work, so ask the company which city license it holds. You can verify any contractor on the city's licensed contractor list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) or by calling Building Services at 605-367-8672.
 
 A same-size cable replacement on an existing door is not structural work and does not typically require a building permit, but if you are changing a door opening or the header above it, that is structural. For questions on permits, call Planning and Development Services at 605-367-8670 (source: City of Sioux Falls, April 2026).
 

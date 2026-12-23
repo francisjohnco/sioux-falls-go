@@ -69,7 +69,7 @@ A few things to know about the install either way:
 - End caps and outlet holes on seamless systems are still seamed connections and should be sealed well.
 - Fascia condition should be checked before any new gutter goes up. A contractor who skips that step is skipping something important.
 
-According to the City of Sioux Falls, gutters and fascia do not require a building permit, which is consistent with the April 2025 home improvement reminders the City published. However, the City does require a Residential Building Contractor's License for all contractors working on residential homes within city limits, and it does not accept out-of-state licenses. You can verify any contractor at siouxfalls.gov/licensed-contractors before signing anything.
+According to the City of Sioux Falls, gutters and fascia do not require a building permit, which is consistent with the April 2025 home improvement reminders the City published. However, the City does require a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for all contractors working on residential homes within city limits, and it does not accept out-of-state licenses. You can verify any contractor at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before signing anything.
 
 ## Repairing Each Type After It Is Installed
 

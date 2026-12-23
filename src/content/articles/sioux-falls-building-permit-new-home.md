@@ -28,7 +28,7 @@ Building a new home in Sioux Falls means dealing with permits before a single sh
 
 ## Who Issues Building Permits in Sioux Falls
 
-The City of Sioux Falls Building Services office handles all residential building permits for homes inside city limits. According to the City of Sioux Falls Building Permit FAQs, the office is located on the first floor of City Center at 231 N. Dakota Avenue, and you can reach them at 605-367-8670.
+The City of Sioux Falls Building Services office handles all residential building permits for homes inside city limits. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), the office is located on the first floor of City Center at 231 N. Dakota Avenue, and you can reach them at 605-367-8670.
 
 Your builder will almost always be the one pulling the permit. That is normal and expected: licensed residential contractors apply on behalf of the homeowner, coordinate the required inspections, and are responsible for keeping the work on schedule.
 

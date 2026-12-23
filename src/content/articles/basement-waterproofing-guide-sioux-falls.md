@@ -151,7 +151,7 @@ For a full checklist before you frame anything, read [Before You Finish a Baseme
 
 This is where many homeowners feel most nervous, and rightly so. The industry has no shortage of companies that lead with expensive solutions before confirming the cause.
 
-The City of Sioux Falls requires a Residential Building Contractor's License for all contractors working on residential one and two family homes and townhomes within city limits, and according to the City, it does not accept licenses from other states. You can verify any contractor's license on the Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors before signing anything.
+The City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for all contractors working on residential one and two family homes and townhomes within city limits, and according to the City, it does not accept licenses from other states. You can verify any contractor's license on the Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before signing anything.
 
 Questions that separate careful contractors from oversellers:
 

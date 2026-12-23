@@ -77,7 +77,7 @@ Third, think about your situation. If you are good at scheduling your own annual
 
 ## Verifying the Company Before You Commit
 
-A maintenance plan is an ongoing relationship, not a one-time transaction. Before you sign, verify that the company holds a current mechanical contractor license with the City of Sioux Falls. You can check at 605-367-8672 or on the city's Currently Licensed Contractors list, which is updated regularly. According to the City of Sioux Falls Building Permit FAQs, heating and cooling work requires a mechanical permit pulled by a licensed contractor, separate from any general building permit.
+A maintenance plan is an ongoing relationship, not a one-time transaction. Before you sign, verify that the company holds a current mechanical contractor license with the City of Sioux Falls. You can check at 605-367-8672 or on the city's Currently Licensed Contractors list, which is updated regularly. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), heating and cooling work requires a mechanical permit pulled by a licensed contractor, separate from any general building permit.
 
 Ask the company whether they pull permits for repairs that require them. A contractor who skips permits on repair work is a contractor who may cut corners on your plan visits too.
 

@@ -100,7 +100,7 @@ After-hours fees are real and vary. Many companies charge a separate trip fee or
 
 If you receive a repair quote on that first visit that feels high, it is completely reasonable to ask for a written breakdown of the part and labor cost separately. Getting a second opinion on a large repair is normal, and homeowners in Sioux Falls have reported saving significantly by doing exactly that. See [When to Get a Second Opinion on an HVAC Repair](/guides/hvac-second-opinion) for how to handle that conversation without slowing things down in a crisis.
 
-**Verifying a contractor:** You can confirm that an HVAC company holds a current mechanical contractor license through the City of Sioux Falls at 605-367-8672 or on the city's Currently Licensed Contractors list online, according to the City of Sioux Falls Building Permit FAQs. Any mechanical work on your furnace that involves a permit should be done by a licensed mechanical contractor, not a handyman.
+**Verifying a contractor:** You can confirm that an HVAC company holds a current mechanical contractor license through the City of Sioux Falls at 605-367-8672 or on the city's Currently Licensed Contractors list online, according to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs). Any mechanical work on your furnace that involves a permit should be done by a licensed mechanical contractor, not a handyman.
 
 ## After the Furnace Is Running Again
 

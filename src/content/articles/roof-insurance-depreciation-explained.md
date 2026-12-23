@@ -80,7 +80,7 @@ Keep copies of:
 - Any supplements your contractor submits for items the adjuster missed
 - Permit documentation from the City of Sioux Falls Building Services
 
-The permit piece is worth noting: shingle replacement in Sioux Falls requires a building permit, and the contractor must hold a city Residential Roofing and Repair Contractor license, which requires a $20,000 compliance bond and at least $300,000 in general liability insurance. If your contractor skips the permit, your insurance company can use that against you later. You can confirm a contractor's license with Building Services at 605-367-8670.
+The permit piece is worth noting: shingle replacement in Sioux Falls requires a building permit, and the contractor must hold a city [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor), which requires a $20,000 compliance bond and at least $300,000 in general liability insurance. If your contractor skips the permit, your insurance company can use that against you later. You can confirm a contractor's license with Building Services at 605-367-8670.
 
 Photograph the finished roof before the crew leaves. That documentation supports your claim for the final depreciation release and also protects you if a question comes up later.
 

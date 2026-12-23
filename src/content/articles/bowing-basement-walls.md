@@ -91,9 +91,9 @@ Whatever method a contractor proposes, ask them to put in writing how much movem
 
 ## Permits, Licensing, and What to Confirm
 
-Structural foundation repairs in Sioux Falls require permits and inspections. The City of Sioux Falls requires a Residential Building Contractor's License for all contractors working on residential one and two family homes within city limits, and the City does not accept licenses from other states.
+Structural foundation repairs in Sioux Falls require permits and inspections. The City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for all contractors working on residential one and two family homes within city limits, and the City does not accept licenses from other states.
 
-You can confirm any contractor's license on the City's publicly available list at siouxfalls.gov/licensed-contractors before anyone starts work.
+You can confirm any contractor's license on the City's publicly available list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before anyone starts work.
 
 Do not let a contractor skip the permit. A permit creates an inspection record. Without one, the repair does not appear in your home's permit history, which matters when you sell and when your insurance carrier has questions.
 

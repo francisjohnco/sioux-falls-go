@@ -104,7 +104,7 @@ Ask these before you sign anything:
 - What maintenance will the railing system require in years one through five?
 - Is the railing and stair work included in the permit being pulled for the deck?
 
-That last question matters. According to the City of Sioux Falls, decks require a building permit, and railings and stairs are part of that permitted scope. The work should be inspected as part of the permit process, not treated as a separate add-on that skips inspection. The contractor pulling the permit must hold a valid Residential Building Contractor's License from the City of Sioux Falls. The City does not accept out-of-state licenses, and you can verify any contractor's license at siouxfalls.gov/licensed-contractors before you sign.
+That last question matters. According to the City of Sioux Falls, decks require a building permit, and railings and stairs are part of that permitted scope. The work should be inspected as part of the permit process, not treated as a separate add-on that skips inspection. The contractor pulling the permit must hold a valid [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) from the City of Sioux Falls. The City does not accept out-of-state licenses, and you can verify any contractor's license at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before you sign.
 
 If you want a broader list of what to cover before hiring, [Questions to Ask a Deck Builder](/guides/choosing-deck-builder) covers the full conversation including permits, footings, ledger attachment, and warranty.
 

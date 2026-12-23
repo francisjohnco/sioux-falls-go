@@ -86,9 +86,9 @@ If a quote does not mention these items, it is worth asking whether the contract
 
 Whether a re-siding job needs a permit depends on the type of home, so confirm it with City Building Services before work starts. That is not optional.
 
-The City also requires that any contractor working on a residential one or two family home or townhome hold a Residential Building Contractor's License, and the City does not accept licenses from other states. A Residential Roofing and Repair Contractor license, created in 2024, specifically covers re-siding with no structural changes.
+The City also requires that any contractor working on a residential one or two family home or townhome hold a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential), and the City does not accept licenses from other states. A [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor), created in 2024, specifically covers re-siding with no structural changes.
 
-You can verify any contractor before you sign by checking the City's Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors.
+You can verify any contractor before you sign by checking the City's Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors).
 
 Ask each contractor who is pulling the permit. The permit should be pulled by the contractor, not left to you. If a bid does not mention permits at all, ask directly. A contractor who suggests skipping the permit is a contractor who is asking you to absorb all the risk.
 

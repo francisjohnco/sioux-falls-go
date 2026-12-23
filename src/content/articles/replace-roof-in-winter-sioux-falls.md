@@ -42,7 +42,7 @@ This is not an excuse to avoid winter work. It is just a plain reason why some r
 
 If you are getting the run-around from multiple contractors as winter approaches, you are not imagining it. Some roofers simply will not schedule new replacement jobs after a certain date. That is their call. What you should not do is sign with whoever shows up willing, without checking their credentials first.
 
-The City of Sioux Falls requires a building permit for shingle work, and any contractor doing that work must hold a city Residential Roofing and Repair Contractor license, backed by a $20,000 compliance bond and at least $300,000 in general liability insurance, according to the City of Sioux Falls Residential Roofing and Repair Contractor page. You can verify a contractor's license by calling Building Services at 605-367-8670. Season does not change that requirement.
+The City of Sioux Falls requires a building permit for shingle work, and any contractor doing that work must hold a city [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor), backed by a $20,000 compliance bond and at least $300,000 in general liability insurance, according to the City of Sioux Falls Residential Roofing and Repair Contractor page. You can verify a contractor's license by calling Building Services at 605-367-8670. Season does not change that requirement.
 
 ## Emergency repairs and tarps when you cannot wait
 

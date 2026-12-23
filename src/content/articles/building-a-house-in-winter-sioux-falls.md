@@ -74,7 +74,7 @@ Work backwards from when you want to be in the house. A custom home in Sioux Fal
 
 If you want to move in by next summer (say, July), you likely need permits in hand by late summer or early fall of this year, which means design and bidding should start no later than spring. A winter groundbreaking for a July move-in is tight but not impossible for a straightforward plan.
 
-Remember that according to the City of Sioux Falls Building Permit FAQs, work must begin and an inspection must be requested within 180 days of the permit being issued. So pulling a permit and then waiting out the winter without breaking ground can put you in a bind. Coordinate the permit timing with your builder so the clock does not run on you.
+Remember that according to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), work must begin and an inspection must be requested within 180 days of the permit being issued. So pulling a permit and then waiting out the winter without breaking ground can put you in a bind. Coordinate the permit timing with your builder so the clock does not run on you.
 
 A few more timing notes:
 

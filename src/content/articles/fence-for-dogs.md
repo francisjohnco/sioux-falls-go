@@ -97,7 +97,7 @@ For gates that are already sagging, [Fixing a Sagging Fence Gate](/guides/saggin
 
 A dog fence is still a fence, and in Sioux Falls, every fence needs a permit.
 
-According to the City of Sioux Falls, a permit is required to build, move, replace, or repair a fence. The permit fee listed in the City's fence permit pamphlet is $20, and a final inspection is required after construction. Permits expire six months after issue, though extensions are available. You can reach the Zoning Office at 605-367-8254.
+According to the City of Sioux Falls, a permit is required to build, move, replace, or repair a fence. The permit fee listed in the City's [fence permit pamphlet](https://www.siouxfalls.gov/files/assets/public/v/1/business-and-permits/building-services/permit-documents/fence-permit-information-pamphlet.pdf) is $20, and a final inspection is required after construction. Permits expire six months after issue, though extensions are available. You can reach the Zoning Office at 605-367-8254.
 
 Skipping the permit to move faster is not worth it. The inspection catches problems, and an un-permitted fence can create issues when you sell.
 

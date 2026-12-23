@@ -85,7 +85,7 @@ For a full walkthrough of the approval process and what to watch for, [Fences, C
 
 ## Permits, Inspections and Getting It Done Right
 
-No matter what height you choose, the City of Sioux Falls requires a permit to build, move, replace, or repair a fence. The City's fence permit pamphlet lists a $20 permit fee and a required final inspection after construction is complete.
+No matter what height you choose, the City of Sioux Falls requires a permit to build, move, replace, or repair a fence. The City's [fence permit pamphlet](https://www.siouxfalls.gov/files/assets/public/v/1/business-and-permits/building-services/permit-documents/fence-permit-information-pamphlet.pdf) lists a $20 permit fee and a required final inspection after construction is complete.
 
 Permits expire six months after issue, so plan your timeline accordingly. Extensions are available if you need them.
 

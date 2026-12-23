@@ -78,7 +78,7 @@ Tile is where a lot of homeowners underestimate the time commitment. Setting til
 
 Large format tiles take more prep work because the substrate has to be flat to a tighter tolerance. Intricate patterns take longer to set. If your tile was backordered or arrives damaged, the project stops until new material comes in.
 
-Sioux Falls water is hard. According to the City of Sioux Falls 2020 finished water quality report, total hardness was about 15 grains per gallon for water treated at the City's plant and about 10 grains per gallon for Lewis and Clark water. Grout selection and sealing matter here because unsealed grout in a hard water home shows scale buildup faster than many homeowners expect.
+Sioux Falls water is hard. According to the City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf), total hardness was about 15 grains per gallon for water treated at the City's plant and about 10 grains per gallon for Lewis and Clark water. Grout selection and sealing matter here because unsealed grout in a hard water home shows scale buildup faster than many homeowners expect.
 
 **Fixtures and Finish Work**
 

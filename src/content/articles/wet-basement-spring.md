@@ -82,6 +82,6 @@ If you have water in one corner every spring, here is a reasonable sequence befo
 
 If you do those things and still get water in the same spot the following spring, you have ruled out the cheap fixes and you have better information for any contractor conversation.
 
-When you do call a contractor, the City of Sioux Falls requires a Residential Building Contractor's License for all contractors working on residential homes within city limits, and the City does not accept licenses from other states. You can verify any contractor on the currently licensed list at siouxfalls.gov/licensed-contractors before anyone sets foot in your home.
+When you do call a contractor, the City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for all contractors working on residential homes within city limits, and the City does not accept licenses from other states. You can verify any contractor on the currently licensed list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before anyone sets foot in your home.
 
 Look for a contractor who tells you what is causing the water before recommending a fix. Homeowners who have been through this process consistently say the best experiences came from crews who explained the cause first, not the ones who arrived with a price for a full perimeter system before looking at anything.

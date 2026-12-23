@@ -104,7 +104,7 @@ For the full list of storm chaser warning signs and how to check a contractor's 
 
 Once you have filed your claim, you want your own qualified roofer present when the adjuster comes, or at minimum an independent inspection before you accept a settlement.
 
-In Sioux Falls, any contractor doing shingle work on a home must hold a city Residential Roofing and Repair Contractor license (or the broader Residential Building Contractor license), according to the City of Sioux Falls. That license requires a $20,000 compliance bond and at least $300,000 in general liability insurance. You can verify a contractor's license by calling Building Services at 605-367-8670.
+In Sioux Falls, any contractor doing shingle work on a home must hold a city [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) (or the broader [Residential Building Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential)), according to the City of Sioux Falls. That license requires a $20,000 compliance bond and at least $300,000 in general liability insurance. You can verify a contractor's license by calling Building Services at 605-367-8670.
 
 Ask any contractor who knocks on your door:
 

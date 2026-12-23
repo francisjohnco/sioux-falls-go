@@ -50,7 +50,7 @@ A whole-home humidifier mounted on the furnace is a common fix here, and many HV
 
 **Do I need a permit for HVAC work in Sioux Falls?**
 
-Yes, in most cases. According to the City of Sioux Falls Building Permit FAQs, a general building permit does not automatically cover heating and air conditioning work. A separate mechanical permit is required.
+Yes, in most cases. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), a general building permit does not automatically cover heating and air conditioning work. A separate mechanical permit is required.
 
 Licensed mechanical contractors pull that permit themselves. If you live in and own a single-family home and are doing the work personally, you can pull the permit yourself. You can verify that any contractor you hire holds a current city mechanical license by calling 605-367-8672 or checking the city's Currently Licensed Contractors list online. Permit records update every Sunday on the city's permit site.
 

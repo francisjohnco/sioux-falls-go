@@ -28,7 +28,7 @@ Replacing or widening a driveway feels like a straightforward project until some
 
 ## Who Handles Driveway Permits in Sioux Falls
 
-According to the City of Sioux Falls Building Permit FAQs, the Zoning Department handles driveway permits, not the Building Services department that most homeowners associate with construction permits.
+According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), the Zoning Department handles driveway permits, not the Building Services department that most homeowners associate with construction permits.
 
 This is a detail that trips people up. If you've pulled a building permit before for a deck or addition, you're used to dealing with one office. Driveway work routes differently.
 

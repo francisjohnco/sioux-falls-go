@@ -98,7 +98,7 @@ A few things to watch for from first call to final payment:
 
 - Never sign an Assignment of Benefits or any document that transfers your insurance rights to a contractor. South Dakota has restricted these in some contexts, but the pressure to sign them still exists after storms.
 - Door-to-door contractors appearing after hailstorms may pressure you for a quick signature. Under South Dakota law, most door-to-door sales contracts carry a three-day right to cancel, with any deposit refunded within 10 days. The South Dakota Attorney General's consumer protection office specifically warns homeowners about post-hailstorm pressure tactics. Their number is 1-800-300-1986.
-- Any contractor doing shingle work in Sioux Falls needs a city Residential Roofing and Repair Contractor license, which requires a $20,000 compliance bond and at least $300,000 in general liability insurance, according to the City of Sioux Falls. You can verify a contractor's license by calling Building Services at 605-367-8670.
+- Any contractor doing shingle work in Sioux Falls needs a city [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor), which requires a $20,000 compliance bond and at least $300,000 in general liability insurance, according to the City of Sioux Falls. You can verify a contractor's license by calling Building Services at 605-367-8670.
 
 The [How to Choose a Roofer in Sioux Falls, Questions to Ask](/guides/how-to-choose-a-roofer-sioux-falls) guide has the full vetting checklist so you are not trying to research a contractor while also managing a claim.
 

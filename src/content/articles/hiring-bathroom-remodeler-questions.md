@@ -30,7 +30,7 @@ Meeting a remodeler at a home show is a perfectly fine way to start a conversati
 
 ## Licensing and Permits for Bathroom Remodeling in Sioux Falls
 
-The City of Sioux Falls requires a Residential Building Contractor's License for any contractor working on residential one and two family homes and townhomes within city limits. That includes bathroom remodels.
+The City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for any contractor working on residential one and two family homes and townhomes within city limits. That includes bathroom remodels.
 
 Plumbing work has its own license requirement. According to the City, a plumbing contractor license is required for anyone doing plumbing work inside city limits, and the City does not accept licenses from other states. That matters if a remodeler brings in a plumber from out of the area.
 

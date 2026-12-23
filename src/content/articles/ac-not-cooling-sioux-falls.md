@@ -93,6 +93,6 @@ Call as early in the day as possible. Most HVAC companies fill their same-day sl
 
 When you call, tell the technician what you have already checked: the thermostat settings, the filter, the breaker, and the outdoor unit condition. This helps them arrive with the right parts and shortens the diagnostic time.
 
-Ask for a written diagnosis and a written quote before any repair is started. Get the part name, the labor cost, and what warranty covers the repair. The City of Sioux Falls notes that mechanical work on HVAC systems requires a licensed mechanical contractor. You can verify a contractor's license at 605-367-8672 or on the city's Currently Licensed Contractors list, according to the City of Sioux Falls Building Permit FAQs.
+Ask for a written diagnosis and a written quote before any repair is started. Get the part name, the labor cost, and what warranty covers the repair. The City of Sioux Falls notes that mechanical work on HVAC systems requires a licensed mechanical contractor. You can verify a contractor's license at 605-367-8672 or on the city's Currently Licensed Contractors list, according to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs).
 
 If the system is older and the repair cost is substantial, it may be worth comparing that cost against replacement before you commit. [When to Replace Your AC in Sioux Falls](/guides/ac-replacement-timing-sioux-falls) covers the age and cost questions worth thinking through.

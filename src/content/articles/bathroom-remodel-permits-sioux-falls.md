@@ -50,9 +50,9 @@ If you are unsure, the safest move is to call City Building Services directly an
 
 ## Licensed Contractors Versus Homeowner Permits
 
-This is where many Sioux Falls homeowners get confused. According to the City of Sioux Falls Building Permit FAQs, a building permit does not automatically cover electrical, mechanical, or plumbing work. Those trades require their own separate permits, and who can pull them matters.
+This is where many Sioux Falls homeowners get confused. According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), a building permit does not automatically cover electrical, mechanical, or plumbing work. Those trades require their own separate permits, and who can pull them matters.
 
-If you hire a contractor for the work, that contractor must hold the right license for the work they perform. The City of Sioux Falls requires a Residential Building Contractor's License for anyone doing construction work on residential one and two family homes and townhomes within city limits. A separate plumbing contractor license is required for anyone doing plumbing work in the city, and the City does not accept out-of-state plumbing licenses.
+If you hire a contractor for the work, that contractor must hold the right license for the work they perform. The City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for anyone doing construction work on residential one and two family homes and townhomes within city limits. A separate plumbing contractor license is required for anyone doing plumbing work in the city, and the City does not accept out-of-state plumbing licenses.
 
 Before work starts, you can verify that your contractor holds a current city license by checking the City's publicly available Currently Licensed Contractors list. This is worth doing, not just taking someone's word for it.
 

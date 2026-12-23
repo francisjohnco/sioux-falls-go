@@ -49,7 +49,7 @@ Your [kitchen remodel timeline](/guides/kitchen-remodel-quotes) depends entirely
 
 **Stage 1: Demolition.** Usually the first one to three days. Cabinets come out, old flooring may come up, walls open for plumbing or electrical. Very loud, very dusty. Plan to be out of the house as much as possible.
 
-**Stage 2: Rough-in work.** Plumbing, electrical, and mechanical changes happen before walls close. This is when inspections are scheduled. Progress can look invisible from the outside. The City of Sioux Falls requires licensed contractors for electrical, plumbing, and mechanical work, and those trades need their own permits separate from any building permit, according to the City of Sioux Falls Building Permit FAQs.
+**Stage 2: Rough-in work.** Plumbing, electrical, and mechanical changes happen before walls close. This is when inspections are scheduled. Progress can look invisible from the outside. The City of Sioux Falls requires licensed contractors for electrical, plumbing, and mechanical work, and those trades need their own permits separate from any building permit, according to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs).
 
 **Stage 3: Drywall and paint.** Walls close, mud dries, primer and paint go on. This stage produces fine dust that settles everywhere. See the dust section below.
 

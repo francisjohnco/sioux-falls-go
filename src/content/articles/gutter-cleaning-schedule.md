@@ -77,7 +77,7 @@ Hiring a gutter cleaner is not a sign that something is wrong. It is a reasonabl
 - The gutters run along a section of roof where there is no good place to set up safely.
 - You are dealing with a physical limitation that makes ladder work risky.
 
-When you hire someone, check that they hold a Residential Building Contractor's License from the City of Sioux Falls. According to the City, that license is required of all contractors working on residential one and two family homes within city limits, and the City does not accept licenses from other states. The City publishes a Currently Licensed Contractors list at siouxfalls.gov/licensed-contractors, so you can verify before anyone shows up.
+When you hire someone, check that they hold a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) from the City of Sioux Falls. According to the City, that license is required of all contractors working on residential one and two family homes within city limits, and the City does not accept licenses from other states. The City publishes a Currently Licensed Contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors), so you can verify before anyone shows up.
 
 Gutter cleaning itself does not require a permit. According to City of Sioux Falls April 2025 guidance, gutters and fascia work falls under the category of aesthetic projects that do not require a permit.
 

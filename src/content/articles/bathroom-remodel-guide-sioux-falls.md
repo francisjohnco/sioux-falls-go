@@ -88,7 +88,7 @@ If you have one bathroom, plan your temporary setup before demo starts, not afte
 
 Permits are not optional, and in Sioux Falls the rules are specific enough that homeowners need to understand them before signing a contract.
 
-According to the City of Sioux Falls, a Residential Building Contractor's License is required of all contractors working on residential one and two family homes and townhomes within city limits. A plumbing contractor license is also required for anyone doing plumbing work in the city, and the City does not accept licenses from other states.
+According to the City of Sioux Falls, a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) is required of all contractors working on residential one and two family homes and townhomes within city limits. A plumbing contractor license is also required for anyone doing plumbing work in the city, and the City does not accept licenses from other states.
 
 The City's Building Permit FAQs make clear that a building permit does not cover electrical, mechanical, or plumbing work unless licensed contractors in those trades perform that work. If you are a homeowner doing work yourself in your own single-family home, you can pull your own electrical, plumbing, and mechanical permits, but those permits cannot be issued to a friend or family member doing the work for you.
 
@@ -100,7 +100,7 @@ The City publishes a Currently Licensed Contractors list you can check before hi
 
 Sioux Falls water is hard, and it matters more than most homeowners realize when they are picking fixtures and finishes for a remodel.
 
-According to the City of Sioux Falls 2020 finished water quality report, total hardness was about 15 grains per gallon for water treated at the City's own plant, and about 10 grains per gallon for Lewis and Clark water. Which source a home receives, and how hard the water actually is, can vary by location.
+According to the City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf), total hardness was about 15 grains per gallon for water treated at the City's own plant, and about 10 grains per gallon for Lewis and Clark water. Which source a home receives, and how hard the water actually is, can vary by location.
 
 Water that hard leaves scale on glass shower doors, spots on chrome fixtures, buildup around showerheads, and residue that works into grout over time. It is not a reason to avoid certain finishes, but it should change which finishes you choose and how you plan to maintain them.
 

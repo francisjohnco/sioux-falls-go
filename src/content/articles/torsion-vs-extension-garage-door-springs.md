@@ -67,7 +67,7 @@ The upgrade requires a compatible shaft, drum, and cable system to be installed 
 
 One question worth asking: does the opening or header need any modification for the new hardware? Widening a garage door opening or changing the structural header requires a building permit in Sioux Falls, according to City of Sioux Falls home improvement guidance from April 2026. A same-size replacement with new hardware generally doesn't, but the city advises calling Planning and Development Services at 605-367-8670 if you're unsure. The installer should be able to tell you whether any permit applies to your specific job.
 
-When hiring anyone for spring work, ask which city license the company holds. The City of Sioux Falls licenses residential contractors and since 2024 has also offered a Residential Roofing and Repair Contractor license for certain smaller jobs, according to the city's February 2024 and April 2026 announcements. You can verify any contractor at siouxfalls.gov/licensed-contractors or by calling Building Services at 605-367-8672.
+When hiring anyone for spring work, ask which city license the company holds. The City of Sioux Falls licenses residential contractors and since 2024 has also offered a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) for certain smaller jobs, according to the city's February 2024 and April 2026 announcements. You can verify any contractor at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) or by calling Building Services at 605-367-8672.
 
 ## Cold Weather, Lubrication, and What Spring Type Means for Maintenance
 

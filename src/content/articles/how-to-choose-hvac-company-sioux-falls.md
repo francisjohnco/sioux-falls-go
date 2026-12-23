@@ -30,7 +30,7 @@ This article is specifically about the hiring process: what to check before you 
 
 ## Verify the License Before You Do Anything Else
 
-South Dakota and the City of Sioux Falls license mechanical contractors separately from general contractors. A building permit does not cover HVAC work unless a licensed mechanical contractor pulls the right permit, according to the City of Sioux Falls Building Permit FAQs.
+South Dakota and the City of Sioux Falls license mechanical contractors separately from general contractors. A building permit does not cover HVAC work unless a licensed mechanical contractor pulls the right permit, according to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs).
 
 You can verify any contractor in two ways:
 

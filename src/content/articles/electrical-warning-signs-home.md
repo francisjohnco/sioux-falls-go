@@ -124,4 +124,4 @@ Not every warning sign requires the same urgency. Here's a simple way to sort it
 
 When you do call, ask for a written quote before any work begins. It's a simple step that protects you. The [Why Every Electrical Quote Should Be in Writing](/guides/get-electrical-quote-in-writing) guide explains what to ask for and why it matters.
 
-You can verify that any electrician you hire is licensed with the City of Sioux Falls by calling 605-367-8672 or checking the city's Currently Licensed Contractors list online, according to City of Sioux Falls Building Permit FAQs.
+You can verify that any electrician you hire is licensed with the City of Sioux Falls by calling 605-367-8672 or checking the city's Currently Licensed Contractors list online, according to [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs).

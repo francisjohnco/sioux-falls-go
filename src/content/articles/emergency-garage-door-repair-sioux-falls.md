@@ -60,7 +60,7 @@ Nationally, after-hours service calls commonly carry a surcharge on top of the n
 
 A spring replacement at 11 p.m. on a Sunday will always cost more than the same job on a Tuesday afternoon. If the situation is a security risk but not an immediate danger (say, the door is stuck partway open but you can rig a temporary barrier), you can sometimes negotiate a first-available morning appointment, which may save you the emergency premium.
 
-One more thing to check: ask the company which city license it holds. According to the City of Sioux Falls, the city licenses residential contractors and since 2024 has also offered a Residential Roofing and Repair Contractor license for certain door and window replacement work on homes. You can verify any contractor at siouxfalls.gov/licensed-contractors or by calling Building Services at 605-367-8672. A company that cannot tell you which license it holds is a reason to pause.
+One more thing to check: ask the company which city license it holds. According to the City of Sioux Falls, the city licenses residential contractors and since 2024 has also offered a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) for certain door and window replacement work on homes. You can verify any contractor at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) or by calling Building Services at 605-367-8672. A company that cannot tell you which license it holds is a reason to pause.
 
 ## Which Repairs Can Wait Until Morning
 

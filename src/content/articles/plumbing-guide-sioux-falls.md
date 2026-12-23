@@ -28,7 +28,7 @@ Three things shape plumbing in a Sioux Falls house. The water is hard, winters c
 
 ## What Makes Sioux Falls Plumbing Different
 
-The water here is hard. According to the City of Sioux Falls 2020 finished water quality report, total hardness runs about 15 grains per gallon for water treated at the City's own plant, and about 10 grains per gallon for Lewis and Clark water. Which source feeds your home, and exactly how hard your water is, can vary by neighborhood and even by street.
+The water here is hard. According to the City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf), total hardness runs about 15 grains per gallon for water treated at the City's own plant, and about 10 grains per gallon for Lewis and Clark water. Which source feeds your home, and exactly how hard your water is, can vary by neighborhood and even by street.
 
 That hardness matters because mineral scale builds up inside pipes, water heaters, and fixtures over time. A water heater that might last 12 years in a soft-water city can underperform faster here if sediment is left unmanaged.
 
@@ -117,7 +117,7 @@ You need a licensed plumber when:
 - The job involves a water heater, gas line, or anything requiring a city permit
 - A frozen or burst pipe is involved
 
-One important note from the City of Sioux Falls: plumbing contractor licenses issued by other states are not accepted within city limits. If a drain company tells you they can handle a pipe repair, ask whether they hold a City of Sioux Falls plumbing contractor license. You can verify any contractor on the City's currently licensed contractors list at siouxfalls.gov/licensed-contractors.
+One important note from the City of Sioux Falls: plumbing contractor licenses issued by other states are not accepted within city limits. If a drain company tells you they can handle a pipe repair, ask whether they hold a City of Sioux Falls plumbing contractor license. You can verify any contractor on the City's currently licensed contractors list at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors).
 
 The guide [Plumber or Drain Cleaner? How to Call the Right One](/guides/plumber-vs-drain-cleaner) lays out every scenario where one is clearly the right choice over the other, and what to ask before you book.
 

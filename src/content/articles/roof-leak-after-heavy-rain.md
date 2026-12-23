@@ -92,7 +92,7 @@ Lifted tabs, cracked shingles, or missing granules concentrated in one area can 
 
 If a roofer you contact is only willing to look at the spot above the stain and quote a patch without checking penetrations and flashing, that is worth noting. A leak that returns twice because the actual source was never found is a pattern Sioux Falls homeowners have described.
 
-Before any work begins, confirm the contractor holds the City of Sioux Falls Residential Roofing and Repair Contractor license, which requires a $20,000 compliance bond and at least $300,000 in general liability insurance, according to the City of Sioux Falls. You can call Building Services licensing at 605-367-8670 to verify.
+Before any work begins, confirm the contractor holds the City of Sioux Falls [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor), which requires a $20,000 compliance bond and at least $300,000 in general liability insurance, according to the City of Sioux Falls. You can call Building Services licensing at 605-367-8670 to verify.
 
 ## Repair, Replace, or Wait?
 

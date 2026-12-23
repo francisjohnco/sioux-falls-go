@@ -84,4 +84,4 @@ This is exactly the situation where getting a second opinion makes sense. The [W
 
 If a technician cannot explain which specific part of the system is causing the cold room fix you need, ask them to walk you through their diagnosis step by step. A good explanation should make sense even if you have never touched a furnace.
 
-For checking contractor credentials, the City of Sioux Falls requires mechanical contractors to be licensed. You can verify a contractor at 605-367-8672 or on the city's Currently Licensed Contractors list, according to the City of Sioux Falls Building Permit FAQs. That 60-second check is worth doing before anyone opens up your ductwork.
+For checking contractor credentials, the City of Sioux Falls requires mechanical contractors to be licensed. You can verify a contractor at 605-367-8672 or on the city's Currently Licensed Contractors list, according to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs). That 60-second check is worth doing before anyone opens up your ductwork.

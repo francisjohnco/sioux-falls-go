@@ -84,7 +84,7 @@ For a practical cleaning schedule based on Sioux Falls seasons, [A Gutter Cleani
 
 According to the City of Sioux Falls (April 2025), gutters and fascia work does not require a permit. That means a guard installation won't trigger an inspection, which puts the responsibility for quality entirely on who you hire.
 
-The City does require that any contractor working on a residential home or townhome within city limits hold a Residential Building Contractor's License. The City does not accept out-of-state licenses. You can verify any contractor's license at siouxfalls.gov/licensed-contractors before anyone gets on your roof.
+The City does require that any contractor working on a residential home or townhome within city limits hold a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential). The City does not accept out-of-state licenses. You can verify any contractor's license at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before anyone gets on your roof.
 
 Warranty questions are worth taking seriously before you buy:
 

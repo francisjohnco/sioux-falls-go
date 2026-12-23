@@ -101,7 +101,7 @@ Before you call a roofer, do a few things from the ground:
 
 Then, when you talk to a roofer, ask for the inspection findings in writing. A contractor who can tell you specifically which sections have problems, and which are still in good shape, is giving you information you can actually use.
 
-Make sure any contractor you hire holds a City of Sioux Falls Residential Roofing and Repair Contractor license. That license requires a $20,000 compliance bond and at least $300,000 in general liability insurance, according to the City of Sioux Falls. You can verify a contractor's license by calling Building Services at 605-367-8670.
+Make sure any contractor you hire holds a City of Sioux Falls [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor). That license requires a $20,000 compliance bond and at least $300,000 in general liability insurance, according to the City of Sioux Falls. You can verify a contractor's license by calling Building Services at 605-367-8670.
 
 For a full checklist of what to ask and what answers should concern you, see [How to Choose a Roofer in Sioux Falls, Questions to Ask](/guides/how-to-choose-a-roofer-sioux-falls).
 

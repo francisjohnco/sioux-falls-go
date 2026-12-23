@@ -78,7 +78,7 @@ What to ask before signing:
 - What is the response time for an emergency call, and is after-hours service included or billed separately?
 - Does the contractor carry commercial liability insurance, and can they provide a certificate?
 
-On licensing: the City of Sioux Falls does license contractors, and since 2024 offers a Residential Roofing and Repair Contractor license for certain smaller residential jobs, according to a February 2024 city announcement. Commercial door work falls under different contractor categories. Ask any company you are considering which city license they hold for commercial work, and verify it at siouxfalls.gov/licensed-contractors or by calling Building Services at 605-367-8672. For more on vetting a door company, [How to Choose a Garage Door Company in Sioux Falls](/guides/choose-garage-door-company-sioux-falls) walks through the right questions.
+On licensing: the City of Sioux Falls does license contractors, and since 2024 offers a [Residential Roofing and Repair Contractor license](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/roof-repair-contractor) for certain smaller residential jobs, according to a February 2024 city announcement. Commercial door work falls under different contractor categories. Ask any company you are considering which city license they hold for commercial work, and verify it at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) or by calling Building Services at 605-367-8672. For more on vetting a door company, [How to Choose a Garage Door Company in Sioux Falls](/guides/choose-garage-door-company-sioux-falls) walks through the right questions.
 
 ## Downtime Planning for Sioux Falls Winters
 

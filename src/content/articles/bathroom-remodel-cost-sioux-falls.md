@@ -65,7 +65,7 @@ A prefabricated surround, the kind that goes up in a single visit, costs less in
 
 Custom tile is a different story. The materials cost more, the labor is more intensive, and the installation takes longer. Setting tile, letting it cure, grouting, and sealing properly takes time that cannot be rushed without risking the waterproofing.
 
-What makes this choice more than just an aesthetic one is what happens behind the walls. Sioux Falls water, according to the City of Sioux Falls 2020 finished water quality report, runs at roughly 15 grains per gallon for city-treated water and about 10 grains per gallon for Lewis and Clark water. That level of hardness affects grout, glass, and fixtures over time, which matters when you are deciding how much maintenance you are willing to do on whatever surface you choose.
+What makes this choice more than just an aesthetic one is what happens behind the walls. Sioux Falls water, according to the City of Sioux Falls [2020 finished water quality report](https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf), runs at roughly 15 grains per gallon for city-treated water and about 10 grains per gallon for Lewis and Clark water. That level of hardness affects grout, glass, and fixtures over time, which matters when you are deciding how much maintenance you are willing to do on whatever surface you choose.
 
 For a full comparison of one-day systems versus custom tile, including waterproofing behind the panels, [Tub to Shower Conversion, One Day Install or Custom Tile?](/guides/tub-to-shower-conversion) covers this in detail.
 

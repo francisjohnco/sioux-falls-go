@@ -95,7 +95,7 @@ Where cabinets fall in the project timeline affects every other trade. Getting t
 A typical sequence looks like this:
 
 1. Demolition of old cabinets and soffits
-2. Rough-in work: any plumbing, electrical, or mechanical changes (these need licensed contractors and separate permits, per the City of Sioux Falls Building Permit FAQs)
+2. Rough-in work: any plumbing, electrical, or mechanical changes (these need licensed contractors and separate permits, per the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs))
 3. Drywall patching and priming
 4. Cabinet installation
 5. Countertop templating (after cabinets are in and level)

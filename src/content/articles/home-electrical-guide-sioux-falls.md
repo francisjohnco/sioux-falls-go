@@ -78,7 +78,7 @@ For many homeowners, the safer math is to hire a licensed electrician and get it
 
 This is where a lot of homeowners get caught off guard.
 
-According to the City of Sioux Falls Building Permit FAQs, a general building permit does not automatically cover electrical work. Electrical, plumbing, and mechanical (heating and air conditioning) work each require their own separate permit, and each must be pulled by a licensed contractor for that trade, or by a homeowner who lives in and personally owns the single-family home and is doing the work personally.
+According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), a general building permit does not automatically cover electrical work. Electrical, plumbing, and mechanical (heating and air conditioning) work each require their own separate permit, and each must be pulled by a licensed contractor for that trade, or by a homeowner who lives in and personally owns the single-family home and is doing the work personally.
 
 That means if you hire a general contractor to finish your basement, they cannot pull the electrical permit unless they are also a licensed electrical contractor.
 

@@ -92,7 +92,7 @@ According to the City of Sioux Falls, gutters and fascia do not require a buildi
 
 ## What to ask when you hire someone to fix it
 
-The City of Sioux Falls requires a Residential Building Contractor's License for all contractors working on residential homes within city limits, and the City does not accept licenses from other states. You can verify any contractor at siouxfalls.gov/licensed-contractors before signing anything.
+The City of Sioux Falls requires a [Residential Building Contractor's License](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/licensing/contractor-licensing/building-contractor-residential) for all contractors working on residential homes within city limits, and the City does not accept licenses from other states. You can verify any contractor at [siouxfalls.gov/licensed-contractors](https://www.siouxfalls.gov/licensed-contractors) before signing anything.
 
 When you call for quotes, ask:
 

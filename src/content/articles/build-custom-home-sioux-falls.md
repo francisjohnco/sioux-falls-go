@@ -62,7 +62,7 @@ The city's building code requires footings at a minimum of 42 inches below grade
 
 ## Getting through permits and inspections without surprises
 
-According to the City of Sioux Falls Building Permit FAQs, Building Services is located on the first floor of City Center at 231 N. Dakota Avenue, and can be reached at 605-367-8670. Building permit fees start at $40 and rise with the construction value on the city's 2026 fee schedule. Electrical, mechanical, and plumbing permits each have their own separate fee schedule, so the total permitting cost for a full custom home involves multiple permits, not just one.
+According to the [City of Sioux Falls Building Permit FAQs](https://www.siouxfalls.gov/business-permits/permits-licenses-inspections/permits/building-permits/building-permit-faqs), Building Services is located on the first floor of City Center at 231 N. Dakota Avenue, and can be reached at 605-367-8670. Building permit fees start at $40 and rise with the construction value on the city's 2026 fee schedule. Electrical, mechanical, and plumbing permits each have their own separate fee schedule, so the total permitting cost for a full custom home involves multiple permits, not just one.
 
 When you apply, you give an approximate cost of the work, and the city may require site plans, foundation plans, and floor plans depending on the scope. Once a permit is issued, work must begin and an inspection must be requested within 180 days. Your builder will typically handle permit applications and inspection scheduling, but you should understand the timeline so you are not caught off guard if something causes a delay.
 
