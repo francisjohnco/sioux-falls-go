@@ -20,9 +20,9 @@ heroImageAlt: "605 Drain Solutions in Sioux Falls"
 heroImageLocked: true
 ---
 
-Most people don't think about their drains until half the house stops draining. That's when you find out how few choices there are. Pay for a service call, or try to fix it yourself with a tool you've never used.
+A clogged drain leaves you two ways out. Pay someone to clear it, or clear it yourself with a machine you may never have used.
 
-605 Drain Solutions gives Sioux Falls homeowners both choices under one roof.
+605 Drain Solutions in Sioux Falls offers both under one roof.
 
 <figure class="spot-owner">
 <img src="/images/businesses/jeff-mootz.jpg" alt="Jeff Mootz, owner of 605 Drain Solutions in Sioux Falls" width="240" height="240" loading="lazy">
