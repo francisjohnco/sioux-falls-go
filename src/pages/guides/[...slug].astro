@@ -7,6 +7,7 @@ import SiteHeader from '../../components/SiteHeader.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 import Icon from '../../components/Icon.astro';
 import { articleHero } from '../../lib/hero';
+import { tradeForCategory } from '../../lib/estimates';
 
 export async function getStaticPaths() {
   const articles = await getLiveArticles();
@@ -20,6 +21,7 @@ const { article } = Astro.props;
 const { Content } = await render(article);
 
 const category = await getEntry(article.data.category);
+const estimateTrade = tradeForCategory(article.data.category.id);
 const hero = articleHero(article);
 const HERO_SIZES = '(max-width: 52rem) 100vw, 52rem';
 
@@ -279,6 +281,13 @@ const schema = [articleSchema, breadcrumbSchema, ...faqSchema];
           ))}
         </div>
       </section>
+      {estimateTrade && (
+        <aside class="estimate-cta">
+          <p class="estimate-cta-title">What will this cost at your house?</p>
+          <p>Answer three quick questions and see a typical price range, then a local pro can confirm it.</p>
+          <a href={`/estimates/${estimateTrade.slug}`}>Get a free {estimateTrade.keyword.replace(' Sioux Falls', '')}</a>
+        </aside>
+      )}
       {(moreInCategory.length > 0 || otherTopicsWithCategory.length > 0) && (
         <nav class="more-guides" aria-label="More guides">
           {moreInCategory.length > 0 && (
@@ -437,4 +446,8 @@ const schema = [articleSchema, breadcrumbSchema, ...faqSchema];
   .prose :global(.who-for li:last-child) { border-bottom: 0; }
   .prose :global(.who-for li::before) { content: "\2713"; position: absolute; left: 0; top: 0.5rem; width: 1.35rem; height: 1.35rem; border-radius: 50%; background: var(--color-orange); color: #fff; font-weight: 800; font-size: 0.8rem; line-height: 1.35rem; text-align: center; }
   .prose :global(.who-for strong) { color: var(--color-navy); }
+.estimate-cta { margin: 2rem 0; padding: 1.5rem; border-radius: 18px; color: #fff; background: radial-gradient(120% 120% at 0% 0%, #1f5f93, #12325a); }
+  .estimate-cta-title { font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; margin: 0 0 .4rem; color: #fff; }
+  .estimate-cta p { color: #d7e6f3; }
+  .estimate-cta a { display: inline-block; margin-top: .5rem; padding: .8rem 1.2rem; border-radius: 12px; background: var(--color-orange); color: #fff; font-weight: 600; text-decoration: none; }
 </style>
