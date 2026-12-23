@@ -49,7 +49,7 @@ export const TRADES: Trade[] = [
         { id: 'slow', label: 'Draining slowly' },
         { id: 'clogged', label: 'Not draining at all' },
         { id: 'many', label: 'Backing up in more than one drain', forces: 'main', hint: 'This usually points to the main line' },
-        { id: 'again', label: 'Keeps coming back', camera: true, hint: 'A camera look is often worth it' },
+        { id: 'again', label: 'Keeps coming back', hint: 'Mention this when they call' },
       ],
     },
     when: {
@@ -60,9 +60,8 @@ export const TRADES: Trade[] = [
         { id: 'after', label: 'After hours or the weekend', hint: 'Usually costs more, ask before they come' },
       ],
     },
-    extra: { id: 'camera', label: 'Add a camera inspection', low: 290, high: 640, source: 'thumbtack' },
     sources: {
-      thumbtack: { name: 'Thumbtack, drain cleaning cost', url: 'https://www.thumbtack.com/p/drain-cleaning-cost', note: 'National average ranges by drain, and camera inspection cost' },
+      thumbtack: { name: 'Thumbtack, drain cleaning cost', url: 'https://www.thumbtack.com/p/drain-cleaning-cost', note: 'National average ranges by drain' },
       homeadvisor: { name: 'HomeAdvisor, cost to snake a drain', url: 'https://homeadvisor.com/cost/plumbing/repair-a-clogged-drain', note: 'Typical national range from reported project costs' },
       homeguide: { name: 'HomeGuide, cost to unclog or snake a drain', url: 'https://www.homeguide.com/costs/cost-to-unclog-snake-a-drain', note: 'Main line snaking and service call charges' },
       angi: { name: 'Angi, drain cleaning cost', url: 'https://match.angi.com/cost/plumbing/repair-a-clogged-drain', note: 'Snaking compared with hydro jetting' },
@@ -85,18 +84,11 @@ export const TRADES: Trade[] = [
         ],
       },
       {
-        heading: 'When a camera inspection pays for itself',
-        body: [
-          'If the same drain clogs again within months, or several drains back up at once, a camera inspection shows what is going on instead of guessing. Thumbtack puts the national cost at about $290 to $640.',
-          'It is worth it when it decides something big, like whether a main line needs cleaning or repair. Ask to watch the footage or get a copy. If someone recommends digging up or replacing pipe, the footage is how you check that the problem is real.',
-        ],
-      },
-      {
         heading: 'Red flags in a drain quote',
         body: [
           'No price until the work is done. You should hear a price, or a clear range, before work starts.',
-          'A jump straight to pipe replacement without showing you camera footage.',
-          'A low phone price that grows once the truck is in your driveway. Ask what is included: the trip charge, the method, and whether a camera look costs extra.',
+          'A jump straight to pipe replacement before anyone explains what they found and why.',
+          'A low phone price that grows once the truck is in your driveway. Ask what is included: the trip charge, the method, and anything that would cost extra.',
         ],
       },
     ],
