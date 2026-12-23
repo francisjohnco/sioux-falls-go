@@ -67,28 +67,29 @@ export const TRADES: Trade[] = [
       thumbtack: { name: 'Thumbtack, drain cleaning cost', url: 'https://www.thumbtack.com/p/drain-cleaning-cost', note: 'National average ranges by drain' },
       homeadvisor: { name: 'HomeAdvisor, cost to snake a drain', url: 'https://homeadvisor.com/cost/plumbing/repair-a-clogged-drain', note: 'Typical national range from reported project costs' },
       homeguide: { name: 'HomeGuide, cost to unclog or snake a drain', url: 'https://www.homeguide.com/costs/cost-to-unclog-snake-a-drain', note: 'Main line snaking and service call charges' },
-      angi: { name: 'Angi, drain cleaning cost', url: 'https://match.angi.com/cost/plumbing/repair-a-clogged-drain', note: 'Snaking compared with hydro jetting' },
+      angi: { name: 'Angi, drain cleaning cost', url: 'https://match.angi.com/cost/plumbing/repair-a-clogged-drain', note: 'National range for snaking a drain' },
     },
     sections: [
       {
         heading: 'What actually sets the price',
         body: [
           'The drain itself matters less than how hard it is to reach the clog. A kitchen sink with a clog a few feet down is a short visit. A main line that has to be reached through a cleanout in a finished basement takes longer and needs bigger equipment.',
-          'The method is the next big piece. Angi puts snaking a drain at about $150 to $350 nationally and hydro jetting at about $350 to $600. HomeGuide lists a separate service call or trip charge of $70 to $200 at some companies, so ask whether that is included in the price you are quoted.',
+          'Angi puts snaking a drain at about $150 to $350 nationally. HomeGuide lists a separate service call or trip charge of $70 to $200 at some companies, so ask whether that is included in the price you are quoted.',
           'Timing is the last piece. Nights, weekends and holidays usually cost more. A good company will tell you the after-hours price on the phone before anyone drives over.',
         ],
       },
       {
-        heading: 'Snake or hydro jet, which one you need',
+        heading: 'One sink or the main line, which one you have',
         body: [
-          'A snake, also called an auger, breaks through a clog so water can move again. It is the right first step for most sink, tub and toilet clogs.',
-          'Hydro jetting scours the inside of the pipe with high-pressure water. It is used for grease, heavy buildup and roots in a main line, and when a drain keeps clogging after being snaked. It costs more, so it should come with a reason, ideally something the pro can show you.',
+          'A clog in one sink, tub or toilet usually sits close to that fixture. A drain snake, also called an auger, breaks through it so water can move again.',
+          'When more than one drain backs up at once, or water comes up in a basement floor drain when you flush or run the washer, the clog is usually in the main line that carries everything out of the house. That job takes longer and bigger equipment, so it costs more.',
+          'Say which one you are seeing when you call. It helps them bring the right equipment the first time.',
         ],
       },
     ],
     bars: [
       { label: 'Snaking a drain', low: 150, high: 350, source: 'angi' },
-      { label: 'Hydro jetting', low: 350, high: 600, source: 'angi' },
+      { label: 'Snaking a main line', low: 150, high: 500, source: 'homeguide' },
       { label: 'Trip charge some companies add', low: 70, high: 200, source: 'homeguide' },
     ],
     fact: {
@@ -105,7 +106,7 @@ export const TRADES: Trade[] = [
     faqs: [
       { q: 'How much does drain cleaning cost in Sioux Falls?', a: 'We have not surveyed Sioux Falls prices, so the ranges on this page are national figures from HomeAdvisor, Thumbtack, HomeGuide and Angi. HomeAdvisor puts the typical national range at about $147 to $344. Send your details above and a high-rated local pro will confirm the price for your drain.' },
       { q: 'Is a main sewer line clog more expensive than a sink clog?', a: 'Usually, yes. HomeGuide lists snaking a main line at about $150 to $500 nationally, compared with about $100 to $275 for a single sink, tub or toilet. If more than one drain is backing up, the clog is likely in the main line.' },
-      { q: 'Do I need hydro jetting or will a snake work?', a: 'Most single-fixture clogs clear with a snake. Hydro jetting is for grease, heavy buildup or roots, often in a main line, and for drains that keep clogging. Ask the pro why they recommend jetting and what they saw.' },
+      { q: 'How can I tell if the clog is in the main line?', a: 'When more than one drain backs up at once, or water comes up in a basement floor drain or tub when you flush or run the washer, the clog is usually in the main line instead of one fixture. Mention that when you call so they bring the right equipment.' },
       { q: 'What happens after I send my details?', a: 'A high-rated local drain professional listed on Sioux Falls Go gets your request and follows up by phone to confirm the estimate or give you a more accurate one. Nothing is booked until you agree to it.' },
       { q: 'Will an after-hours call cost more?', a: 'Usually. Nights, weekends and holidays often carry a higher rate. Ask for the after-hours price on the phone before anyone comes out, and get it in writing if you can.' },
     ],
