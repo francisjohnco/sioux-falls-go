@@ -20,6 +20,9 @@ export interface Trade {
   extra?: { id: string; label: string; low: number; high: number; source: string };
   sources: Record<string, Source>;
   sections: Section[];
+  bars: { label: string; low: number; high: number; source: string }[];
+  fact?: { big: string; small: string; body: string; source: { name: string; url: string } };
+  flags: { title: string; body: string }[];
   faqs: Faq[];
 }
 
@@ -80,17 +83,24 @@ export const TRADES: Trade[] = [
         body: [
           'A snake, also called an auger, breaks through a clog so water can move again. It is the right first step for most sink, tub and toilet clogs.',
           'Hydro jetting scours the inside of the pipe with high-pressure water. It is used for grease, heavy buildup and roots in a main line, and when a drain keeps clogging after being snaked. It costs more, so it should come with a reason, ideally something the pro can show you.',
-          'Hard water is part of the story here. City of Sioux Falls water reports put it at about 10 to 15 grains per gallon, and that mineral content leaves scale inside pipes and fixtures over the years.',
         ],
       },
-      {
-        heading: 'Red flags in a drain quote',
-        body: [
-          'No price until the work is done. You should hear a price, or a clear range, before work starts.',
-          'A jump straight to pipe replacement before anyone explains what they found and why.',
-          'A low phone price that grows once the truck is in your driveway. Ask what is included: the trip charge, the method, and anything that would cost extra.',
-        ],
-      },
+    ],
+    bars: [
+      { label: 'Snaking a drain', low: 150, high: 350, source: 'angi' },
+      { label: 'Hydro jetting', low: 350, high: 600, source: 'angi' },
+      { label: 'Trip charge some companies add', low: 70, high: 200, source: 'homeguide' },
+    ],
+    fact: {
+      big: '10 to 15',
+      small: 'grains per gallon',
+      body: 'That is how hard Sioux Falls water runs, going by City water reports. Those minerals leave scale inside pipes and fixtures over the years, and scale gives soap, grease and hair something to grab onto.',
+      source: { name: 'City of Sioux Falls water quality report', url: 'https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf' },
+    },
+    flags: [
+      { title: 'No price until the work is done', body: 'You should hear a price, or a clear range, before anyone starts.' },
+      { title: 'A jump straight to new pipe', body: 'Replacement should come with an explanation of what they found and why a cleaning will not fix it.' },
+      { title: 'A phone price that grows in your driveway', body: 'Ask what is included: the trip charge, the method, and anything that would cost extra.' },
     ],
     faqs: [
       { q: 'How much does drain cleaning cost in Sioux Falls?', a: 'We have not surveyed Sioux Falls prices, so the ranges on this page are national figures from HomeAdvisor, Thumbtack, HomeGuide and Angi. HomeAdvisor puts the typical national range at about $147 to $344. Send your details above and a high-rated local pro will confirm the price for your drain.' },

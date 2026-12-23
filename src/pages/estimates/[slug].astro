@@ -13,16 +13,33 @@ export async function getStaticPaths() {
 const { trade } = Astro.props as { trade: Trade };
 const categories = await getCollection('categories');
 const category = categories.find((c) => c.id === trade.category);
+const businesses = await getCollection('businesses');
+const champion = businesses.find((b) => b.data.category.id === trade.category && b.data.partnershipTier === 'community-champion');
 const guides = (await getLiveArticles()).filter((a) => a.data.category.id === trade.category).slice(0, 6);
-const usedSources = Object.entries(trade.sources);
 const canonicalPath = `/estimates/${trade.slug}`;
+const barMax = Math.max(...trade.bars.map((b) => b.high)) * 1.15;
+
+// Small line icons for each choice, drawn for this page.
+const ICONS: Record<string, string> = {
+  kitchen: '<path d="M4 13h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M12 13V6a2 2 0 0 1 4 0"/><path d="M9 9h2"/>',
+  bath: '<path d="M7 4h4v3"/><path d="M5 11h14"/><path d="M7 14v1M10 14v2M13 14v1M16 14v2"/><path d="M11 7a3 3 0 0 1 3 3v1"/>',
+  toilet: '<path d="M7 3h7v7H7z"/><path d="M5 10h13a1 1 0 0 1 0 2 6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6 1 1 0 0 1 0-2z"/><path d="M9 18l-1 3h7l-1-3"/>',
+  laundry: '<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6h2"/>',
+  floor: '<circle cx="12" cy="12" r="8"/><path d="M8 9h8M7.5 12h9M8 15h8"/>',
+  main: '<path d="M3 11l9-7 9 7"/><path d="M6 10v9h12v-9"/><path d="M12 19v2h8"/>',
+  slow: '<path d="M12 4c3 4 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10z"/>',
+  clogged: '<circle cx="12" cy="12" r="8"/><path d="M7 7l10 10"/>',
+  many: '<path d="M5 7h6M5 12h10M5 17h14"/><path d="M17 5l2 2-2 2"/>',
+  again: '<path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/>',
+  week: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',
+  today: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
+  after: '<path d="M19 14.5A8 8 0 0 1 9.5 5 7 7 0 1 0 19 14.5z"/>',
+};
+const icon = (id: string) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[id] || ''}</svg>`;
 
 const schema = [
   { '@context': 'https://schema.org', '@type': 'WebPage', name: trade.h1, description: trade.description, url: `https://siouxfallsgo.com${canonicalPath}` },
-  {
-    '@context': 'https://schema.org', '@type': 'FAQPage',
-    mainEntity: trade.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-  },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: trade.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
@@ -32,66 +49,73 @@ const schema = [
     ],
   },
 ];
-const data = JSON.stringify({ slug: trade.slug, where: trade.where.choices, symptom: trade.symptom.choices, extra: trade.extra });
+const data = JSON.stringify({ slug: trade.slug, where: trade.where.choices, symptom: trade.symptom.choices });
 ---
 <BaseLayout title={trade.title} description={trade.description} canonicalPath={canonicalPath} schema={schema}>
   <SiteHeader />
   <main class="est">
-    <section class="est-hero">
-      <div class="est-water" aria-hidden="true">
-        <svg viewBox="0 0 1440 220" preserveAspectRatio="none"><path class="w1" d="M0 120 C 240 60 480 180 720 120 S 1200 60 1440 120 V220 H0Z"/><path class="w2" d="M0 150 C 260 100 520 200 780 150 S 1240 100 1440 150 V220 H0Z"/></svg>
-      </div>
-      <div class="est-wrap est-grid">
-        <div class="est-intro">
-          <nav class="est-crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{category && <> <span aria-hidden="true">/</span> <a href={`/${category.data.slug}`}>{category.data.name}</a></>}</nav>
+    <section class="hero" id="hero">
+      <svg class="pipes" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="pipeG" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3b7fb8"/><stop offset="1" stop-color="#1b4a78"/></linearGradient>
+        </defs>
+        <path class="pipe" d="M-40 520 H420 Q500 520 500 440 V300 Q500 220 580 220 H1500"/>
+        <path class="flow" d="M-40 520 H420 Q500 520 500 440 V300 Q500 220 580 220 H1500"/>
+        <g class="clog"><circle cx="500" cy="370" r="22"/><circle cx="486" cy="352" r="12"/><circle cx="516" cy="390" r="10"/></g>
+        <path class="pipe thin" d="M1500 420 H1040 Q980 420 980 480 V700"/>
+        <path class="flow thin" d="M1500 420 H1040 Q980 420 980 480 V700"/>
+      </svg>
+      <div class="wrap grid">
+        <div class="intro">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{category && <><span aria-hidden="true"> / </span><a href={`/${category.data.slug}`}>{category.data.name}</a></>}</nav>
           <h1>{trade.h1}</h1>
-          <p class="est-lede">{trade.lede}</p>
-          <ul class="est-promises">
-            <li>Free, takes about a minute</li>
-            <li>A local pro calls you, not a call center</li>
-            <li>Nothing is booked until you say yes</li>
+          <p class="lede">{trade.lede}</p>
+          <ul class="promises">
+            <li><span class="dot d1" aria-hidden="true"></span>Free, takes about a minute</li>
+            <li><span class="dot d2" aria-hidden="true"></span>A local pro calls you, not a call center</li>
+            <li><span class="dot d3" aria-hidden="true"></span>Nothing is booked until you say yes</li>
           </ul>
         </div>
 
-        <form class="est-card" id="est" novalidate data-trade={data}>
-          <fieldset data-step="where">
+        <form class="card" id="est" novalidate data-trade={data}>
+          <ol class="steps" aria-hidden="true"><li class="on">Drain</li><li>Problem</li><li>Timing</li></ol>
+          <fieldset>
             <legend>{trade.where.question}</legend>
-            <div class="chips">
+            <div class="tiles">
               {trade.where.choices.map((c) => (
-                <label class="chip"><input type="radio" name="where" value={c.id} /><span>{c.label}{c.hint && <small>{c.hint}</small>}</span></label>
+                <label class="tile"><input type="radio" name="where" value={c.id} /><span><i set:html={icon(c.id)} /><b>{c.label}</b>{c.hint && <small>{c.hint}</small>}</span></label>
               ))}
             </div>
           </fieldset>
-          <fieldset data-step="symptom">
+          <fieldset>
             <legend>{trade.symptom.question}</legend>
-            <div class="chips">
+            <div class="tiles two">
               {trade.symptom.choices.map((c) => (
-                <label class="chip"><input type="radio" name="symptom" value={c.id} /><span>{c.label}{c.hint && <small>{c.hint}</small>}</span></label>
+                <label class="tile"><input type="radio" name="symptom" value={c.id} /><span><i set:html={icon(c.id)} /><b>{c.label}</b>{c.hint && <small>{c.hint}</small>}</span></label>
               ))}
             </div>
           </fieldset>
-          <fieldset data-step="when">
+          <fieldset>
             <legend>{trade.when.question}</legend>
-            <div class="chips chips-row">
+            <div class="tiles three">
               {trade.when.choices.map((c) => (
-                <label class="chip"><input type="radio" name="when" value={c.id} /><span>{c.label}</span></label>
+                <label class="tile"><input type="radio" name="when" value={c.id} /><span><i set:html={icon(c.id)} /><b>{c.label}</b></span></label>
               ))}
             </div>
-            {trade.extra && (
-              <label class="toggle"><input type="checkbox" name="extra" /><span class="knob" aria-hidden="true"></span>{trade.extra.label}</label>
-            )}
           </fieldset>
 
-          <div class="est-result" aria-live="polite">
-            <p class="est-result-label">Typical price range</p>
-            <p class="est-range"><span id="lo">$0</span><span class="to">to</span><span id="hi">$0</span></p>
-            <div class="est-bar" aria-hidden="true"><span id="bar"></span></div>
-            <p class="est-note" id="note">Pick the drain to see a range.</p>
-            <p class="est-fine">National ranges from the sources listed below, not a Sioux Falls survey. Your pro confirms the real price.</p>
+          <div class="result" aria-live="polite">
+            <div class="result-top">
+              <p class="result-k">Typical price range</p>
+              <p class="range"><span id="lo">$0</span><em>to</em><span id="hi">$0</span></p>
+            </div>
+            <div class="meter" aria-hidden="true"><span id="bar"></span></div>
+            <p class="note" id="note">Pick the drain to see your range.</p>
+            <p class="fine">National ranges from the sources at the bottom of this page, not a Sioux Falls survey. Your pro confirms the real price.</p>
           </div>
 
-          <div class="est-contact" id="contact" hidden>
-            <p class="est-contact-title">Get this estimate confirmed by a local pro</p>
+          <div class="contact" id="contact" hidden>
+            <p class="c-title">Get this price confirmed{champion ? ` by ${champion.data.name}` : ' by a local pro'}</p>
             <div class="row">
               <label>Your name<input name="name" autocomplete="name" required /></label>
               <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required /></label>
@@ -102,151 +126,293 @@ const data = JSON.stringify({ slug: trade.slug, where: trade.where.choices, symp
             </div>
             <label>Anything else they should know (optional)<textarea name="notes" rows="2"></textarea></label>
             <input class="hp" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true" />
-            <button type="submit" class="est-btn">Send my estimate request</button>
-            <p class="est-err" id="err" role="alert"></p>
+            <button type="submit" class="btn">Send my estimate request</button>
+            <p class="err" id="err" role="alert"></p>
           </div>
 
-          <div class="est-done" id="done" hidden>
+          <div class="done" id="done" hidden>
             <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27 l7 7 l15 -16"/></svg>
-            <p class="est-contact-title">Request sent</p>
-            <p>A high-rated local pro will call you to confirm the estimate or give you a more accurate number. Nothing is booked until you agree to it.</p>
+            <p class="c-title">Request sent</p>
+            <p>{champion ? champion.data.name : 'A high-rated local pro'} will call you to confirm the estimate or give you a more accurate number. Nothing is booked until you agree to it.</p>
           </div>
         </form>
+          {champion && (
+            <a class="pro" href={`/businesses/${champion.id}`}>
+              {champion.data.ownerPhoto && <img src={champion.data.ownerPhoto} alt="" width="56" height="56" loading="lazy" />}
+              <span class="pro-txt">
+                <span class="pro-k">The pro who follows up</span>
+                <span class="pro-n">{champion.data.name}</span>
+                {champion.data.googleRating && (
+                  <span class="pro-r"><span class="stars" style={`--r:${champion.data.googleRating}`} aria-hidden="true">★★★★★</span>{champion.data.googleRating.toFixed(1)} on Google{champion.data.googleReviewCount && `, ${champion.data.googleReviewCount} reviews`}</span>
+                )}
+              </span>
+              <span class="champ">Community Champion</span>
+            </a>
+          )}
       </div>
+      <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C 300 0 520 90 780 46 S 1200 10 1440 40 V90 H0Z"/></svg>
     </section>
 
-    <div class="est-wrap est-body">
+    <section class="money wrap">
+      <div class="money-head">
+        <h2>Where a drain bill actually goes</h2>
+        <p>National ranges for the two ways pros clear a drain, plus the charge some companies add just for showing up.</p>
+      </div>
+      <div class="bars" id="bars">
+        {trade.bars.map((b, i) => (
+          <div class="bar-row" style={`--i:${i}`}>
+            <p class="bar-l">{b.label}<a href={trade.sources[b.source]?.url} rel="nofollow noopener" target="_blank">{trade.sources[b.source]?.name.split(',')[0]}</a></p>
+            <div class="track"><span class="fill" style={`--from:${(b.low / barMax) * 100}%;--to:${(b.high / barMax) * 100}%`}></span></div>
+            <p class="bar-v"><span data-count={b.low}>$0</span> to <span data-count={b.high}>$0</span></p>
+          </div>
+        ))}
+      </div>
+      {trade.fact && (
+        <div class="fact">
+          <div class="drops" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="fact-big">{trade.fact.big}<span>{trade.fact.small}</span></p>
+          <div>
+            <p>{trade.fact.body}</p>
+            <a href={trade.fact.source.url} rel="noopener" target="_blank">{trade.fact.source.name}</a>
+          </div>
+        </div>
+      )}
+    </section>
+
+    <div class="wrap read">
       {trade.sections.map((s, i) => (
-        <section class={`est-sec ${i === trade.sections.length - 1 ? 'est-flags' : ''}`}>
+        <section class={`sec s${i}`}>
           <h2>{s.heading}</h2>
           {s.body.map((p) => <p>{p}</p>)}
         </section>
       ))}
+    </div>
 
-      <section class="est-faq">
+    <section class="flags">
+      <div class="wrap">
+        <h2>Three red flags in a drain quote</h2>
+        <div class="flag-grid">
+          {trade.flags.map((f) => (
+            <div class="flag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>
+              <h3>{f.title}</h3>
+              <p>{f.body}</p>
+            </div>
+          ))}
+        </div>
+        <a class="back" href="#est">See your price range</a>
+      </div>
+    </section>
+
+    <div class="wrap lower">
+      <section class="faq">
         <h2>Questions people ask before calling</h2>
-        {trade.faqs.map((f) => (
-          <details><summary>{f.q}</summary><p>{f.a}</p></details>
-        ))}
+        {trade.faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
       </section>
 
       {guides.length > 0 && category && (
-        <section class="est-guides">
+        <section class="guides">
           <h2>Read more before you call</h2>
-          <ul>{guides.map((g) => <li><a href={`/guides/${g.id}`}>{g.data.title}</a></li>)}</ul>
-          <p><a href={`/${category.data.slug}`}>See {category.data.name.toLowerCase()} businesses in Sioux Falls</a></p>
+          <ul>{guides.map((g, i) => <li style={`--h:${[195, 28, 205, 40, 185, 15][i % 6]}`}><a href={`/guides/${g.id}`}><span>{g.data.title}</span></a></li>)}</ul>
+          <p><a class="cat" href={`/${category.data.slug}`}>See {category.data.name.toLowerCase()} businesses in Sioux Falls</a></p>
         </section>
       )}
 
-      <section class="est-sources">
+      <section class="sources">
         <h2>Where these numbers come from</h2>
         <ul>
-          {usedSources.map(([, s]) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.name}</a>. {s.note}.</li>)}
-          <li><a href="https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/utility/water/finished_water_quality_2020.pdf" rel="noopener" target="_blank">City of Sioux Falls, finished water quality report</a>. Water hardness.</li>
+          {Object.values(trade.sources).map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.name}</a>. {s.note}.</li>)}
+          {trade.fact && <li><a href={trade.fact.source.url} rel="noopener" target="_blank">{trade.fact.source.name}</a>. Water hardness.</li>}
         </ul>
         <p>Checked December 2026. Prices change, so treat every range as a starting point for the conversation with your pro.</p>
       </section>
     </div>
+
+    <a class="sticky" id="sticky" href="#est">See my price range</a>
   </main>
   <SiteFooter />
 </BaseLayout>
 
 <style>
-  .est { --deep: #12325a; --aqua: #3fb6c9; --foam: #e8f6f8; background: #fff; }
-  .est-wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.25rem; }
-  .est-hero { position: relative; overflow: hidden; color: #fff; padding: 3rem 0 7rem;
-    background: radial-gradient(120% 90% at 10% 0%, #1f5f93 0%, var(--deep) 55%, #0c2340 100%); }
-  .est-water { position: absolute; inset: auto 0 0 0; height: 160px; }
-  .est-water svg { width: 200%; height: 100%; }
-  .est-water .w1 { fill: rgba(63,182,201,.25); animation: drift 14s linear infinite; }
-  .est-water .w2 { fill: #fff; animation: drift 22s linear infinite reverse; }
-  @keyframes drift { to { transform: translateX(-50%); } }
-  .est-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 3rem; align-items: start; }
-  .est-crumbs { font-size: .85rem; opacity: .8; margin-bottom: 1rem; }
-  .est-crumbs a { color: #fff; }
-  .est-intro h1 { font-family: var(--font-display); font-size: clamp(2rem, 4.4vw, 3.3rem); line-height: 1.08; margin: 0 0 1rem; color: #fff; letter-spacing: -.02em; }
-  .est-lede { font-size: 1.1rem; line-height: 1.6; color: #d7e6f3; max-width: 34rem; }
-  .est-promises { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .6rem; }
-  .est-promises li { padding-left: 1.9rem; position: relative; color: #eef5fb; }
-  .est-promises li::before { content: ''; position: absolute; left: 0; top: .2rem; width: 1.15rem; height: 1.15rem; border-radius: 50%; background: var(--color-orange); box-shadow: 0 0 0 4px rgba(240,126,35,.25); }
+  .est { --deep: #10304f; --aqua: #33b9cc; --mint: #5fd3a5; --foam: #e9f7f9; --sun: #f5b429; background: #fff; overflow-x: clip; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.25rem; }
 
-  .est-card { background: #fff; color: var(--color-ink); border-radius: 22px; padding: 1.5rem; box-shadow: 0 30px 60px -20px rgba(5,20,40,.55), 0 0 0 1px rgba(255,255,255,.08); animation: rise .7s cubic-bezier(.2,.8,.2,1) both; }
-  @keyframes rise { from { opacity: 0; transform: translateY(24px) scale(.98); } }
-  .est-card fieldset { border: 0; padding: 0; margin: 0 0 1.25rem; }
-  .est-card legend { font-family: var(--font-display); font-weight: 600; color: var(--color-navy); font-size: 1.05rem; margin-bottom: .6rem; }
-  .chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
-  .chips-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .chip { position: relative; cursor: pointer; }
-  .chip input { position: absolute; opacity: 0; }
-  .chip span { display: block; height: 100%; padding: .7rem .8rem; border-radius: 12px; border: 2px solid var(--color-line); background: var(--color-surface); font-weight: 500; font-size: .93rem; transition: border-color .2s, background .2s, transform .15s; }
-  .chip small { display: block; font-weight: 400; font-size: .78rem; color: #66707f; margin-top: .15rem; }
-  .chip:hover span { border-color: var(--aqua); }
-  .chip input:checked + span { border-color: var(--color-orange); background: #fff4ea; transform: translateY(-1px); }
-  .chip input:focus-visible + span { outline: 3px solid var(--aqua); outline-offset: 2px; }
-  .toggle { display: flex; align-items: center; gap: .7rem; margin-top: .9rem; cursor: pointer; font-weight: 500; }
-  .toggle input { position: absolute; opacity: 0; }
-  .knob { width: 44px; height: 26px; border-radius: 99px; background: var(--color-line); position: relative; transition: background .2s; flex: none; }
-  .knob::after { content: ''; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .25s cubic-bezier(.2,.8,.2,1); }
-  .toggle input:checked + .knob { background: var(--aqua); }
-  .toggle input:checked + .knob::after { transform: translateX(18px); }
-  .toggle input:focus-visible + .knob { outline: 3px solid var(--aqua); outline-offset: 2px; }
+  /* Hero with a pipe that clears when you answer */
+  .hero { position: relative; color: #fff; padding: 2.75rem 0 6.5rem; background: linear-gradient(160deg, #1c5a8c 0%, var(--deep) 48%, #0b2440 100%); isolation: isolate; }
+  .pipes { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; opacity: .55; }
+  .pipe { fill: none; stroke: url(#pipeG); stroke-width: 46; stroke-linecap: round; }
+  .flow { fill: none; stroke: var(--aqua); stroke-width: 10; stroke-linecap: round; stroke-dasharray: 18 26; opacity: .25; animation: flow 6s linear infinite; }
+  .pipe.thin { stroke-width: 26; } .flow.thin { stroke-width: 6; animation-duration: 4s; }
+  .clog circle { fill: #8a6a45; transition: transform .9s cubic-bezier(.5,0,.2,1), opacity .9s; transform-origin: 500px 370px; }
+  .hero.clear .clog circle { transform: scale(0) translateX(140px); opacity: 0; }
+  .hero.clear .flow { opacity: .9; animation-duration: 1.6s; }
+  @keyframes flow { to { stroke-dashoffset: -440; } }
+  .wave { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 70px; fill: #fff; }
 
-  .est-result { margin: .5rem -1.5rem 0; padding: 1.25rem 1.5rem; background: linear-gradient(135deg, var(--foam), #fff6ec); border-top: 1px solid var(--color-line); }
-  .est-result-label { margin: 0; font-size: .85rem; color: #516072; }
-  .est-range { margin: .15rem 0 .6rem; font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 5vw, 2.7rem); color: var(--color-navy); display: flex; align-items: baseline; gap: .6rem; font-variant-numeric: tabular-nums; }
-  .est-range .to { font-size: 1rem; font-weight: 500; color: #66707f; }
-  .est-bar { height: 10px; border-radius: 99px; background: rgba(18,50,90,.1); overflow: hidden; }
-  .est-bar span { display: block; height: 100%; width: 0; margin-left: 0; border-radius: 99px; background: linear-gradient(90deg, var(--aqua), var(--color-orange)); transition: width .7s cubic-bezier(.2,.8,.2,1), margin-left .7s cubic-bezier(.2,.8,.2,1); }
-  .est-note { margin: .7rem 0 0; font-weight: 500; color: var(--deep); min-height: 1.4em; }
-  .est-fine { margin: .35rem 0 0; font-size: .8rem; color: #66707f; }
+  .grid { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); grid-template-rows: auto 1fr; gap: 0 3rem; align-items: start; }
+  .intro { grid-column: 1; grid-row: 1; } .card { grid-column: 2; grid-row: 1 / span 2; } .pro { grid-column: 1; grid-row: 2; }
+  .crumbs { font-size: .85rem; margin-bottom: 1rem; color: #b9d3ea; } .crumbs a { color: #fff; }
+  .intro h1 { font-family: var(--font-display); font-size: clamp(2.1rem, 4.6vw, 3.5rem); line-height: 1.04; letter-spacing: -.025em; margin: 0 0 1rem; color: #fff; }
+  .lede { font-size: 1.1rem; line-height: 1.6; color: #d4e5f3; max-width: 33rem; margin: 0; }
+  .promises { list-style: none; padding: 0; margin: 1.6rem 0 0; display: grid; gap: .7rem; }
+  .promises li { display: flex; align-items: center; gap: .75rem; color: #f0f6fb; font-weight: 500; }
+  .dot { width: 14px; height: 14px; border-radius: 50%; flex: none; }
+  .d1 { background: var(--color-orange); box-shadow: 0 0 0 5px rgba(240,126,35,.22); }
+  .d2 { background: var(--aqua); box-shadow: 0 0 0 5px rgba(51,185,204,.22); }
+  .d3 { background: var(--mint); box-shadow: 0 0 0 5px rgba(95,211,165,.22); }
 
-  .est-contact, .est-done { margin-top: 1.25rem; animation: rise .5s cubic-bezier(.2,.8,.2,1) both; }
-  .est-contact-title { font-family: var(--font-display); font-weight: 600; font-size: 1.1rem; color: var(--color-navy); margin: 0 0 .75rem; }
-  .est-contact label { display: block; font-size: .85rem; font-weight: 500; color: #3a4452; margin-bottom: .7rem; }
-  .est-contact .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
-  .est-contact input, .est-contact textarea { display: block; width: 100%; margin-top: .3rem; padding: .7rem .8rem; border: 2px solid var(--color-line); border-radius: 10px; font: inherit; }
-  .est-contact input:focus, .est-contact textarea:focus { outline: none; border-color: var(--aqua); }
+  .pro { margin-top: 2rem; display: flex; align-items: center; gap: .9rem; padding: .9rem 1rem; border-radius: 18px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); color: #fff; text-decoration: none; backdrop-filter: blur(6px); max-width: 30rem; flex-wrap: wrap; transition: background .2s; }
+  .pro:hover { background: rgba(255,255,255,.14); }
+  .pro img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 2px solid var(--sun); }
+  .pro-txt { display: grid; gap: .1rem; flex: 1; min-width: 10rem; }
+  .pro-k { font-size: .78rem; color: #b9d3ea; } .pro-n { font-weight: 700; font-size: 1.05rem; }
+  .pro-r { font-size: .85rem; color: #d4e5f3; display: flex; align-items: center; gap: .4rem; }
+  .stars { letter-spacing: 1px; background: linear-gradient(90deg, var(--sun) calc(var(--r) / 5 * 100%), rgba(255,255,255,.3) 0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .champ { font-size: .75rem; font-weight: 700; color: #3b2a00; background: var(--sun); padding: .3rem .6rem; border-radius: 99px; }
+
+  /* The estimator */
+  .card { background: #fff; color: var(--color-ink); border-radius: 26px; padding: 1.4rem 1.4rem 0; box-shadow: 0 40px 70px -30px rgba(3,16,32,.7), 0 0 0 6px rgba(255,255,255,.06); animation: rise .8s cubic-bezier(.2,.8,.2,1) both; overflow: hidden; scroll-margin-top: 90px; }
+  @keyframes rise { from { opacity: 0; transform: translateY(28px) rotate(-.6deg); } }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; list-style: none; padding: 0; margin: 0 0 1.1rem; counter-reset: s; }
+  .steps li { font-size: .78rem; font-weight: 600; color: #8a94a3; padding-top: .55rem; position: relative; }
+  .steps li::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px; border-radius: 99px; background: var(--color-line); }
+  .steps li::after { content: ''; position: absolute; top: 0; left: 0; height: 5px; width: 0; border-radius: 99px; transition: width .5s cubic-bezier(.2,.8,.2,1); }
+  .steps li:nth-child(1)::after { background: var(--color-orange); } .steps li:nth-child(2)::after { background: var(--aqua); } .steps li:nth-child(3)::after { background: var(--mint); }
+  .steps li.on { color: var(--color-navy); } .steps li.on::after { width: 100%; }
+  fieldset { border: 0; padding: 0; margin: 0 0 1.15rem; min-width: 0; }
+  legend { font-family: var(--font-display); font-weight: 600; color: var(--color-navy); font-size: 1.05rem; margin-bottom: .6rem; }
+  .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
+  .tiles.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tile { position: relative; cursor: pointer; }
+  .tile input { position: absolute; opacity: 0; }
+  .tile > span { display: flex; flex-direction: column; gap: .2rem; height: 100%; padding: .75rem .7rem; border-radius: 14px; border: 2px solid var(--color-line); background: var(--color-surface); transition: border-color .2s, background .2s, transform .2s, box-shadow .2s; }
+  .tile i { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: #fff; color: var(--color-river); margin-bottom: .25rem; transition: background .2s, color .2s, transform .3s cubic-bezier(.3,1.6,.5,1); }
+  .tile i :global(svg) { width: 22px; height: 22px; }
+  .tile b { font-weight: 600; font-size: .9rem; line-height: 1.25; }
+  .tile small { font-size: .74rem; color: #6a7482; line-height: 1.3; }
+  .tile:hover > span { border-color: var(--aqua); transform: translateY(-2px); }
+  .tile input:checked + span { border-color: var(--color-orange); background: #fff3e7; box-shadow: 0 10px 18px -12px rgba(240,126,35,.8); }
+  .tile input:checked + span i { background: var(--color-orange); color: #fff; transform: scale(1.12) rotate(-6deg); }
+  .tile input:focus-visible + span { outline: 3px solid var(--aqua); outline-offset: 2px; }
+
+  .result { margin: .4rem -1.4rem 0; padding: 1.2rem 1.4rem 1.3rem; background: linear-gradient(120deg, #e6f6f9 0%, #fff4e8 100%); position: relative; }
+  .result-top { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: .3rem; }
+  .result-k { margin: 0; font-size: .85rem; font-weight: 600; color: #4e5d6f; }
+  .range { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: clamp(2.1rem, 5vw, 2.9rem); color: var(--color-navy); display: flex; align-items: baseline; gap: .55rem; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .range em { font-style: normal; font-size: 1rem; font-weight: 500; color: #6a7482; }
+  .meter { margin-top: .6rem; height: 12px; border-radius: 99px; background: rgba(16,48,79,.1); overflow: hidden; }
+  .meter span { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, var(--mint), var(--aqua), var(--color-orange)); transition: width .8s cubic-bezier(.2,.8,.2,1), margin-left .8s cubic-bezier(.2,.8,.2,1); position: relative; }
+  .meter span::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgba(255,255,255,.7), transparent); transform: translateX(-100%); animation: shine 2.4s 1s ease-in-out infinite; }
+  @keyframes shine { to { transform: translateX(100%); } }
+  .note { margin: .75rem 0 0; font-weight: 600; color: var(--deep); min-height: 1.4em; }
+  .fine { margin: .35rem 0 0; font-size: .78rem; color: #6a7482; }
+
+  .contact, .done { padding: 1.2rem 0 1.4rem; animation: open .5s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes open { from { opacity: 0; transform: translateY(-8px); } }
+  .c-title { font-family: var(--font-display); font-weight: 700; font-size: 1.12rem; color: var(--color-navy); margin: 0 0 .8rem; }
+  .contact label { display: block; font-size: .85rem; font-weight: 500; color: #3a4452; margin-bottom: .7rem; }
+  .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
+  .contact input, .contact textarea { display: block; width: 100%; margin-top: .3rem; padding: .75rem .85rem; border: 2px solid var(--color-line); border-radius: 12px; font: inherit; background: #fff; }
+  .contact input:focus, .contact textarea:focus { outline: none; border-color: var(--aqua); box-shadow: 0 0 0 4px rgba(51,185,204,.15); }
   .hp { position: absolute; left: -9999px; }
-  .est-btn { width: 100%; border: 0; border-radius: 12px; padding: 1rem; font: 600 1.05rem var(--font-display); color: #fff; background: var(--color-orange); cursor: pointer; box-shadow: 0 10px 20px -8px rgba(240,126,35,.7); transition: transform .15s, background .2s; }
-  .est-btn:hover { background: var(--color-orange-dark); transform: translateY(-1px); }
-  .est-btn:focus-visible { outline: 3px solid var(--aqua); outline-offset: 3px; }
-  .est-err { color: #b3261e; font-size: .9rem; margin: .5rem 0 0; min-height: 1em; }
-  .est-done { text-align: center; }
-  .est-done svg { width: 64px; height: 64px; }
-  .est-done circle { fill: none; stroke: var(--color-success); stroke-width: 3; stroke-dasharray: 160; stroke-dashoffset: 160; animation: draw .6s ease forwards; }
-  .est-done path { fill: none; stroke: var(--color-success); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 40; stroke-dashoffset: 40; animation: draw .4s .5s ease forwards; }
+  .btn { width: 100%; border: 0; border-radius: 14px; padding: 1.05rem; font: 700 1.05rem var(--font-display); color: #fff; background: linear-gradient(135deg, var(--color-orange), #f59a3a); cursor: pointer; box-shadow: 0 14px 24px -12px rgba(240,126,35,.9); transition: transform .15s, filter .2s; }
+  .btn:hover { transform: translateY(-2px); filter: brightness(1.05); }
+  .btn:focus-visible { outline: 3px solid var(--aqua); outline-offset: 3px; }
+  .err { color: #b3261e; font-size: .9rem; margin: .5rem 0 0; min-height: 1em; }
+  .done { text-align: center; } .done svg { width: 68px; height: 68px; }
+  .done circle { fill: none; stroke: var(--color-success); stroke-width: 3; stroke-dasharray: 160; stroke-dashoffset: 160; animation: draw .6s ease forwards; }
+  .done path { fill: none; stroke: var(--color-success); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 40; stroke-dashoffset: 40; animation: draw .4s .5s ease forwards; }
   @keyframes draw { to { stroke-dashoffset: 0; } }
 
-  .est-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem 3rem; padding-top: 1rem; padding-bottom: 4rem; }
-  .est-body h2 { font-family: var(--font-display); color: var(--color-navy); font-size: 1.45rem; margin: 0 0 .75rem; }
-  .est-body p { line-height: 1.7; max-width: 38rem; }
-  .est-sec { padding: 1.5rem 0; border-top: 3px solid var(--foam); }
-  .est-flags { background: #fff4ea; border-radius: 18px; padding: 1.5rem; border-top: 0; }
-  .est-faq, .est-guides, .est-sources { grid-column: 1 / -1; }
-  .est-faq details { border-bottom: 1px solid var(--color-line); padding: 1rem 0; }
-  .est-faq summary { cursor: pointer; font-weight: 600; color: var(--color-navy); font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
-  .est-faq summary::after { content: '+'; font-size: 1.4rem; line-height: 1; color: var(--color-orange); transition: transform .25s; }
-  .est-faq details[open] summary::after { transform: rotate(45deg); }
-  .est-faq details p { margin: .7rem 0 0; }
-  .est-guides ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: .6rem; }
-  .est-guides li a { display: block; height: 100%; padding: .9rem 1rem; border-radius: 12px; background: var(--color-river-light); color: var(--deep); font-weight: 500; text-decoration: none; }
-  .est-guides li a:hover { background: var(--foam); }
-  .est-sources { font-size: .9rem; color: #4a5462; }
-  .est-sources h2 { font-size: 1.1rem; }
+  /* Where the money goes */
+  .money { padding-top: 2.5rem; padding-bottom: 2rem; }
+  .money-head h2, .read h2, .flags h2, .lower h2 { font-family: var(--font-display); color: var(--color-navy); letter-spacing: -.015em; }
+  .money-head h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 .4rem; }
+  .money-head p { color: #4e5d6f; margin: 0 0 1.6rem; max-width: 38rem; }
+  .bars { display: grid; gap: 1.1rem; }
+  .bar-row { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) 9rem; gap: 1rem; align-items: center; }
+  .bar-l { margin: 0; font-weight: 600; color: var(--color-ink); }
+  .bar-l a { display: block; font-size: .75rem; font-weight: 500; color: #6a7482; }
+  .track { height: 22px; border-radius: 99px; background: var(--color-surface); box-shadow: inset 0 1px 3px rgba(0,0,0,.06); position: relative; overflow: hidden; }
+  .fill { position: absolute; top: 0; bottom: 0; left: var(--from); width: 0; border-radius: 99px; transition: width 1.1s cubic-bezier(.2,.8,.2,1) calc(var(--i) * .18s); }
+  .bar-row:nth-child(1) .fill { background: linear-gradient(90deg, var(--mint), var(--aqua)); }
+  .bar-row:nth-child(2) .fill { background: linear-gradient(90deg, var(--aqua), var(--color-river)); }
+  .bar-row:nth-child(3) .fill { background: linear-gradient(90deg, var(--sun), var(--color-orange)); }
+  .bars.in .fill { width: calc(var(--to) - var(--from)); }
+  .bar-v { margin: 0; font-family: var(--font-display); font-weight: 700; color: var(--color-navy); font-variant-numeric: tabular-nums; text-align: right; }
 
-  @media (max-width: 900px) {
-    .est-grid, .est-body { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
-    .est-hero { padding: 2rem 0 6rem; }
+  .fact { margin-top: 2.2rem; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.5rem 2rem; align-items: center; padding: 1.6rem 1.8rem; border-radius: 24px; background: linear-gradient(135deg, var(--deep), #1c5a8c); color: #e6f1fa; position: relative; overflow: hidden; }
+  .fact-big { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: clamp(2.6rem, 6vw, 3.8rem); line-height: 1; color: #fff; position: relative; }
+  .fact-big span { display: block; font-size: .95rem; font-weight: 600; color: var(--aqua); margin-top: .3rem; letter-spacing: 0; }
+  .fact p { margin: 0 0 .6rem; line-height: 1.6; position: relative; } .fact a { color: var(--aqua); font-size: .85rem; position: relative; }
+  .drops { position: absolute; inset: 0; pointer-events: none; }
+  .drops i { position: absolute; top: -20px; width: 8px; height: 12px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: rgba(51,185,204,.5); animation: drop 3.4s linear infinite; }
+  .drops i:nth-child(1) { left: 8%; } .drops i:nth-child(2) { left: 30%; animation-delay: 1.1s; } .drops i:nth-child(3) { left: 55%; animation-delay: 2s; } .drops i:nth-child(4) { left: 78%; animation-delay: .5s; } .drops i:nth-child(5) { left: 92%; animation-delay: 2.6s; }
+  @keyframes drop { to { transform: translateY(260px); opacity: 0; } }
+
+  /* Reading sections */
+  .read { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 3rem; padding-top: 2rem; padding-bottom: 3rem; }
+  .sec { padding: 1.6rem 1.6rem 1rem; border-radius: 22px; }
+  .s0 { background: var(--foam); } .s1 { background: #fff4e8; }
+  .sec h2 { font-size: 1.4rem; margin: 0 0 .7rem; }
+  .sec p { line-height: 1.7; margin: 0 0 1rem; }
+
+  .flags { background: linear-gradient(180deg, #fff 0%, #fdf1e4 100%); padding: 1rem 0 3.5rem; }
+  .flags h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 0 0 1.4rem; }
+  .flag-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .flag { background: #fff; border-radius: 20px; padding: 1.3rem; box-shadow: 0 18px 30px -24px rgba(120,60,0,.6); border-top: 5px solid var(--color-orange); transition: transform .25s; }
+  .flag:hover { transform: translateY(-4px) rotate(-.4deg); }
+  .flag svg { width: 30px; height: 30px; color: var(--color-orange); }
+  .flag h3 { font-family: var(--font-display); font-size: 1.08rem; color: var(--color-navy); margin: .6rem 0 .4rem; }
+  .flag p { margin: 0; line-height: 1.6; color: #4a5462; }
+  .back { display: inline-block; margin-top: 1.6rem; padding: .85rem 1.3rem; border-radius: 14px; background: var(--color-navy); color: #fff; font-weight: 600; text-decoration: none; }
+
+  .lower { padding-top: 3rem; padding-bottom: 4rem; display: grid; gap: 3rem; }
+  .lower h2 { font-size: 1.6rem; margin: 0 0 1rem; }
+  .faq details { border-radius: 16px; background: var(--color-surface); margin-bottom: .6rem; padding: 0 1.2rem; transition: background .2s; }
+  .faq details[open] { background: var(--foam); }
+  .faq summary { cursor: pointer; font-weight: 600; color: var(--color-navy); padding: 1.05rem 0; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: '+'; font-size: 1.5rem; line-height: 1; color: var(--color-orange); transition: transform .25s; }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq details p { margin: 0; padding-bottom: 1.1rem; line-height: 1.7; }
+  .guides ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+  .guides li a { display: flex; align-items: end; height: 100%; min-height: 7.5rem; padding: 1.1rem; border-radius: 18px; color: #fff; font-weight: 600; line-height: 1.35; text-decoration: none; background: linear-gradient(150deg, hsl(var(--h) 70% 46%), hsl(calc(var(--h) + 25) 65% 30%)); transition: transform .25s, box-shadow .25s; }
+  .guides li a:hover { transform: translateY(-4px); box-shadow: 0 16px 26px -16px rgba(0,0,0,.5); }
+  .cat { display: inline-block; margin-top: 1rem; color: var(--color-river); font-weight: 600; }
+  .sources { font-size: .88rem; color: #4a5462; } .sources h2 { font-size: 1.1rem; } .sources a { color: var(--color-river); }
+
+  .sticky { display: none; }
+
+  @media (max-width: 960px) {
+    .read { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    .grid { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+    .intro, .card, .pro { grid-column: 1; grid-row: auto; }
+    .pro { margin-top: 0; }
+    .hero { padding: 2rem 0 5.5rem; }
+    .flag-grid, .guides ul { grid-template-columns: minmax(0, 1fr); }
+    .bar-row { grid-template-columns: minmax(0, 1fr) auto; }
+    .bar-row .track { grid-column: 1 / -1; grid-row: 2; }
+    .bar-v { grid-row: 1; grid-column: 2; }
+    .sticky { display: block; position: fixed; left: 1rem; right: 1rem; bottom: 1rem; z-index: 40; text-align: center; padding: 1rem; border-radius: 16px; background: var(--color-orange); color: #fff; font: 700 1rem var(--font-display); text-decoration: none; box-shadow: 0 14px 30px -10px rgba(0,0,0,.45); transform: translateY(160%); transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+    .sticky.show { transform: none; }
   }
-  @media (max-width: 520px) {
-    .chips-row, .est-contact .row { grid-template-columns: minmax(0, 1fr); }
-    .est-card { padding: 1.1rem; }
-    .est-result { margin: .5rem -1.1rem 0; padding: 1.1rem; }
+  @media (max-width: 560px) {
+    .promises { display: none; }
+    .lede { font-size: 1rem; }
+    .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tiles.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.three small { display: none; }
+    .row { grid-template-columns: minmax(0, 1fr); }
+    .card { padding: 1.1rem 1.1rem 0; }
+    .result { margin: .4rem -1.1rem 0; padding: 1.1rem; }
+    .fact { grid-template-columns: minmax(0, 1fr); padding: 1.4rem; }
+    .pipes { opacity: .35; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .est-water path, .est-card, .est-contact, .est-done { animation: none; }
-    .est-bar span, .knob::after, .chip span { transition: none; }
-    .est-done circle, .est-done path { animation: none; stroke-dashoffset: 0; }
+    .flow, .drops i, .meter span::after, .card, .contact, .done { animation: none; }
+    .clog circle, .meter span, .fill, .tile > span, .tile i, .steps li::after, .sticky { transition: none; }
+    .done circle, .done path { animation: none; stroke-dashoffset: 0; }
   }
 </style>
 
@@ -256,24 +422,17 @@ const data = JSON.stringify({ slug: trade.slug, where: trade.where.choices, symp
   const $ = (id: string) => document.getElementById(id)!;
   const money = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const SCALE = Math.max(...t.where.map((w: any) => w.high)) * 1.25;
   let shown = { lo: 0, hi: 0 };
-  const SCALE = 1400;
 
-  function animate(lo: number, hi: number) {
-    const from = { ...shown };
+  function count(el: Element, from: number, to: number, ms = 700) {
     const start = performance.now();
     const step = (now: number) => {
-      const k = reduce ? 1 : Math.min(1, (now - start) / 650);
-      const e = 1 - Math.pow(1 - k, 3);
-      $('lo').textContent = money(from.lo + (lo - from.lo) * e);
-      $('hi').textContent = money(from.hi + (hi - from.hi) * e);
+      const k = reduce ? 1 : Math.min(1, (now - start) / ms);
+      el.textContent = money(from + (to - from) * (1 - Math.pow(1 - k, 3)));
       if (k < 1) requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
-    shown = { lo, hi };
-    const bar = $('bar') as HTMLElement;
-    bar.style.marginLeft = (lo / SCALE) * 100 + '%';
-    bar.style.width = Math.max(4, ((hi - lo) / SCALE) * 100) + '%';
   }
 
   function update() {
@@ -283,51 +442,61 @@ const data = JSON.stringify({ slug: trade.slug, where: trade.where.choices, symp
     if (sym?.forces) {
       whereId = sym.forces;
       const r = form.querySelector(`input[name=where][value="${whereId}"]`) as HTMLInputElement | null;
-      if (r && !r.checked) r.checked = true;
+      if (r) r.checked = true;
     }
+    const steps = form.querySelectorAll('.steps li');
+    steps[1].classList.toggle('on', !!whereId);
+    steps[2].classList.toggle('on', !!(whereId && fd.get('symptom')));
     const where = t.where.find((w: any) => w.id === whereId);
     if (!where) return;
-    const extra = fd.get('extra') && t.extra;
-    if (sym?.camera && t.extra && !fd.get('extra')) {
-      (form.querySelector('input[name=extra]') as HTMLInputElement).checked = true;
-      return update();
-    }
-    const lo = where.low + (extra ? t.extra.low : 0);
-    const hi = where.high + (extra ? t.extra.high : 0);
-    animate(lo, hi);
-    const when = fd.get('when');
-    const notes = [];
-    if (extra) notes.push('Includes a camera inspection.');
+    $('hero').classList.add('clear');
+    count($('lo'), shown.lo, where.low); count($('hi'), shown.hi, where.high);
+    shown = { lo: where.low, hi: where.high };
+    const bar = $('bar') as HTMLElement;
+    bar.style.marginLeft = (where.low / SCALE) * 100 + '%';
+    bar.style.width = Math.max(5, ((where.high - where.low) / SCALE) * 100) + '%';
+    const when = fd.get('when'); const notes = [];
+    if (sym?.id === 'many') notes.push('Several drains at once usually means the main line.');
+    if (sym?.id === 'again') notes.push('A clog that keeps coming back is worth mentioning when they call.');
     if (when === 'after') notes.push('After hours usually costs more. Ask for that price first.');
     if (when === 'today') notes.push('Same day is often possible. Mention it when they call.');
-    if (sym?.id === 'many') notes.push('Several drains at once usually means the main line.');
     $('note').textContent = notes.join(' ') || 'That is the typical range for this drain.';
-    const contact = $('contact');
-    if (contact.hidden) contact.hidden = false;
+    $('contact').hidden = false;
   }
   form.addEventListener('change', update);
 
   form.addEventListener('submit', async (ev) => {
     ev.preventDefault();
     const fd = new FormData(form);
-    const label = (name: string) => (form.querySelector(`input[name=${name}]:checked`)?.parentElement?.querySelector('span')?.firstChild?.textContent || '').trim();
+    const label = (n: string) => (form.querySelector(`input[name=${n}]:checked`)?.parentElement?.querySelector('b')?.textContent || '').trim();
     const payload = {
       trade: t.slug, name: fd.get('name'), phone: fd.get('phone'), email: fd.get('email'), neighborhood: fd.get('neighborhood'), notes: fd.get('notes'), website_url: fd.get('website_url'),
-      answers: [label('where'), label('symptom'), label('when'), fd.get('extra') ? 'camera inspection' : ''].filter(Boolean).join(', '),
+      answers: [label('where'), label('symptom'), label('when')].filter(Boolean).join(', '),
       range: `${$('lo').textContent} to ${$('hi').textContent}`,
     };
-    const btn = form.querySelector('.est-btn') as HTMLButtonElement;
-    btn.disabled = true; btn.textContent = 'Sending...';
-    $('err').textContent = '';
+    const btn = form.querySelector('.btn') as HTMLButtonElement;
+    btn.disabled = true; btn.textContent = 'Sending...'; $('err').textContent = '';
     try {
       const res = await fetch('/api/estimate-lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
       const out = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(out.error || 'That did not go through. Please try again or call the business directly.');
+      if (!res.ok) throw new Error(out.error || 'That did not go through. Please try again in a moment.');
       $('contact').hidden = true; $('done').hidden = false;
       $('done').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
     } catch (e: any) {
-      $('err').textContent = e.message;
-      btn.disabled = false; btn.textContent = 'Send my estimate request';
+      $('err').textContent = e.message; btn.disabled = false; btn.textContent = 'Send my estimate request';
     }
   });
+
+  // Price bars fill and count up when they scroll into view
+  const bars = $('bars');
+  new IntersectionObserver((entries, io) => {
+    if (!entries[0].isIntersecting) return;
+    bars.classList.add('in');
+    bars.querySelectorAll('[data-count]').forEach((el) => count(el, 0, +(el as HTMLElement).dataset.count!, 1100));
+    io.disconnect();
+  }, { threshold: 0.35 }).observe(bars);
+
+  // Phone: a button to jump back to the estimator once it scrolls away
+  const sticky = $('sticky');
+  new IntersectionObserver(([e]) => sticky.classList.toggle('show', !e.isIntersecting && $('done').hidden), { threshold: 0 }).observe(form);
 </script>
