@@ -19,7 +19,7 @@ Model pages: `/guides/spotlight-sajmedia-marketing-sioux-falls/` and `/guides/sp
 3. First pull quote (`<blockquote class="spot-quote">`): the owner's own words. With no owner quote yet, use the strongest Google review line and ask for the owner's words.
 4. What they do, under a heading that states the benefit, not the topic ("A Flat Price Before Anyone Starts", not "Services").
 5. A button to the main next step (`<a class="spot-btn">`), linking to the exact page on their site.
-6. Proof (`<div class="spot-proof">`): one real result with its date and source, such as a TownScore map scan ("63 of 169 map spots in the top 3, December 9, 2026 scan"). Never claim the agency caused it unless that is shown.
+6. Proof (`<div class="spot-proof">`): one real result with its date and source, such as a TownScore map scan ("71 of 144 map spots in the top 3, December 27, 2026 scan"). Never claim the agency caused it unless that is shown.
 7. A real story: a specific job, customer or detail only this business has.
 8. Who it is for (`<div class="who-for">` list) when it helps the reader see themselves.
 9. The owner, with a second quote in their words.

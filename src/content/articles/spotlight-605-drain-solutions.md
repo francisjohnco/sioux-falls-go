@@ -5,13 +5,13 @@ contentType: "business-spotlight"
 relatedNeighborhoods: []
 relatedArticles: []
 relatedBusinesses: ["605-drain-solutions"]
-embeddedFaqs: [{"question": "How much does 605 Drain Solutions charge to clear a drain?", "answer": "Any single interior drain in your home is $140 flat, whether it's the kitchen, bathroom, shower, tub, laundry or floor drain. A main sewer line is $190 flat, up to 100 feet. The price is set before the work starts, and you pay once the drain is running."}, {"question": "Can I rent a drain snake instead of paying for a service call?", "answer": "Yes. They rent drain snakes, a toilet auger and a 100 foot drain machine, picked up in Sioux Falls. Each machine comes with a step by step video for that exact tool, and you can call them if you get stuck halfway."}, {"question": "How do I know the clog is in my main sewer line?", "answer": "When several drains back up at the same time, or water comes up through the basement floor drain, the clog is usually in the main line and not in one sink. That's the job for the 100 foot machine or for their $190 sewer line cleaning."}, {"question": "Who do I call when the sewer backs up in Sioux Falls?", "answer": "Call the City of Sioux Falls Water Reclamation first at 605-367-8188 (605-367-8198 after hours) so they can check the city's line. If the blockage is in your private service line, the city says you need a private drain cleaning company."}, {"question": "Does 605 Drain Solutions work with businesses and rental properties?", "answer": "Yes. They clear drains for restaurants, businesses, commercial housing and property managers. One visit is a flat rate, and routine maintenance across several units is discounted. Call them at (605) 215-6356 for pricing."}]
+embeddedFaqs: [{"question": "How much does 605 Drain Solutions charge to clear a drain?", "answer": "Any single interior drain in your home is $140 flat, whether it's the kitchen, bathroom, shower, tub, laundry or floor drain. A main sewer line is $190 flat, up to 100 feet. The price is set before the work starts, and you pay once the drain is running."}, {"question": "Can I rent a drain snake instead of paying for a service call?", "answer": "Yes. They rent drain snakes, a toilet auger and a 100 foot drain machine, picked up in Sioux Falls. Each machine comes with a step by step video for that exact tool, and you can call them if you get stuck halfway."}, {"question": "How do I know the clog is in my main sewer line?", "answer": "When several drains back up at the same time, or water comes up through the basement floor drain, the clog is usually in the main line and not in one sink. That's the job for the 100 foot machine or for their $190 sewer line cleaning."}, {"question": "Who do I call when the sewer backs up in Sioux Falls?", "answer": "The City of Sioux Falls says to call the Helpline Center at 211 right away. City crews check whether the blockage is in the city's sewer main or your private line. If it's in your private line, the city says to hire a private drain cleaning company."}, {"question": "Does 605 Drain Solutions work with businesses and rental properties?", "answer": "Yes. They clear drains for restaurants, businesses, commercial housing and property managers. One visit is a flat rate, and routine maintenance across several units is discounted. Call them at (605) 215-6356 for pricing."}]
 evergreen: true
 author: "Sioux Falls Go"
 aiAssisted: true
 reviewedBy: "Francis John"
 publishedAt: 2026-12-16
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 seo:
   title: "605 Drain Solutions Spotlight, Sioux Falls Drain Help"
   description: "Meet 605 Drain Solutions in Sioux Falls. Flat price drain cleaning, or rent the same machines with a how to video and clear the clog yourself."
@@ -50,8 +50,8 @@ Every rental comes with a step by step video for that exact machine, so you know
 605 Drain Solutions has been open less than a year, and it already shows up first for a lot of Sioux Falls.
 
 <div class="spot-proof">
-<p class="spot-proof-big"><strong>63 of 169</strong> map spots in the top 3</p>
-<p>On a December 9, 2026 Google Maps scan of "drain cleaning" from 169 spots within 3 miles of the business, 605 Drain Solutions showed up in the top 3 in 63 of them. That was more than any other company in the scan, including businesses with 756 and 1,035 Google reviews. 605 Drain Solutions had 29, all five stars.</p>
+<p class="spot-proof-big"><strong>71 of 144</strong> map spots in the top 3</p>
+<p>On a December 27, 2026 Google Maps scan of "drain cleaning" from 144 spots across the Sioux Falls area, 605 Drain Solutions showed up in the top 3 in 71 of them. Only Roto-Rooter had more, with 89. That puts 605 Drain Solutions ahead of businesses with 790 and 1,039 Google reviews. It had 30, all five stars.</p>
 </div>
 
 ## Who to Call When the Sewer Backs Up

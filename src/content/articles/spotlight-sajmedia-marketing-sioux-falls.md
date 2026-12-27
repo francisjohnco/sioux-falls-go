@@ -11,7 +11,7 @@ author: "Sioux Falls Go"
 aiAssisted: true
 reviewedBy: "Francis John"
 publishedAt: 2026-12-23
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 seo:
   title: "SAJMedia Marketing Spotlight, Sioux Falls Marketing"
   description: "Meet SAJMedia Marketing, the Sioux Falls agency that helps home service businesses get more calls from their Google profile, reviews and website."
@@ -40,8 +40,8 @@ Clients see their calls, phone taps and form fills every month, so they know wha
 SAJMedia has worked with 605 Drain Solutions since the day the business opened, less than a year ago. SAJMedia built its website, its Google profile and the online booking customers use to rent drain augers.
 
 <div class="spot-proof">
-<p class="spot-proof-big"><strong>63 of 169</strong> map spots in the top 3</p>
-<p>On a December 9, 2026 Google Maps scan of "drain cleaning" from 169 spots within 3 miles of the business, 605 Drain Solutions showed up in the top 3 in 63 of them. That was more than any other company in the scan, including businesses with 756 and 1,035 Google reviews. 605 Drain Solutions had 29.</p>
+<p class="spot-proof-big"><strong>71 of 144</strong> map spots in the top 3</p>
+<p>On a December 27, 2026 Google Maps scan of "drain cleaning" from 144 spots across the Sioux Falls area, 605 Drain Solutions showed up in the top 3 in 71 of them. Only Roto-Rooter had more, with 89. That puts 605 Drain Solutions ahead of businesses with 790 and 1,039 Google reviews. It had 30.</p>
 </div>
 
 Reviews matter, but they are not the whole picture. A clear Google profile, a website with a page for every service, and steady work behind both can put a newer local company ahead of much bigger names.
