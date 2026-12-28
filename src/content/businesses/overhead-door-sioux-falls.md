@@ -8,7 +8,7 @@ placeId: "ChIJAfNGvKXLjocROdEkCNJc1yw"
 latitude: 43.553950
 longitude: -96.782135
 googleRating: 4.8
-googleReviewCount: 989
+googleReviewCount: 991
 hoursSchedule:
   mon: "8:00 AM - 5:00 PM"
   tue: "8:00 AM - 5:00 PM"
@@ -37,10 +37,10 @@ reviews:
     rating: 5
     text: "Used them for an emergency repair on a Sunday and spring fix the next day. Both techs responded in a timely manner and provided a repair so I could get my car out. The next day they arrived and replaced the broken spring and explained the issue. Both were respecrful and answered my questions. Will use again for repairs"
     date: "a month ago"
-  - author: "Suzanne Miller"
+  - author: "GORDON MOSSMAN"
     rating: 5
-    text: "It was great. I got a door handle with a lock on my shed. It wasn't what was discussed but it was what I wanted. Very happy! The person that came was really nice and did a great job."
-    date: "a week ago"
+    text: "Always on Friday afternoons. This Friday, 3 hours before my weekend shift starts, the garage door won't open, is sitting uneven and a cable is hanging loose on one side. I called Overhead Door fully expecting to have schedule a repair for next week. But I did throw it out there, I had three hours before leaving for work. Without hesitation they said \"oh think we can someone out there and get it fixed today\". I haven't owned the house but a couple of years and don't know any history. So I asked if they would be able to install a new spring as well as the cables in that amount of time? Yes was the answer. The tech arrived in about 20 minutes and said  the spring had been replaced at least once. Told I me could save a bit of money if I wanted to skip replacing the spring. I had the spring replaced to save a Friday afternoon somewhere in my future. Nothing but great service. Fast, friendly and no up sale. Definitely recommend. I plan on replacing the garage door in the future and Overhead Door is where it will be bought."
+    date: "4 months ago"
 ---
 
 Overhead Door Company of Sioux Falls repairs and installs garage doors and openers for both homes and businesses, working out of its location on North Delbridge Drive on the west side of town.
