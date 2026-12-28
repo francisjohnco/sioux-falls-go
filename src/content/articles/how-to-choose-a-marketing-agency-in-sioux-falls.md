@@ -11,7 +11,7 @@ author: "SAJMedia"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2025-05-14
-updatedAt: 2026-12-22
+updatedAt: 2026-12-27
 seo:
   title: "How to Choose a Marketing Agency in Sioux Falls"
   description: "The questions to ask, the proof to request, and the red flags to avoid before you hire a marketing agency for your Sioux Falls business."
@@ -37,6 +37,8 @@ heroImageCredit:
 Hiring a marketing agency is harder to judge than hiring almost any other help. A plumber either fixes the leak or doesn't. Marketing results take months to show, and by then you have already paid.
 
 That is why the choice deserves real care. This guide gives you a clear way to compare agencies, the questions to ask in the first meeting, and the warning signs that should send you elsewhere.
+
+Full disclosure: this guide is written by SAJMedia Marketing, a [marketing agency in Sioux Falls](https://www.sajmedia.co/) that also runs Sioux Falls Go. Ask us the same questions you would ask anyone else on your list.
 
 ## Start With What You Actually Need
 

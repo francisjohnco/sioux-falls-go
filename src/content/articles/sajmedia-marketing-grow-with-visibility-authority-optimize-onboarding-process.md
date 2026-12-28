@@ -74,6 +74,6 @@ They also offer a free marketing blueprint to help uncover how you can grow your
 
 **SAJMedia Marketing**
 
-[SAJMedia Marketing](https://sajmedia.co)
+[SAJMedia Marketing](https://www.sajmedia.co)
 
 Sioux Falls, South Dakota

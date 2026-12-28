@@ -1,8 +1,8 @@
 ---
 name: "SAJMedia Marketing"
 seo:
-  title: "SAJMedia Marketing: Local SEO & Marketing Services"
-  description: "Local SEO and marketing services built for Sioux Falls service businesses that want to be found by real customers searching for them."
+  title: "SAJMedia Marketing, Marketing Agency in Sioux Falls"
+  description: "SAJMedia Marketing is a Sioux Falls marketing agency for home service and small businesses. Local SEO, Google profiles, reviews, websites and AI search."
 googleReviewCount: 9
 googleRating: 5
 category: "marketing-agencies"
@@ -55,30 +55,35 @@ reviews:
     text: "We are extremely grateful for Francis and SAJMedia for the professional way he guided us through the process of building our website.  My wife and I know nothing about this process and Francis did such a wonderful job at explaining every step as we went.  Francis is also excellent at goal setting, and meeting expected time frames.  We would highly recommend his services."
     date: "3 years ago"
 ---
-## **Marketing Services in Sioux Falls That Help Your Business Get Found and Grow**
+## A Marketing Agency in Sioux Falls for Home Service and Small Businesses
 
-**Complete Local SEO and Marketing System For Service businesses.** When you are trying to grow a business, marketing can quickly feel overwhelming. There are a lot of moving parts, and it is not always clear what is actually working. That is where SAJMedia Marketing brings a different kind of experience, one that feels focused, intentional, and built around real results. 
+SAJMedia Marketing is a marketing agency in Sioux Falls. It helps local owners get calls from their own Google profile and website, so they aren't paying for the same lead as four other companies.
 
-At its core, this is a team that understands local businesses because everything they do is designed to help you stand out right here in Sioux Falls. Instead of pushing generic strategies, the approach feels tailored to your goals, your market, and the way your business naturally operates. 
+Most of the work is for the trades. That means HVAC, plumbing, roofing, drain cleaning, electrical, lawn care, painting and cleaning companies, along with other locally owned businesses in Sioux Falls, Brandon, Harrisburg and Tea.
+
+### What SAJMedia Does
+
+- **Local SEO and digital marketing.** Each service gets its own page and its own search, matched to the Google profile.
+- **Google Business Profile management.** Categories, services, photos and posts kept current.
+- **Reviews.** A simple way to ask customers by text, email or QR code.
+- **Website design.** Pages for each job you want more of, with the phone number one tap away.
+- **AI search.** Work on the things tools like ChatGPT read before they name a business.
+- **Marketing consulting.** A look at what you already pay for, and what to keep, fix or cancel.
 
 ### What to Expect
 
-You can expect clarity from the start. Conversations are centered around what actually matters for your business and how to get in front of the right people. There is a strong focus on helping you show up where customers are already searching, while building a presence that feels trustworthy and consistent. 
+It starts with finding out where you're losing calls. The [free leak check](https://www.sajmedia.co/revenue-leak-check/) takes about a minute and shows where a business comes up on Google Maps around town.
 
-Everything works together with purpose. From your website to your local visibility and ongoing marketing efforts, nothing feels random or disconnected. The goal is to create something that not only looks good, but supports real, steady growth over time. 
+Plans are month to month with no contract. Owners see their calls, phone taps and form fills every month. Once a website build is paid off, the site, the domain and the hosting are in the owner's name.
 
 ### Meet Francis
 
-Francis leads SAJMedia Marketing with a clear vision of helping local businesses grow in a way that feels sustainable and community focused. 
-
-His approach is grounded in understanding how people search, how they choose who to trust, and how businesses can position themselves to stand out without feeling overly promotional. 
-
-There is a strong sense of intention behind the work. It is not about doing more for the sake of it, but about doing the right things that actually move your business forward. 
+Francis John owns SAJMedia Marketing and takes every call himself. He goes through what you're paying for now and gives you options. If you don't need him, he'll tell you.
 
 ### What Clients Are Saying
 
-Clients often appreciate the straightforward approach and the sense that they are finally gaining clarity around their marketing. Instead of confusion or guesswork, there is a better understanding of what is happening and why. That trust builds over time, especially when business owners begin to see their visibility improve and their efforts start to connect with the right audience. 
+Clients bring up the same two things in their Google reviews. Francis explains the work, and he doesn't push. Ryan Jurrens wrote that Francis "did not pressure me into a product I didn’t want or feel comfortable with." Corey Thorson wrote that he took the time to "explain in detail how everything works."
 
-### Experience the Difference at SAJMedia Marketing
+### Good to Know
 
-If you are looking for marketing that feels grounded, local, and aligned with your goals, SAJMedia Marketing offers a clear path forward. It is an approach that focuses on real connection, real visibility, and helping your business grow with confidence.
+SAJMedia Marketing also runs Sioux Falls Go, the website you're reading now.

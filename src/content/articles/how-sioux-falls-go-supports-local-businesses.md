@@ -87,7 +87,7 @@ You’re not replacing your marketing. You’re making it finally work.
 
 Sioux Falls Go isn’t meant to replace everything required to grow a business.
 
-Businesses still benefit from strong [websites](https://www.sajmedia.co/sioux-falls-website-services/), consistent online presence, and [search visibility and AI citation](https://www.sajmedia.co/local-seo-services/). Customers will always research before choosing.
+Businesses still benefit from strong [websites](https://www.sajmedia.co/website-designer/), consistent online presence, and [search visibility and AI citation](https://www.sajmedia.co/internet-marketing-service/local-seo/). Customers will always research before choosing.
 
 What we provide is the foundation those efforts depend on: **local awareness and trust.**
 

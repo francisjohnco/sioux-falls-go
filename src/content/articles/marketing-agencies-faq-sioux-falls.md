@@ -11,7 +11,7 @@ author: "SAJMedia"
 aiAssisted: true
 reviewedBy: "Local Editor"
 publishedAt: 2025-05-28
-updatedAt: 2026-12-22
+updatedAt: 2026-12-27
 seo:
   title: "Marketing FAQ for Sioux Falls Business Owners"
   description: "Straight answers to the marketing questions Sioux Falls business owners ask most, from Google reviews and websites to agencies, costs, and timing."
@@ -24,6 +24,8 @@ heroImageCredit:
 ---
 
 These are the questions Sioux Falls business owners ask us most about marketing, answered plainly. Each answer links to a deeper guide when you want more.
+
+The answers come from [SAJMedia Marketing](https://www.sajmedia.co/), the Sioux Falls marketing agency that runs Sioux Falls Go.
 
 ## Getting Found
 
