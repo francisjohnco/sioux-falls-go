@@ -26,7 +26,7 @@ verifiedAt: 2026-07-29
 claimed: true
 partnershipTier: "community-champion"
 googleRating: 5
-googleReviewCount: 29
+googleReviewCount: 30
 sourceUrl: "https://siouxfallsgo.com/places/605-drain-solutions/"
 address: "2208 S. Crestwood Road, Sioux Falls, South Dakota 57105"
 phone: "(605) 215-6356"
@@ -50,10 +50,10 @@ reviews:
     rating: 5
     text: "Five stars is simply not enough!!\n\nI cannot say enough wonderful things about 605 Drain Solutions!\n\nWe found ourselves dealing with a significant plumbing issue that left half our house unable to drain properly. After exhausting our options trying to fix it ourselves, I came across 605 Drain Solutions and their DIY auger rentals.\n\nFrom the very beginning, the owner was incredibly honest, communicative, and accommodating. When an unexpected equipment issue came up, he immediately reached out with a solution and made sure we were taken care of.\n\nBut what really stood out was his willingness to go above and beyond. He personally came out to our home, walked us through using the equipment, helped us get everything flowing again, and took the time to teach us how to handle similar issues in the future.\n\nHe didn't just help us solve a problem. He gave us the knowledge and confidence to tackle it ourselves next time, and that means so much.\n\nIt's not every day you come across a business owner who genuinely cares about the people he's helping. His kindness, patience, honesty, and willingness to share his knowledge turned an incredibly stressful situation into such a positive experience.\n\nIf you EVER need drain equipment or assistance, please give 605 Drain Solutions your business. This is exactly the kind of small, locally owned business that deserves our community's support.\n\nThere are still genuinely good people in this world and the owner of 605 Drain Solutions is absolutely one of them. 605 Drain Solutions has officially gained a lifelong customer!"
     date: "a month ago"
-  - author: "Jackie Sheehan"
+  - author: "Sherilyn Sifuentes"
     rating: 5
-    text: "This is the company to call! Prices are fair, clearly stated and payment is easy too! You can rent equipment or have Jeff come and do it for you. We choose to have Jeff come out and clear our drain. Easy peasy! He is professional and fast. Will definitely recommend!"
-    date: "3 months ago"
+    text: "Super easy to work with, if we had questions, he was more than willing to help answer them. The machine was a beast and got the job done. We fixed the root issue and unclogged our bathroom sink as well. Highly recommend."
+    date: "a month ago"
 ---
 
 # Drain Cleaning Help in Sioux Falls That Saves You Time, Stress, and Money
