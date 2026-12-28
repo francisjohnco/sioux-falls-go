@@ -23,7 +23,7 @@ reviews:
   - author: "Brandon Grashoff"
     rating: 5
     text: "Brad was very professional and even answered my questions and gave me tips on maintaining my garage doors to extend their life.   In addition I like the fact that they gave me a ballpark estimate of cost before I authorized them to come out.  Thanks"
-    date: "a week ago"
+    date: "2 weeks ago"
   - author: "J3r3my Gill"
     rating: 5
     text: "Fast friendly and professional. Tony came to fix my outside keypad and I pointed out another concern that wasn't on my original ticket, he fixed both items on the visit. They stand behind their product and I appreciate that. Would definitely recommend them to anyone looking for garage door products!"
@@ -31,7 +31,7 @@ reviews:
   - author: "M S"
     rating: 5
     text: "Excellent experience! They were quick to respond, showed up on time, and did a great job with our garage door. Professional, knowledgeable, and easy to work with. Everything works perfectly, and the service was top-notch. Highly recommend"
-    date: "3 months ago"
+    date: "4 months ago"
 ---
 
 Pro Garage Doors has served Sioux Falls for over a decade with residential and commercial garage door sales, service, and repair. Reviewers highlight quick response times and technicians willing to inspect related issues, not just the original complaint.
