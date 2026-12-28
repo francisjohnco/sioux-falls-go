@@ -11,10 +11,10 @@ seo:
   title: "FloorTec Cleaning & Restoration: Water Damage and Cleaning"
   description: "FloorTec Cleaning & Restoration handles flood cleanup, mold mitigation, and cleaning for Sioux Falls area homes. Real reviews and a 5.0-star rating."
 reviews:
-  - author: "Colby Zuhlke"
+  - author: "Craig Kittelson"
     rating: 5
-    text: "Had some water damage in a recent storm and they showed up within a few days of calling and had an estimate shortly after. Very timely service. Happy we went with FloorTec!"
-    date: "2 weeks ago"
+    text: "Great experience. Reasonable prices and great workmanship. A real pleasure doing business with them. Highly recommend."
+    date: "a week ago"
   - author: "kcvikes"
     rating: 5
     text: "The service we received and the communication provided throughout the process were exceptional. Adam and his team took great care to make sure adequate safe zones were set up around mold areas and the mitigation was thoroughly completed. Interactions with Adam and his team were always friendly and professional.  I highly recommend their services."
