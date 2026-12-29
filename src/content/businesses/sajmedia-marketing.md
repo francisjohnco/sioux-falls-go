@@ -78,7 +78,7 @@ Plans are month to month with no contract. Owners see their calls, phone taps an
 
 ### Meet Francis
 
-Francis John owns SAJMedia Marketing and takes every call himself. He goes through what you're paying for now and gives you options. If you don't need him, he'll tell you.
+Francis John owns SAJMedia Marketing and takes every call himself. He finds where your revenue is leaking, shows you how to win it back and gives you options.
 
 ### What Clients Are Saying
 
