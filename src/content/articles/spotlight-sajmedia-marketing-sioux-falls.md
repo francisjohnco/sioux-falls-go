@@ -83,7 +83,7 @@ SAJMedia holds a 5.0 rating on Google. [Read every review on Google](https://www
 
 <blockquote class="spot-quote"><p>"Before you spend another dollar, let's find out where your calls are leaking. Then I give you options and you pick. I don't push one package."</p><cite>Francis John, owner</cite></blockquote>
 
-The first step is free. The revenue leak check on sajmedia.co searches Google Maps from spots all around town and shows where the calls are going to competitors. It takes about a minute. From there, a call with Francis turns it into a Revenue Recovery Plan: what to keep, what to fix and what to stop paying for.
+The first step is free. The revenue leak check on sajmedia.co searches Google Maps from spots all around town and shows where the calls are going to competitors. It takes about a minute. From there, a call with Francis turns it into a Revenue Recovery Plan: where the revenue is leaking and how to win it back.
 
 <p><a class="spot-btn" href="https://www.sajmedia.co/revenue-leak-check/">Find my revenue leaks</a></p>
 

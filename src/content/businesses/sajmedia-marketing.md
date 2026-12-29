@@ -68,7 +68,7 @@ Most of the work is for the trades. That means HVAC, plumbing, roofing, drain cl
 - **Reviews.** A simple way to ask customers by text, email or QR code.
 - **Website design.** Pages for each job you want more of, with the phone number one tap away.
 - **AI search.** Work on the things tools like ChatGPT read before they name a business.
-- **Marketing consulting.** A look at what you already pay for, and what to keep, fix or cancel.
+- **Marketing consulting.** A look at where your revenue is leaking and how to win it back in calls and booked jobs.
 
 ### What to Expect
 
